@@ -26,6 +26,6 @@
 # 4. RichPicture
 ## [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.0)
 # 5. Itrace
-## [Rastreabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.0)
+## [Rastreabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Itrace)
 # 6. Conclusão
 # 7. Referência
