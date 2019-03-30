@@ -11,10 +11,11 @@
 ***
 
 Sobre o Moovit
-A Uber é uma empresa Multinacional que apresenta serviços de transporte privado através de um aplicativo que permite a busca por motoristas baseada na localização, oferecendo um serviço semelhante ao tradicional táxi.
+O Moovit foi fundado no final de 2011, em Israel. A plataforma oferece aos usuários informações de transporte público em tempo real, combinando dados de operadoras e entidades com a participação da comunidade de usuários.
 
-Breve História
-Travis Kalanick e Garrett Camp são os empreendedores e fundadores da Uber criada em 2009 com a ideia de um serviço semelhante a um táxi de luxo, oferecendo carros como Mercedes S550 e Escalade pela cidade de São Francisco na Califórnia Americana. O aplicativo foi lançado em 2010 para Android e iPhone.
+O aplicativo permite que a população tenha acesso a trajetos de ônibus, metrô, trem, balsa etc. Entre as funcionalidades da plataforma estão os itinerários das linhas, os horários de chegada e partida, bem como a localização das estações. 
+
+De acordo com a companhia, o Moovit conta com 150 milhões de usuários e atende 2.200 cidades em 80 países. No Brasil, a empresa está presente em mais de 200 cidades, incluindo todas as capitais.
 
 Sobre a Escolha do Tema
 O tema foi decidido por votação utilizando o telegram como plataforma, os outros aplicativos e programas que eram o Rappi, Podcast, Magalu, Soundcloud, enjoei,Skype, Shazam ,e TrackId.
@@ -34,11 +35,12 @@ O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software 
 | Michel Martins de Camargo| 15/0043201 | [micheldcamargo](https://github.com/micheldcamargo)
 | Mikhaelle de Carvalho Bueno| 15/0018673 | [mikhaelle](https://github.com/Mikhaelle) |
 
-Conversas
-Telegram foi o principal meio de contato dos membros do grupo, pelo aplicativo eram definidas separação de conteúdo de cada dinâmica, marcação de encontros presenciais e demais discussões envolvendo a disciplina.
+Comunicação
+O Telegram é o principal meio de contato com os membros do grupo, pelo aplicativo eram definidas separação de conteúdo de cada dinâmica, marcação de encontros presenciais e demais discussões envolvendo a disciplina.
+As reuniões online são feitas atráves da plataforma da Google Hangouts.
 
 Dinâmicas
-Após o fim de cada aula, o grupo dividia o que fazer para a seguinte aula que era de dinâmica. Antes de cada dinâmica, o grupo se encontrava por volta das 12:00 no 2º do UED, para debater qual os melhores resultados que obtiveram com as práticas feitas antes em casa e apresenta-las.
+
 
 Contribuição no Repositório
 Para contribuir com esse repositório deve-se seguir as seguinte regras:
