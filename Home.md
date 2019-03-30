@@ -28,10 +28,10 @@ O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software 
 |Arthur Rodrigues | 16/0112974 | [arthurarp](https://github.com/arthurarp)
 | Fabiana Ribas| 16/0005736 | [fabianaribas](https://github.com/fabianaribas) 
 | Gustavo Duarte Moreira | 15/0059957| [gustavoduartemoreira](https://github.com/gustavoduartemoreira) |
-| Ingrid da Cruz Galvão dos Santos Soares | 160125162 | [ingrdst](https://github.com/ingrdst)|
-| Marcos Vinícius Rodrigues da Conceição | 170150747 | [marcos-mv](https://github.com/marcos-mv) |
+| Ingrid da Cruz Galvão dos Santos Soares | 16/0125162 | [ingrdst](https://github.com/ingrdst)|
+| Marcos Vinícius Rodrigues da Conceição | 17/0150747 | [marcos-mv](https://github.com/marcos-mv) |
 | Matheus Toscano| 13/0015377 | [teustoscano](https://github.com/teustoscano)
-| Michel Martins de Camargo| 150043201 | [micheldcamargo](https://github.com/micheldcamargo)
+| Michel Martins de Camargo| 15/0043201 | [micheldcamargo](https://github.com/micheldcamargo)
 | Mikhaelle de Carvalho Bueno| 15/0018673 | [mikhaelle](https://github.com/Mikhaelle) |
 
 Conversas
