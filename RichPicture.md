@@ -14,13 +14,18 @@
 
 4. [RichPictures](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture#4-richpicture)
 
-5. [Conclusão](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture#5-conclus%C3%A3o)
+5.[Itrace](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture#5-itrace)
 
-6. [Referências](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture#6-refer%C3%AAncia)
+6. [Conclusão](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture#6-conclus%C3%A3o)
+
+7. [Referências](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture#7-refer%C3%AAncia)
 
 # 1. Introdução
 # 2. Objetivo
 # 3. Metodologia
 # 4. RichPicture
-# 5. Conclusão
-# 6. Referência
+## [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.0)
+# 5. Itrace
+## [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.0)
+# 6. Conclusão
+# 7. Referência
