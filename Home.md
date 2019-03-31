@@ -59,8 +59,7 @@ labels: A fazer | Fazendo | Feito.
 Toda issue tem que ser assinada por alguém ou ter alguma observação que ela estará no backlog para utilização futura.
 Toda issue terá que passar por revisão antes de ser aceita na master sendo que está será feito na branch desenvolvimento.
 ## Commit
-Os commits devem ser feitos de forma sucinta descrevendo o que foi feito, portanto o commit deve ser atômico descrevendo a funcionalidade que foi implementada. Cada commit deve ser ligado a alguma issue aberta no repositório do projeto, logo é necessário iniciar o commit com uma hash indicando qual a issue que o commit está relacionada. mensagem deve seguir o seguinte padrão:
-Exemplo: "Criar argumentação do dia 28/07/2018".
+
 ## Aceitação
 Para sua branch ser aceita terá que ter sido feita a revisão do português e do conteúdo, bem como a relevância do que está sendo aceito. Métricas como qualidade do conteúdo serão analisadas pela noção indivídual de quem for revisar. Analises como consistência do que está sendo escrito também será levado em conta, ou seja, não será aceito conteúdo que está com padrões dentro dele mesmo.
 ## Branchs
