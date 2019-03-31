@@ -21,6 +21,9 @@
 7. [Referências](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture#7-refer%C3%AAncia)
 
 # 1. Introdução
+O _Rich picture_ originou-se dentro do **_Soft System Methodology (SSM)_** como forma de auxiliar no design de desenvolvimento de um sistema. É um método abrangente que ajuda a elucidar com mais clareza os diferentes papéis que cada ator ira representar dentro do sistema.
+
+Não há uma regra absoluta de como um _Rich picture_ deve ser feito, as formas mais comuns são por meio de entrevistas com o cliente/funcionários e sessões de _brainstorming_, de preferência ao produzir um _Rich picture_ deve se estar presente no meio de trabalho já que isso possibilitará um maior entendimento de como o sistema é desenvolvido.
 # 2. Objetivo
 # 3. Metodologia
 # 4. RichPicture
