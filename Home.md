@@ -7,6 +7,7 @@
 |30/03/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
 |30/03/2019|1.1|Adição de conteúdo|Marcos Vinícius Rodrigues|
 |30/03/2019|1.2|Atualização|Mikhaelle Bueno|
+|30/03/2019|2.0|Atualização das políticas de commit e branch|Mikhaelle Bueno|
 
 
 ***
@@ -45,23 +46,19 @@ As reuniões online são feitas através da plataforma da Google Hangouts.
 ## Como trabalhamos
 O grupo se reuni por Hangouts após as aulas de exposição de conteúdo para discutir sobre a matéria e distribuir as tarefas, e das dinâmicas para melhorar os esboços e produzir a versão final que será entregada na apresentação. As reuniões são marcadas pelo Telegram.
 
-## Contribuição no Repositório
-Para contribuir com esse repositório deve-se seguir as seguinte regras:
+## Contribuição no Repositório:
 
-## Issues
-As issues tem que ser escritas no infinitivo em português claro. Exemplo:
-Fazer Richpicture de avaliação de Usuário.
-Toda issue tem que ter uma descrição clara do que tem que ser feito. Exemplo:
-Richpicture de Usuário terá as como finalizade estabelecer uma conexão do uber com o ...
-Toda dúvida, dificuldade e observação terão que ser feitas nas descrições da própria issue.
-Toda issue tem que ter uma label relacionada a o status da atividade.
-labels: A fazer | Fazendo | Feito.
-Toda issue tem que ser assinada por alguém ou ter alguma observação que ela estará no backlog para utilização futura.
-Toda issue terá que passar por revisão antes de ser aceita na master sendo que está será feito na branch desenvolvimento.
-## Commit
+## Política de _commits_
+É recomendado que todo contribuinte do projeto siga as orientações a seguir para realizar _commits_ de forma padronizada:
 
-## Aceitação
-Para sua branch ser aceita terá que ter sido feita a revisão do português e do conteúdo, bem como a relevância do que está sendo aceito. Métricas como qualidade do conteúdo serão analisadas pela noção indivídual de quem for revisar. Analises como consistência do que está sendo escrito também será levado em conta, ou seja, não será aceito conteúdo que está com padrões dentro dele mesmo.
-## Branchs
-Para que uma branch seja considerada válida terá que ter a seguinte estrutura < número_da_issue-nome-da-issue > sendo que o nome da issue será feita com o nome me minúsculo sendo que os espaços são substituídos por hífen.
-Exemplo: 22-fazer-rich-picture-usuario.
+* Mensagens curtas e significativas sobre o conteúdo do _commit_.
+
+* Apenas _commits_ que adicionem incrementos significativos, ou seja, nada de _commits_ apenas mudando nomes de títulos, por exemplo.
+
+## Política de Branch
+
+Serão utilizadas duas _branchs_:
+
+* **master** - é a _branch_ principal do repositório. Nela só é aceita versões completas dos documentos ex: 1, 2.
+
+* **development** - é a _branch_ que concentrará todas as menores modificações dos documentos que não sejam completas ex: 1.1, 1.2, 2.3.   
