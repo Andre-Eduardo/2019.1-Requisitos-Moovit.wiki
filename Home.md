@@ -4,8 +4,9 @@
 
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|30/04/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
-|30/04/2019|1.0|Adição de conteúdo|Marcos Vinícius Rodrigues|
+|30/03/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
+|30/03/2019|1.1|Adição de conteúdo|Marcos Vinícius Rodrigues|
+|30/03/2019|1.2|Atualização|Mikhaelle Bueno|
 
 
 ***
@@ -18,7 +19,9 @@ O aplicativo permite que a população tenha acesso a trajetos de ônibus, metr�
 De acordo com a companhia, o Moovit conta com 150 milhões de usuários e atende 2.200 cidades em 80 países. No Brasil, a empresa está presente em mais de 200 cidades, incluindo todas as capitais.
 
 ## Sobre a Escolha do Tema
-O tema foi decidido por votação utilizando o telegram como plataforma, os outros aplicativos e programas que eram o Rappi, Podcast, Magalu, Soundcloud, enjoei,Skype, Shazam ,e TrackId.
+O tema foi decidido por votação utilizando o telegram como plataforma.
+
+Outros aplicativos e programas na votação: Rappi, Podcast, Magalu, Soundcloud, Enjoei, Skype, Shazam e TrackId.
 
 ## Grupo
 O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software do 1º Semestre de 2019. Sendo eles:
@@ -36,11 +39,11 @@ O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software 
 | Mikhaelle de Carvalho Bueno| 15/0018673 | [mikhaelle](https://github.com/Mikhaelle) |
 
 ## Comunicação
-O Telegram é o principal meio de contato com os membros do grupo, pelo aplicativo é definida a separação de conteúdo de cada dinâmica, marcação de encontros presenciais e demais discussões envolvendo a disciplina.
-As reuniões online são feitas atráves da plataforma da Google Hangouts.
+O Telegram é o principal meio de contato com os membros do grupo, pelo aplicativo é definida a separação de conteúdo de cada dinâmica, marcação de encontros presenciais e não presenciais e demais discussões envolvendo a disciplina.
+As reuniões online são feitas através da plataforma da Google Hangouts.
 
-## Dinâmicas
-
+## Como trabalhamos
+O grupo se reuni por Hangouts após as aulas de exposição de conteúdo para discutir sobre a matéria e distribuir as tarefas, e das dinâmicas para melhorar os esboços e produzir a versão final que será entregada na apresentação. As reuniões são marcadas pelo Telegram.
 
 ## Contribuição no Repositório
 Para contribuir com esse repositório deve-se seguir as seguinte regras:
