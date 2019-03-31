@@ -31,6 +31,21 @@ Um Rich Picture se baseia na ideia de que "Uma imagem vale mais que mil palavras
 Essas imagens nos ajudam a entender relacionamentos, identificar temas que os usuários possam querer explorar, e são usadas sempre na fase de pré análise.
 
 # 3. Metodologia
+
+De acordo com Andre Monk e Steve Howard[1], estes são os elementos para uma boa e efetiva RichPicture:
+
+1. Incluir estrutura: Incluir apenas uma estrutura o suficiente para permitir ao usuário gravar o processo e as preocupações. Requer que estejam todas as pessoas que usarão ou que poderiam consequentemente serem afetadas (StakeHolders) pela introdução de um novo sistema.
+
+2. Incluir processos: Não tente gravar todas as complexidades do processo. Uma ampla abordagem geralmente é tudo que é necessário.
+
+
+3. Incluir preocupações: Caricaturas de preocupações que podem ser completadas com uma explicação mais completa em um documento suplementar.
+
+
+4. Use linguagens das pessoas descritas nele: Isso vai fazer com que sua RichPicture fique compreensível para os seus usuários.
+
+5. Escolha um modo de desenhar que se adapte ao seu propósito: Não exite uma maneira correta de desenhar uma RichPicture. Existem vários estilos e analistas e um mesmo analista encontrará diferentes estilos úteis em diferentes situações.
+
 # 4. RichPicture
 ## [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.0)
 ## [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.1)
