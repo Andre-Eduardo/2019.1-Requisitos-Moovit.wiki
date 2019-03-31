@@ -4,5 +4,5 @@
 
 ***
 ###  RP01.2 - Usuário Mobile Cadastrado e Não cadastrado
-![RP01.2]( "Usuário Mobile Cadastrado e Não cadastrado")
+![RP01.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/richpicture_v1.2/richpicture_v1.2.jpeg "Usuário Mobile Cadastrado e Não cadastrado")
 ***
