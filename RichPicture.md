@@ -35,3 +35,4 @@ Não há uma regra absoluta de como um _Rich picture_ deve ser feito, as formas 
 ## [Rastreabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Itrace)
 # 6. Conclusão
 # 7. Referência
+1. HOWARD, Andrew Monk. Steve.**The Rich Picture: A Tool for Reasoning About Work Context**. Interactions. 1998.
