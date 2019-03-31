@@ -26,6 +26,10 @@ O _Rich picture_ originou-se dentro do **_Soft System Methodology (SSM)_** como 
 
 Não há uma regra absoluta de como um _Rich picture_ deve ser feito, as formas mais comuns são por meio de entrevistas com o cliente/funcionários e sessões de _brainstorming_, de preferência ao produzir um _Rich picture_ deve se estar presente no meio de trabalho já que isso possibilitará um maior entendimento de como o sistema é desenvolvido.
 # 2. Objetivo
+Um Rich Picture se baseia na ideia de que "Uma imagem vale mais que mil palavras". Ele nos ajuda a entender a complexidade de uma situação inteira; baseia-se também no fato de que nós seres humanos temos mais facilidade em lidar com símbolos e impressões do que com palavras.
+
+Essas imagens nos ajudam a entender relacionamentos, identificar temas que os usuários possam querer explorar, e são usadas sempre na fase de pré análise.
+
 # 3. Metodologia
 # 4. RichPicture
 ## [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.0)
@@ -36,3 +40,5 @@ Não há uma regra absoluta de como um _Rich picture_ deve ser feito, as formas 
 # 6. Conclusão
 # 7. Referência
 1. HOWARD, Andrew Monk. Steve.**The Rich Picture: A Tool for Reasoning About Work Context**. Interactions. 1998.
+
+2. MULTI-STAKEHOLDERS PARTNERSHIPS, http://www.mspguide.org/tool/rich-picture

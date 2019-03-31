@@ -1,5 +1,5 @@
 ![Logo.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/moovit_logo/moovit_logo.png)
-# Bem-vindo a Requisitos-uber-2018.2 wiki!
+# Bem-vindo a Requisitos-Moovit 2019.1 Wiki!
 ***
 
 |Data|Versão|Descrição|Autor|
@@ -13,7 +13,7 @@
 ## Sobre o Moovit
 O Moovit foi fundado no final de 2011, em Israel. A plataforma oferece aos usuários informações de transporte público em tempo real, combinando dados de operadoras e entidades com a participação da comunidade de usuários.
 
-O aplicativo permite que a população tenha acesso a trajetos de ônibus, metrô, trem, balsa etc. Entre as funcionalidades da plataforma estão os itinerários das linhas, os horários de chegada e partida, bem como a localização das estações. 
+O aplicativo permite que a população tenha acesso a trajetos de ônibus, metrô, trem, balsa etc. Entre as funcionalidades da plataforma estão os itinerários das linhas, os horários de chegada e partida, bem como a localização das estações.
 
 De acordo com a companhia, o Moovit conta com 150 milhões de usuários e atende 2.200 cidades em 80 países. No Brasil, a empresa está presente em mais de 200 cidades, incluindo todas as capitais.
 
@@ -23,11 +23,11 @@ O tema foi decidido por votação utilizando o telegram como plataforma, os outr
 ## Grupo
 O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software do 1º Semestre de 2019. Sendo eles:
 
-| Nome | Matrícula | Github | 
+| Nome | Matrícula | Github |
 | ------ | ------ | ------- |
 | André Eduardo Souza de Oliveira | 16/0111978| [Andre-Eduardo](https://github.com/Andre-Eduardo) |
 |Arthur Rodrigues | 16/0112974 | [arthurarp](https://github.com/arthurarp)
-| Fabiana Ribas| 16/0005736 | [fabianaribas](https://github.com/fabianaribas) 
+| Fabiana Ribas| 16/0005736 | [fabianaribas](https://github.com/fabianaribas)
 | Gustavo Duarte Moreira | 15/0059957| [gustavoduartemoreira](https://github.com/gustavoduartemoreira) |
 | Ingrid da Cruz Galvão dos Santos Soares | 16/0125162 | [ingrdst](https://github.com/ingrdst)|
 | Marcos Vinícius Rodrigues da Conceição | 17/0150747 | [marcos-mv](https://github.com/marcos-mv) |
@@ -36,7 +36,7 @@ O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software 
 | Mikhaelle de Carvalho Bueno| 15/0018673 | [mikhaelle](https://github.com/Mikhaelle) |
 
 ## Comunicação
-O Telegram é o principal meio de contato com os membros do grupo, pelo aplicativo eram definidas separação de conteúdo de cada dinâmica, marcação de encontros presenciais e demais discussões envolvendo a disciplina.
+O Telegram é o principal meio de contato com os membros do grupo, pelo aplicativo é definida a separação de conteúdo de cada dinâmica, marcação de encontros presenciais e demais discussões envolvendo a disciplina.
 As reuniões online são feitas atráves da plataforma da Google Hangouts.
 
 ## Dinâmicas
@@ -63,4 +63,3 @@ Para sua branch ser aceita terá que ter sido feita a revisão do português e d
 ## Branchs
 Para que uma branch seja considerada válida terá que ter a seguinte estrutura < número_da_issue-nome-da-issue > sendo que o nome da issue será feita com o nome me minúsculo sendo que os espaços são substituídos por hífen.
 Exemplo: 22-fazer-rich-picture-usuario.
-
