@@ -1,5 +1,5 @@
 ![Logo.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/moovit_logo/moovit_logo.png)
-# Bem-vindo a Requisitos-Moovit 2019.1 Wiki!
+# Requisitos-Moovit 2019.1 Wiki
 ***
 
 |Data|Versão|Descrição|Autor|
@@ -19,6 +19,8 @@ O Moovit foi fundado no final de 2011, em Israel. A plataforma oferece aos usuá
 O aplicativo permite que a população tenha acesso a trajetos de ônibus, metrô, trem, balsa etc. Entre as funcionalidades da plataforma estão os itinerários das linhas, os horários de chegada e partida, bem como a localização das estações.
 
 De acordo com a companhia, o Moovit conta com 400 milhões de usuários nas plataformas Android, IOS e Web. Atende 2.700 cidades em 90 países, possui suporte para 45 idiomas. No Brasil, a empresa está presente em mais de 200 cidades, incluindo todas as capitais.
+
+Alguns concorrentes: Citymapper, Trafi, +Ônibus Brasília
 
 ## Sobre a Escolha do Tema
 O tema foi decidido por votação utilizando o telegram como plataforma.
