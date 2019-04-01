@@ -27,7 +27,7 @@ Outros aplicativos e programas na votação: Rappi, Podcast, Magalu, Soundcloud,
 ## Grupo
 O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software do 1º Semestre de 2019. Sendo eles:
 
-| Nome | Matrícula | Github |
+| Nome | Matrícula | GitHub |
 | ------ | ------ | ------- |
 | André Eduardo Souza de Oliveira | 16/0111978| [Andre-Eduardo](https://github.com/Andre-Eduardo) |
 |Arthur Rodrigues | 16/0112974 | [arthurarp](https://github.com/arthurarp)
