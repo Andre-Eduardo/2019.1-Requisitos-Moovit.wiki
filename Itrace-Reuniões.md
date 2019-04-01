@@ -7,5 +7,5 @@
 ###  R001 - Primeira reunião
 ![R00.1.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Itrace/photo_2019-03-30_18-00-30.jpg "Reunião")
 
-###  R002 - Primeira reunião
+###  R002 - Segunda reunião
 ![R00.1.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Itrace/photo_2019-03-30_18-37-33.jpg "Reunião")
