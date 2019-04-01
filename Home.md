@@ -40,7 +40,7 @@ O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software 
 | Mikhaelle de Carvalho Bueno| 15/0018673 | [mikhaelle](https://github.com/Mikhaelle) |
 
 ## Comunicação
-O Telegram é o principal meio de contato com os membros do grupo, pelo aplicativo é definida a separação de conteúdo de cada dinâmica, marcação de encontros presenciais e não presenciais e demais discussões envolvendo a disciplina.
+Utilizamos o Telegram como principal meio de contato com os membros do grupo, atráves dele são definidas horários das reuniões presenciais e online, distribuição de tarefas em aberto, avisos, discussões acerca do andamento da disciplina e etc...
 As reuniões online são feitas através da plataforma da Google Hangouts.
 
 ## Como trabalhamos
