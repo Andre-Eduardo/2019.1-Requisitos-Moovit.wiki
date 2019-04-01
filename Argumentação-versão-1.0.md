@@ -13,4 +13,10 @@
 
 ***
 ###  AR003 - Organização das atividades
-![AR002.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/argumenta%C3%A7%C3%A3o/Argumenta%C3%A7%C3%A3o3.png "Organização das atividades")
+![AR003.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/argumenta%C3%A7%C3%A3o/Argumenta%C3%A7%C3%A3o3.png "Organização das atividades")
+
+***
+
+###  AR004 - Login Usuário
+
+![AR004.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/argumenta%C3%A7%C3%A3o/Argumenta%C3%A7%C3%A3o-Login.png "Login Usuário")
