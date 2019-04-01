@@ -53,8 +53,8 @@ De acordo com Andre Monk e Steve Howard[1], estes são os elementos para uma boa
 ## [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.1)
 ## [Versão 1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2)
 # 5. Itrace
-## [Esboço 1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Itrace-v1.0)
-## [Reuniões](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Itrace-R)
+## [Esboço 1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Esbo%C3%A7o-Itrace)
+## [Reuniões](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Itrace-Reuni%C3%B5es)
 
 # 6. Conclusão
 
