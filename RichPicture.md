@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|30/04/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
-|31/04/2019|1.0|Adição de conteúdo|Matheus Toscano|
+|30/03/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
+|31/03/2019|1.1|Adição de conteúdo|Matheus Toscano|
 
 ***
 
@@ -51,8 +51,11 @@ De acordo com Andre Monk e Steve Howard[1], estes são os elementos para uma boa
 ## [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.1)
 ## [Versão 1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2)
 # 5. Itrace
-## [Rastreabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Itrace)
+## [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Itrace)
 # 6. Conclusão
+
+A RickPicture expõe os fluxos seguidos no funcionamento do aplicativo e na utilização do usuário de uma forma clara e divertida, o que faz com que todo o time tenha uma visão alinhada sobre o projeto.
+
 # 7. Referência
 1. HOWARD, Andrew Monk. Steve.**The Rich Picture: A Tool for Reasoning About Work Context**. Interactions. 1998.
 
