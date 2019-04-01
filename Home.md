@@ -8,7 +8,7 @@
 |30/03/2019|1.1|Adição de conteúdo|Marcos Vinícius Rodrigues|
 |30/03/2019|1.2|Atualização|Mikhaelle Bueno|
 |30/03/2019|1.3|Atualização das políticas de commit e branch|Mikhaelle Bueno|
-|30/03/2019|1.3|Atualizações de informações sobre o Moovit|Gustavo Moreira|
+|01/04/2019|1.3|Atualizações de informações sobre o Moovit|Gustavo Moreira|
 
 
 ***
