@@ -1,8 +1,9 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |30/03/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
-|31/03/2019|1.1|Adição de conteúdo|Matheus Toscano|
-|31/03/2019|1.2|revisão de conteúdo|Mikhaelle Bueno|
+|31/03/2019|1.1|Adição de RichPicture 1.1 e 1.2|Fabiana Ribas|
+|31/03/2019|1.2|Adição de conteúdo|Matheus Toscano|
+|31/03/2019|1.3|revisão de conteúdo|Mikhaelle Bueno|
 ***
 
 # Sumário
