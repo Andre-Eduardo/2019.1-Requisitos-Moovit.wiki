@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |30/04/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
+|31/04/2019|1.1|Adição de conteúdo|Andre Eduardo |
 
 ***
 ###  AR001 - Usuário RichPicture
@@ -9,3 +10,7 @@
 ***
 ###  AR002 - Usuário Mobile e Web
 ![AR002.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/argumenta%C3%A7%C3%A3o/Argumenta%C3%A7%C3%A3o2.png "Usuário Mobile e Web")
+
+***
+###  AR003 - Organização das atividades
+![AR002.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/argumenta%C3%A7%C3%A3o/Argumenta%C3%A7%C3%A3o3.png "Organização das atividades")
