@@ -9,3 +9,6 @@
 ###  RP01.2 - Usuário Mobile Cadastrado e Não cadastrado
 ![RP01.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/richpicture/richpicture_v1.2/RichPicture_v1.2.png "Usuário Mobile Cadastrado e Não cadastrado")
 ***
+###  RP01.2 - Usuário WEB não cadastrado
+![RP01.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/richpicture/richpicture_v1.2/RichPicture_v1.2.png "Usuário WEB não cadastrado")
+***
