@@ -7,7 +7,8 @@
 |30/03/2019|1.0|Criação da Home e adição da logo do Moovit|Fabiana Ribas|
 |30/03/2019|1.1|Adição de conteúdo|Marcos Vinícius Rodrigues|
 |30/03/2019|1.2|Atualização|Mikhaelle Bueno|
-|30/03/2019|2.0|Atualização das políticas de commit e branch|Mikhaelle Bueno|
+|30/03/2019|1.3|Atualização das políticas de commit e branch|Mikhaelle Bueno|
+|30/03/2019|1.3|Atualizações de informações sobre o Moovit|Gustavo Moreira|
 
 
 ***
@@ -17,7 +18,7 @@ O Moovit foi fundado no final de 2011, em Israel. A plataforma oferece aos usuá
 
 O aplicativo permite que a população tenha acesso a trajetos de ônibus, metrô, trem, balsa etc. Entre as funcionalidades da plataforma estão os itinerários das linhas, os horários de chegada e partida, bem como a localização das estações.
 
-De acordo com a companhia, o Moovit conta com 150 milhões de usuários e atende 2.200 cidades em 80 países. No Brasil, a empresa está presente em mais de 200 cidades, incluindo todas as capitais.
+De acordo com a companhia, o Moovit conta com 400 milhões de usuários nas plataformas Android, IOS e Web. Atende 2.700 cidades em 90 países, possui suporte para 45 idiomas. No Brasil, a empresa está presente em mais de 200 cidades, incluindo todas as capitais.
 
 ## Sobre a Escolha do Tema
 O tema foi decidido por votação utilizando o telegram como plataforma.
@@ -40,7 +41,7 @@ O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software 
 | Mikhaelle de Carvalho Bueno| 15/0018673 | [mikhaelle](https://github.com/Mikhaelle) |
 
 ## Comunicação
-Utilizamos o Telegram como principal meio de contato com os membros do grupo, atráves dele são definidas horários das reuniões presenciais e online, distribuição de tarefas em aberto, avisos, discussões acerca do andamento da disciplina e etc...
+Utilizamos o Telegram como principal meio de contato com os membros do grupo, por meio dele são definidas horários das reuniões presenciais e online, distribuição de tarefas em aberto, avisos, discussões acerca do andamento da disciplina e etc...
 As reuniões online são feitas através da plataforma da Google Hangouts.
 
 ## Como trabalhamos
@@ -62,3 +63,7 @@ Serão utilizadas duas _branchs_:
 * **master** - é a _branch_ principal do repositório. Nela só é aceita versões completas dos documentos ex: 1, 2.
 
 * **development** - é a _branch_ que concentrará todas as menores modificações dos documentos que não sejam completas ex: 1.1, 1.2, 2.3.   
+
+## Referências:
+
+1. Site do Moovit - https://www.company.moovit.com/about acesso em 01/04/2019
