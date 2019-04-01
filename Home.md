@@ -4,7 +4,7 @@
 
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|30/03/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
+|30/03/2019|1.0|Criação da Home e adição da logo do Moovit|Fabiana Ribas|
 |30/03/2019|1.1|Adição de conteúdo|Marcos Vinícius Rodrigues|
 |30/03/2019|1.2|Atualização|Mikhaelle Bueno|
 |30/03/2019|2.0|Atualização das políticas de commit e branch|Mikhaelle Bueno|
