@@ -33,7 +33,7 @@ Na segunda reunião foi construída a argumentação coletivamente sobre pontos 
 
 # 4. Argumentação
 ## [Argumentação versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1.0)
-## [Argumentação versão 1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-2.0)
+## [Argumentação versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-2.0)
 
 # 5. Conclusão
 Tomamos algumas decisões importante para o prosseguimento do projeto, como a existência de dois tipos de usuário(web e app) e que iriamos trabalhar separadamente esses dois públicos ao longo do semestre.
