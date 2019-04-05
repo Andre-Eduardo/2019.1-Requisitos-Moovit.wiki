@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|30/04/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
-|30/04/2019|1.1|Introdução, Objetivo, Metodologia, Conclusão e Referência|Mikhaelle Bueno|
+|30/03/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
+|30/03/2019|1.1|Introdução, Objetivo, Metodologia, Conclusão e Referência|Mikhaelle Bueno|
 
 ***
 
