@@ -64,3 +64,5 @@ A RickPicture expõe os fluxos seguidos no funcionamento do aplicativo e na util
 1. HOWARD, Andrew Monk. Steve.**The Rich Picture: A Tool for Reasoning About Work Context**. Interactions. 1998.
 
 2. MULTI-STAKEHOLDERS PARTNERSHIPS, http://www.mspguide.org/tool/rich-picture
+
+3.[Moovit](https://www.solutions.moovit.com/)
