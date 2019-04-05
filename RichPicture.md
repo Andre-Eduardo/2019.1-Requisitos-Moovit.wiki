@@ -65,4 +65,4 @@ A RickPicture expõe os fluxos seguidos no funcionamento do aplicativo e na util
 
 2. MULTI-STAKEHOLDERS PARTNERSHIPS, http://www.mspguide.org/tool/rich-picture
 
-3.[Moovit](https://www.solutions.moovit.com/)
+3. [Moovit](https://www.solutions.moovit.com/)
