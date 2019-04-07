@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |07/04/2019|1.0|Criação da page |Andre Eduardo|
+|07/04/2019|1.1|Adição de conteúdo |Andre Eduardo|
 
 # Sumário
 
@@ -23,4 +24,17 @@ Como ele estava um pouco atrasado, ele estava em busca de uma rota que fosse a m
 |RF| O usuário deve ser avisado quando estiver na hora de descer do ônibus||| 
 |RF|||| 
 
+# Storytelling 2 - Usabilidade
 
+Um usuário que foi visitar um amigo num lugar distante, decidiu utilizar o moovit para auxiliá-lo na volta pra casa. Ele, que não era muito familiarizado com tecnologias, optou pelo moovit pela fácil usabilidade e bonito layout. Como ele já estava perto de um ponto de ônibus, ele gostaria de visualizar as linhas que passavam naquele ponto específico e os seus possíveis horários fixos. Ao chegar no ponto ele esperou cerca de 30 minutos para a linha dele passar, e percebeu que poderia ter ficado mais tempo com o amigo se ele tivesse alguma informação em tempo real da localidade do veículo e o tempo previsto para sua chegada. Ele decidiu compartilhar a informação da rota com algumas pessoas pelo whatsapp e como estava chovendo bastante e difícil a visibilidade ele gostaria de ser notificado em qual parada descer. 
+
+|ID|Requisito|Prioridade| Rastro | 
+|:---|:---|:---|:---| 
+|RF|o app deve ter uma opção de busca por ponto de ônibus 
+||| 
+|RF| o app deve ter um mapa que mostre os pontos de ônibus mais próximos com base na localização do usuário || 
+|RF|o app deve ter informações estimadas sobre os horários das linhas de ônibus|| 
+|RF| O app deve ter informações em tempo real dos horários das linhas de ônibus||| 
+|RF|o app deve ter a opção de compartilhar viagem ||| 
+|RF|O app deve ter uma interface intuitiva   ||| 
+|RF|O app deve ter um layout agradável e bonito.  ||| 
