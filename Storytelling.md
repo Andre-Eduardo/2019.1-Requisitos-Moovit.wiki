@@ -8,6 +8,9 @@
 
 2. [Storytelling 1 - Definindo rotas ]() 
 
+# Introdução
+
+# Storytelling 1 - Definindo rotas
 Um usuário que estava em viagem para uma entrevista de emprego num lugar onde ele não conhecia bem, decidiu fazer o uso do moovit para auxiliá-lo nesta tarefa. Como ele não sabia as linhas de ônibus que passavam naquele local, nem onde eram os pontos de ônibus mais próximos, decidiu fazer a busca pela caixa de pesquisa. Pelo fato dele não conhecer a cidade ele não sabia direito onde estava e decidiu usar como ponto de partida a sua localização atual. 
 Como ele estava um pouco atrasado, ele estava em busca de uma rota que fosse a mais rápida e com medo de se confundir ele gostaria de ser avisado em qual parada descer. 
  
