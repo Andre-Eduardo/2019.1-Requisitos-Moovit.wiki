@@ -27,9 +27,9 @@ Deve ser desenvolvido um controle que identifique todas as pessoas que receberã
 
 ### 3. Questionários 
 
-* [QUEST01](https://docs.google.com/forms/d/e/1FAIpQLSe63VUyyIpkkC1KsmCtAYrAwesKi-EKkb_ltg30r__8a3xbMQ/viewform) (Formulário Fabiana Ribas)
-* [QUEST02]( https://docs.google.com/forms/d/e/1FAIpQLSeiHvImZc9et9Q-GilckzK0uwJEgCjgQGGw50xCrsHgRQvl7w/viewform) (Formulário Ingrid Galvão)
-* [QUEST03](https://docs.google.com/forms/d/e/1FAIpQLSce0Tyen7unAOJrhq17ilDIX2zuaq0tEI-pNP0LEe6jZSiJIA/viewform) (Formulário Mikhaelle Bueno)
+* [QUEST01](https://docs.google.com/forms/d/e/1FAIpQLSe63VUyyIpkkC1KsmCtAYrAwesKi-EKkb_ltg30r__8a3xbMQ/viewform) (Questionário no Google Forms por Fabiana Ribas)
+* [QUEST02]( https://docs.google.com/forms/d/e/1FAIpQLSeiHvImZc9et9Q-GilckzK0uwJEgCjgQGGw50xCrsHgRQvl7w/viewform) (Questionário no Google Forms por Ingrid Galvão)
+* [QUEST03](https://docs.google.com/forms/d/e/1FAIpQLSce0Tyen7unAOJrhq17ilDIX2zuaq0tEI-pNP0LEe6jZSiJIA/viewform) (Questionário no Google Forms por Mikhaelle Bueno)
 
 ### 4. Referências
 
