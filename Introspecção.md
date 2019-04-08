@@ -1,7 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |08/04/2019|1.0|Criação da page |Matheus Toscano|
-|08/04/2019|1.1|Adicionando Metodologia |Matheus Toscano|
 
 ##  Sumário
 
