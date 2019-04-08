@@ -24,3 +24,5 @@ Está técnica requer que o analista de requisitos desenvolva requisitos baseado
 
 ### 4. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+
+KHAN, QadeeM; UL-ARIF, Samir. REQUIREMENTS ENGINEERING PROCESSES, TOOLS/TECHNOLOGIES, & METHODOLOGIES.  International Journal of Reviews in Computing. 2009-2010 
