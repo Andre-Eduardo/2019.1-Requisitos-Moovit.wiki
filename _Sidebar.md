@@ -7,3 +7,4 @@
 ### Módulo II - Técnicas Elicitação de Requisitos
 * [Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)
 * [Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling)
+* [Entrevista](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Entrevista)
