@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |05/04/2019|1.0|Criação da page |Fabiana Ribas|
+|08/04/2019|1.0|Criação da page |Ingrid Galvão|
 
 # Sumário
 
@@ -15,3 +16,29 @@
 5. [Conclusão]()
 
 6. [Referências]()
+
+### 1. Introdução
+
+### 2. Objetivo
+
+### 3. Metodologia
+
+Existem vários tipos de questionários que podem ser utilizados. Entre estes podemos listar: múltipla escolha, lista de verificação e questões com espaços em branco. O questionário deve ser desenvolvido de forma a minimizar o tempo gasto em sua resposta.
+
+Na fase de preparação do questionário deve ser indicado o tipo de informação que se deseja obter. Assim que os requisitos forem definidos o analista deve elaborar o questionário com questões de forma simples, clara e concisa, deixar espaço suficiente para as repostas que forem descritivas e agrupar as questões de tópicos específicos em um conjunto com um título especial. O questionário deve ser acompanhado por uma carta explicativa, redigida por um alto executivo, para enfatizar a importância dessa pesquisa para a organização.
+
+Deve ser desenvolvido um controle que identifique todas as pessoas que receberão os questionários. A distribuição deve ocorrer junto com instruções detalhadas sobre como preenchê-lo e ser indicado claramente o prazo para devolução do questionário. Ao analisar as respostas dos participantes é feito uma consolidação das informações fornecidas no questionário, documentando as principais descobertas e enviando uma cópia com estas informações para o participante como forma de consideração pelo tempo dedicado a pesquisa.
+
+
+
+### 4. Questionários 
+
+https://docs.google.com/forms/d/e/1FAIpQLSe63VUyyIpkkC1KsmCtAYrAwesKi-EKkb_ltg30r__8a3xbMQ/viewform
+
+https://docs.google.com/forms/d/e/1FAIpQLSeiHvImZc9et9Q-GilckzK0uwJEgCjgQGGw50xCrsHgRQvl7w/viewform
+
+https://docs.google.com/forms/d/e/1FAIpQLSce0Tyen7unAOJrhq17ilDIX2zuaq0tEI-pNP0LEe6jZSiJIA/viewform
+
+### 5. Conclusão
+
+### 6. Referências
