@@ -22,8 +22,8 @@ A entrevista é uma das técnicas tradicionais mais simples de utilizar e que pr
 
 As seguintes diretrizes podem ser de grande auxilio na direção de entrevistas bem sucedidas com o usuário: desenvolver um plano geral de entrevistas, certificar-se da autorização para falar com os usuários, planejar a entrevista para fazer uso eficiente do tempo, utilizar ferramentas automatizadas que sejam adequadas, tentar descobrir que informação o usuário está mais interessado e usar um estilo adequado ao entrevistar.
 
-### 3. Entrevistados
-* ENT01 -[Isadora da Cruz](www.com)
+### 3. Entrevistas
+* ENT01 -[Isadora da Cruz](www.com)(PDF)
 
 ### 4. Referências
 https://www.devmedia.com.br/tecnicas-para-levantamento-de-requisitos
