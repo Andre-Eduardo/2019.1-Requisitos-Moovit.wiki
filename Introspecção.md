@@ -34,7 +34,20 @@ Está técnica requer que o analista de requisitos desenvolva requisitos baseado
 |9| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should| 
 
 * ### INT02 - Usuário sabe a linha que deve pegar.
-* ### INT03 - Usuário segue a mesma rota de forma recorrente.
+|ID|Requisito|Prioridade|
+|:---|:---|:---|
+|1| Deve ser possível selecionar uma lista com as linhas de ônibus|Must| 
+|2| Deve ser possível pesquisar por uma linha |Must| 
+|3| Deve ser possível mostrar a cor do ônibus dessa linha|Could| 
+|4| Deve ser possível mostrar o início e o destino dessa linha|Must|
+|5| Deve ser possível detalhar o trajeto dessa linha em um mapa|Must| 
+|6| Deve ser possível alterar o sentindo desssa linha|Must|
+|7| Deve ser possível apresentar em ordem cada parada do trajeto dessa linha|Could|
+|8| Deve ser possível mostrar os horarios em que a linha passa por determinada parada do trajeto|Must|
+|9| Deve ser possível ler notícias/alertas sobre esta linha|Should|
+ 
+
+* ### INT03 - Usuário quer relatar condição do ônibus.
 
 ### 4. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
