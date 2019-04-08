@@ -47,7 +47,6 @@ Está técnica requer que o analista de requisitos desenvolva requisitos baseado
 |8| Deve ser possível mostrar os horarios em que a linha passa por determinada parada do trajeto|Must|
 |9| Deve ser possível ler notícias/alertas sobre esta linha|Should|
  
-
 * ### INT03 - Usuário quer relatar condição do ônibus.
 
 ### 4. Referências
