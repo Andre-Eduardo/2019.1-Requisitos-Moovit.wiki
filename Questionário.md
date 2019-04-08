@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |05/04/2019|1.0|Criação da page |Fabiana Ribas|
-|08/04/2019|1.0|Criação da page |Ingrid Galvão|
+|08/04/2019|1.0|Metodologia e Questionários |Ingrid Galvão|
 
 # Sumário
 
