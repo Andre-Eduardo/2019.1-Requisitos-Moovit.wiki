@@ -8,7 +8,7 @@
 
 2. [Metodologia]()
 
-3. [Introspecões]()
+3. [Introspeccões]()
 
 4. [Referências]()
 
