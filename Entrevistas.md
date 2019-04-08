@@ -22,10 +22,8 @@ A entrevista é uma das técnicas tradicionais mais simples de utilizar e que pr
 
 As seguintes diretrizes podem ser de grande auxilio na direção de entrevistas bem sucedidas com o usuário: desenvolver um plano geral de entrevistas, certificar-se da autorização para falar com os usuários, planejar a entrevista para fazer uso eficiente do tempo, utilizar ferramentas automatizadas que sejam adequadas, tentar descobrir que informação o usuário está mais interessado e usar um estilo adequado ao entrevistar.
 
-Para planejar a entrevista é necessário que antes dela sejam coletados e estudados todos os dados pertinentes à discussão, como formulários, relatórios, documentos e outros. Dessa forma, o analista estará bem contextualizado e terá mais produtividade nos assuntos a serem discutidos na entrevista.
-
-### 3. Entrevistas
-
+### 3. Entrevistados
+* ENT01 -[Isadora da Cruz](www.com)
 
 ### 4. Referências
 https://www.devmedia.com.br/tecnicas-para-levantamento-de-requisitos
