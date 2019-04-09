@@ -27,4 +27,5 @@ As seguintes diretrizes podem ser de grande auxilio na direção de entrevistas 
 * ENT01 -[Isadora da Cruz](https://www.pdfhost.net/index.php?Action=Download&File=5df86daf2bda445ba582c3bb64016012) (PDF download)
 
 ### 4. Referências
-https://www.devmedia.com.br/tecnicas-para-levantamento-de-requisitos
+* https://www.devmedia.com.br/tecnicas-para-levantamento-de-requisitos
+* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
