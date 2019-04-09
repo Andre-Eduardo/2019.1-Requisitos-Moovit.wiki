@@ -39,12 +39,27 @@
 ###  Questão 11
 ![QS11](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q11.jpeg "QS11")
 ***
-###  Questão 11
-![QS11](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q11.jpeg "QS11")
+###  Questão 12
+![QS12](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q12.jpeg "QS12")
 ***
-###  Questão 11
-![QS11](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q11.jpeg "QS11")
+###  Questão 13
+![QS13](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q13.jpeg "QS13")
 ***
-###  Questão 11
-![QS11](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q11.jpeg "QS11")
+###  Questão 14
+![QS14](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q14.jpeg "QS14")
+***
+###  Questão 15
+![QS15](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q15.jpeg "QS15")
+***
+###  Questão 16
+![QS16](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q16.jpeg "QS16")
+***
+###  Questão 17
+![QS17](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q17.jpeg "QS17")
+***
+###  Questão 18
+![QS18](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q18.jpeg "QS18")
+***
+###  Questão 19
+![QS19](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q19.jpeg "QS19")
 ***
