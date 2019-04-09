@@ -2,15 +2,13 @@
 |:---|:---|:---|:---|
 |07/04/2019|1.0|Criação da page |Andre Eduardo|
 |07/04/2019|1.1|Adição de conteúdo |Andre Eduardo|
+|09/04/2019|1.2|Adição de conteúdo |Andre Eduardo|
 
-# Sumário
-
-1. [Introdução]()
-
-2. [Storytelling 1 - Definindo rotas ]() 
 
 # Introdução
+O  storytelling pode ser definido como “arte de contar, desenvolver e adaptar histórias”  fazendo uso de certos elementos como,  personagens e ambientes. Na elicitação de requisitos, o storytellin tem o papel de inspirar e motivar as pessoas no processo de construção do conhecimento. 
 
+A equipe realizou dois storytelling por meio da transcrição de histórias, contadas por colegas dos integrantes do grupo. Durante a narração das histórias os integrantes do grupo faziam anotações que posteriormente foram utilizadas como base para transcrição.  
 # Storytelling 1 - Definindo rotas
 Um usuário que estava em viagem para uma entrevista de emprego num lugar onde ele não conhecia bem, decidiu fazer o uso do moovit para auxiliá-lo nesta tarefa. Como ele não sabia as linhas de ônibus que passavam naquele local, nem onde eram os pontos de ônibus mais próximos, decidiu fazer a busca pela caixa de pesquisa. Pelo fato dele não conhecer a cidade ele não sabia direito onde estava e decidiu usar como ponto de partida a sua localização atual. 
 Como ele estava um pouco atrasado, ele estava em busca de uma rota que fosse a mais rápida e com medo de se confundir ele gostaria de ser avisado em qual parada descer. 
@@ -36,5 +34,5 @@ Um usuário que foi visitar um amigo num lugar distante, decidiu utilizar o moov
 |RF|o app deve ter informações estimadas sobre os horários das linhas de ônibus|| 
 |RF| O app deve ter informações em tempo real dos horários das linhas de ônibus||| 
 |RF|o app deve ter a opção de compartilhar viagem ||| 
-|RF|O app deve ter uma interface intuitiva   ||| 
-|RF|O app deve ter um layout agradável e bonito.  ||| 
+|RNF|O app deve ter uma interface intuitiva   ||| 
+|RNF|O app deve ter um layout agradável e bonito.  ||| 
