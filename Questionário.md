@@ -1,7 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |05/04/2019|1.0|Criação da page |Fabiana Ribas|
-|08/04/2019|1.0|Metodologia e Questionários |Ingrid Galvão|
+|08/04/2019|1.1|Metodologia e Questionários |Ingrid Galvão|
+|09/04/2019|1.2|Resultados dos questionários |Fabiana Ribas|
 
 # Sumário
 
@@ -31,6 +32,11 @@ Deve ser desenvolvido um controle que identifique todas as pessoas que receberã
 * [QUEST02]( https://docs.google.com/forms/d/e/1FAIpQLSeiHvImZc9et9Q-GilckzK0uwJEgCjgQGGw50xCrsHgRQvl7w/viewform) (Questionário no Google Forms por Ingrid Galvão)
 * [QUEST03](https://docs.google.com/forms/d/e/1FAIpQLSce0Tyen7unAOJrhq17ilDIX2zuaq0tEI-pNP0LEe6jZSiJIA/viewform) (Questionário no Google Forms por Mikhaelle Bueno)
 
-### 4. Referências
+### 4. Resultados
+* [RS-QUEST01]() (Resultado do questionário no Google Forms por Fabiana Ribas)
+* [RS-QUEST02]( ) (Resultado do questionário no Google Forms por Ingrid Galvão)
+* [RS-QUEST03]() (Resultado do questionário no Google Forms por Mikhaelle Bueno)
 
-https://www.devmedia.com.br/tecnicas-para-levantamento-de-requisitos/9151
+### 5. Referências
+* https://www.devmedia.com.br/tecnicas-para-levantamento-de-requisitos/9151
+* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
