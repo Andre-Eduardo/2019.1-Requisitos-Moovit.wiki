@@ -33,9 +33,18 @@
 ###  Questão 9
 ![QS9](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q9.jpeg "QS9")
 ***
-###  Questão 9
-![QS9](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q9.jpeg "QS9")
+###  Questão 10
+![QS10](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q10.jpeg "QS10")
 ***
-###  Questão 9
-![QS9](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q9.jpeg "QS9")
+###  Questão 11
+![QS11](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q11.jpeg "QS11")
+***
+###  Questão 11
+![QS11](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q11.jpeg "QS11")
+***
+###  Questão 11
+![QS11](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q11.jpeg "QS11")
+***
+###  Questão 11
+![QS11](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/questionario/q11.jpeg "QS11")
 ***
