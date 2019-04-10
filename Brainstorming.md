@@ -36,6 +36,7 @@ Existem regras a serem seguidas em uma sessão de **Brainstorming**. São elas:
 # 4. Brainstorming
 ## [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming-Vers%C3%A3o-1.0)
 ## [Versão 1.1](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming-rota_v1.1)
+## [Versão 1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming-Vers%C3%A3o-2.0)
 
 # 5. Conclusão
 
