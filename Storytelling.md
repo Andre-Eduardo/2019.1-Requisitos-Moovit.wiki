@@ -4,7 +4,14 @@
 |07/04/2019|1.1|Adição de conteúdo |Andre Eduardo|
 |09/04/2019|1.2|Adição de conteúdo |Andre Eduardo|
 |10/04/2019|1.3|Adição de conteúdo |Arthur Rodrigues|
+|10/04/2019|1.4|Revisão de conteúdo|Arthur Rodrigues|
 
+
+|Nome|Papel|Observação|
+|:---|:---|:---|:---|
+|André|Anotações|Membro da equipe|
+|Arthur|Anotações|Membro da equipe|
+|Bruno|Narrador|Usuário do app|
 
 # Introdução
 O  storytelling pode ser definido como “arte de contar, desenvolver e adaptar histórias”  fazendo uso de certos elementos como,  personagens e ambientes. Na elicitação de requisitos, o storytellin tem o papel de inspirar e motivar as pessoas no processo de construção do conhecimento. 
@@ -43,16 +50,16 @@ Ao ir para a página de resultados, Bruno ali viu que podia alterar a qualquer m
 |:---|:---|:---|:---| 
 |RF|O app deve ter uma opção de busca por caixa de pesquisa|Must|Story|
 |RNF|O app deve ser compatível com diferentes sistemas|Must|Story|
-|RNF|O app deve ter uma interface intuitiva   |Must|Story|
+|RNF| O app deve preservar os dados do usuário de modo que o usuário fique mais confortável ao utilizar|Must|Story|
 |RF|O app deve ter a opção de marcar no mapa o seu lugar de partida|Must|Story|
 |RF|O app não deve exigir uma autenticação de usuário para executar as principais funcionalidades |Must|Story|
 |RF|O app deve ter informações em tempo real dos horários das linhas de ônibus|Must|Story|
 |RNF|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo|Should|Story|
+|RNF|O app deve ter uma interface intuitiva   |Should|Story|
 |RF|O app deve coletar dados de localização do usuário, se o mesmo autorizar, quando ele estiver ou não usando o aplicativo |Should|Story|
-|RNF|O app deve ter um layout agradável e bonito.  |Should|Story|
 |RF|O app deve ter a opção de criar conta|Should|Story|
-|RF|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|Should|Story|
 |RNF|O app deve exigir pouco espaço de armazenamento|Could|Story|
+|RNF|O app deve ter um layout agradável e bonito.  |Could|Story|
 |RF|O app deve ter a opção de compartilhar viagem |Would|Story|
-
+|RF|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|Would|Story|
 
