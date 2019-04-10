@@ -4,7 +4,7 @@
 
 # Sumário
 
-1. [Introdução](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#1-introdu%C3%A7%C3%A3o)
+1. [Introdução](/https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#1-introdu%C3%A7%C3%A3o)
 
 2. [Objetivo](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#2-objetivo)
 
