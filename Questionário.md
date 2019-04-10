@@ -4,6 +4,7 @@
 |08/04/2019|1.1|Metodologia e Questionários |Ingrid Galvão|
 |09/04/2019|1.2|Resultados dos questionários |Fabiana Ribas|
 |10/04/2019|1.3|Adicionando questionário 4 |Fabiana Ribas|
+|10/04/2019|1.3|Adicionando resposta questionário 4 |Ingrid Galvão|
 
 # Sumário
 
