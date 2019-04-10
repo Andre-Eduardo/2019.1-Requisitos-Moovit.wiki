@@ -33,13 +33,13 @@ Alguem que quer ir á um local definido, tem o endereço, tem até pontos de ref
 |ID|Requisito|Prioridade|
 |:---|:---|:---|
 |1| Deve ser possível digitar o endereço do local de destino|Must| 
-|`2`| Deve ser possível mostrar imagens de pontos de referência conhecidos proximos ao destino|Could|
+|`2`| `Deve ser possível mostrar imagens de pontos de referência conhecidos proximos ao destino`|Could|
 |3| Deve ser possível ter acesso ao gps do celular |Must| 
-|`4`| Deve ser possível atualizar em tempo real a posição e tempo até a chegada|Should|
+|`4`| `Deve ser possível atualizar em tempo real a posição e tempo até a chegada`|Should|
 |5| Deve ser possível selecionar uma hora especifica para iniciar o trajeto|Should| 
 |6| Deve ser possível filtrar o meio de transporte a ser utilizado|Must|
 |7| Deve ser possível sugerir mais de um trajeto até o destino|Should| 
-|`8`| Deve ser possível mostrar o valor total em reais gasto em passagem até o destino|Should|
+|`8`| `Deve ser possível mostrar o valor total em reais gasto em passagem até o destino`|Should|
 |9| Deve ser possível apresentar em ordem cada transporte necessário para chegar ao destino|Must|
 |10| Deve ser possível compartilhar o trajeto selecionado em aplicativos de bate papo|Could|
 |11| Deve ser possível alertar o passageiro quando próximo ao destino|Must|
@@ -69,9 +69,9 @@ Alguem que utiliza bastante aplicativos de mobilidade urbana, e acha importante 
 |:---|:---|:---|
 |1| Deve ser possível ser informado sobre as condições do tranporte|Must| 
 |2| Deve ser possível fazer reclamações sobre as condições do transporte |Must| 
-|`3`| Deve ser possível ter contato direto com um sac da empresa que faz o transporte|Should| 
+|`3`| `Deve ser possível ter contato direto com um sac da empresa que faz o transporte`|Should| 
 |4| Deve ser possível ter um sistema que recompense o usuario que contribua com informações|Should|
-|`5`| Deve ser possível premiar ao final de um período quem mais contribuiu com a plataforma|Could|
+|`5`| `Deve ser possível premiar ao final de um período quem mais contribuiu com a plataforma`|Could|
 
 ### 4. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
