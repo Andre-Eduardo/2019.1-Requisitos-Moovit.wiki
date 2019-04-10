@@ -1,8 +1,9 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |07/04/2019|1.0|Criação da page |Ingrid Galvão|
-|07/04/2019|1.1|Metodologia e entrevistas |Ingrid Galvão|
+|07/04/2019|1.1|Metodologia e entrevista com Isadora Galvão |Ingrid Galvão|
 |09/04/2019|1.2|Revisão da pagina |Fabiana Ribas|
+|10/04/2019|1.1|Entrevista com Rafaella Junqueira |Ingrid Galvão|
 
 ##  Sumário
 
@@ -25,8 +26,8 @@ A entrevista é uma das técnicas tradicionais mais simples de utilizar e que pr
 As seguintes diretrizes podem ser de grande auxilio na direção de entrevistas bem sucedidas com o usuário: desenvolver um plano geral de entrevistas, certificar-se da autorização para falar com os usuários, planejar a entrevista para fazer uso eficiente do tempo, utilizar ferramentas automatizadas que sejam adequadas, tentar descobrir que informação o usuário está mais interessado e usar um estilo adequado ao entrevistar.
 
 ### 3. Entrevistas
-* ENT01 -[Isadora da Cruz](https://www.pdfhost.net/index.php?Action=Download&File=5df86daf2bda445ba582c3bb64016012) (PDF download)
-* ENT02 -[Rafaella Junqueira](https://www.pdfhost.net/index.php?Action=Download&File=0ce775a87e5da06d0c834235355c5282)(PDF download)
+* ENT01 - [Isadora da Cruz](https://www.pdfhost.net/index.php?Action=Download&File=5df86daf2bda445ba582c3bb64016012) (PDF download)
+* ENT02 - [Rafaella Junqueira](https://www.pdfhost.net/index.php?Action=Download&File=0ce775a87e5da06d0c834235355c5282)(PDF download)
 
 ### 4. Referências
 * https://www.devmedia.com.br/tecnicas-para-levantamento-de-requisitos
