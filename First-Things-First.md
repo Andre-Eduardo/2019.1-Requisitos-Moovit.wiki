@@ -1,10 +1,11 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |10/04/2019|1.0|Criação e edição de conteúdo|Mikhaelle Bueno|
+|10/04/2019|1.0|Revisão dos links|Gustavo Duarte Moreira|
 
 # Sumário
 
-1. [Introdução](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#1-introducao)
+1. [Introdução](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#1-introdução)
 
 2. [Objetivo](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#2-objetivo)
 
@@ -12,9 +13,9 @@
 
 4. [First Things First](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First/_edit#4-brainstorming)
 
-5. [Conclusão](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First/_edit#5-conclus%C3%A3o)
+5. [Conclusão](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First/_edit#5-conclusão)
 
-6. [Referências](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First/_edit#6-refer%C3%AAncias)
+6. [Referências](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First/_edit#6-referências)
 
 # 1. Introdução
 O **First Things First**(em português "primeiras coisas primeiro") é uma técnica de priorização de requisitos que equilibra os benefícios de cada função contra seus custos, defini as implicações que serão acarretadas na arquitetura, alinha requisitos e regras de negócio e estabelece risco técnico e demais dificuldades associados a um dado requisito.
