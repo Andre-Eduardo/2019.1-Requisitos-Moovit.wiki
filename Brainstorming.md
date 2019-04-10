@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |09/04/2019|1.0|Criação e adição de conteúdo|Gustavo Duarte Moreira|
-|09/04/2019|1.0|Adição de conteúdo|Fabiana Ribas|
+|09/04/2019|1.2|Adição de conteúdo|Fabiana Ribas|
 ***
 
 # Sumário
