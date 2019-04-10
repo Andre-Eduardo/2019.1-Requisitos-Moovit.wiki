@@ -65,7 +65,8 @@ Alguem que utiliza bastante aplicativos de mobilidade urbana, e acha importante 
 |1| Deve ser possível ser informado sobre as condições do tranporte|Must| 
 |2| Deve ser possível fazer reclamações sobre as condições do transporte |Must| 
 |`3`| Deve ser possível ter contato direto com um sac da empresa que faz o transporte|Should| 
-|4| Deve ser possível ter um sistema que recompense o usuario que contribua com informações|Must|
+|4| Deve ser possível ter um sistema que recompense o usuario que contribua com informações|Should|
+|`5`| Deve ser possível premiar ao final de um período quem mais contribuiu com a plataforma|Could|
 
 ### 4. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
