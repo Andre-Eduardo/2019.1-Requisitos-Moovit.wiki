@@ -3,6 +3,7 @@
 |09/04/2019|1.0|Criação e adição de conteúdo|Gustavo Duarte Moreira|
 |09/04/2019|1.2|Adição de conteúdo|Fabiana Ribas|
 |09/04/2019|1.3|Adição das imagens brainstorming |Gustavo Duarte Moreira|
+|10/04/2019|1.3|Edição|Fabiana Ribas|
 ***
 
 # Sumário
