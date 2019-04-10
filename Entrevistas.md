@@ -27,7 +27,7 @@ As seguintes diretrizes podem ser de grande auxilio na direção de entrevistas 
 
 ### 3. Entrevistas
 * ENT01 - [Isadora da Cruz](https://www.pdfhost.net/index.php?Action=Download&File=5df86daf2bda445ba582c3bb64016012) (PDF download)
-* ENT02 - [Rafaella Junqueira](https://www.pdfhost.net/index.php?Action=Download&File=0ce775a87e5da06d0c834235355c5282)(PDF download)
+* ENT02 - [Rafaella Junqueira](https://www.pdfhost.net/index.php?Action=Download&File=0ce775a87e5da06d0c834235355c5282) (PDF download)
 
 ### 4. Referências
 * https://www.devmedia.com.br/tecnicas-para-levantamento-de-requisitos
