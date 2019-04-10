@@ -40,6 +40,9 @@ Alguem que quer ir á um local definido, tem o endereço, tem até pontos de ref
 |11| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should| 
 
 * ### INT02 - Usuário sabe a linha que deve pegar.
+
+Alguem que foi informado para estar em algum lugar mas que a unica informação relevante é a linha do ônibus que passa perto do destino final. Não tem a possibilidade de pesquisar por um endereço pois não conhece.
+
 |ID|Requisito|Prioridade|
 |:---|:---|:---|
 |1| Deve ser possível selecionar uma lista com as linhas de ônibus|Must| 
@@ -53,6 +56,15 @@ Alguem que quer ir á um local definido, tem o endereço, tem até pontos de ref
 |9| Deve ser possível ler notícias/alertas sobre esta linha|Should|
  
 * ### INT03 - Usuário quer relatar condição do ônibus.
+
+Alguem que utiliza bastante aplicativos de mobilidade urbana, e acha importante colaborar com informações que possam ajudar a população.
+
+|ID|Requisito|Prioridade|
+|:---|:---|:---|
+|1| Deve ser possível ser informado sobre as condições do tranporte|Must| 
+|2| Deve ser possível fazer reclamações sobre as condições do transporte |Must| 
+|`3`| Deve ser possível ter contato direto com um sac da empresa que faz o transporte|Should| 
+|4| Deve ser possível ter um sistema que recompense o usuario que contribua com informações|Must|
 
 ### 4. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
