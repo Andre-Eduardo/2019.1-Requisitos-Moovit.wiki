@@ -3,6 +3,7 @@
 |05/04/2019|1.0|Criação da page |Fabiana Ribas|
 |08/04/2019|1.1|Metodologia e Questionários |Ingrid Galvão|
 |09/04/2019|1.2|Resultados dos questionários |Fabiana Ribas|
+|10/04/2019|1.2|Adicionando questionário 4 |Fabiana Ribas|
 
 # Sumário
 
