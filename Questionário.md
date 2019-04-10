@@ -38,7 +38,8 @@ Deve ser desenvolvido um controle que identifique todas as pessoas que receberã
 
 ### 4. Resultados
 * [RS-QUEST01](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Resultado-do-Questionário-1) (Resultado do questionário no Google Forms por Fabiana Ribas)
-* [RS-QUEST02]( ) (Resultado do questionário no Google Forms por Ingrid Galvão)
+* [RS-QUEST02](https://www.pdfhost.net/index.php?Action=Download&File=e45d2b4487ebdc916ee2db2319e663ac
+) (Resultado do questionário no Google Forms por Ingrid Galvão)
 * [RS-QUEST03]() (Resultado do questionário no Google Forms por Mikhaelle Bueno)
 * [RS-QUEST04]() (Resultado do questionário no Google Forms por Fabiana Ribas, Ingrid Galvão e Mikhaelle Bueno)
 
