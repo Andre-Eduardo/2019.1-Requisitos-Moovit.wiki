@@ -34,7 +34,7 @@ A metologia segue 8 passos :
 * passo 7: Calcular a prioridade para cada requisito usando: valor % / (custo % * Peso custo + risco % * Peso Risco). O Peso custo e risco aqui utilizados foram de 1.
 * passo 8: Ordenar a lista em ordem decrescente de prioridade.
 
-# 4. Brainstorming
+# 4. Tabela First Things First
 ## [Versão 1.0](https://docs.google.com/spreadsheets/d/1m_QAwoBa_0PupjO_ofeXSBXI0TvPlciYxj9SM9AUjPc/edit?usp=sharing)
 
 # 5. Conclusão
