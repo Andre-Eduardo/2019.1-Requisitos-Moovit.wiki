@@ -1,9 +1,11 @@
 |Data|Versão|Descrição|Autor|
-|:---|:---|:---|:---|
+|:---|:---|:---|:----|
 |08/04/2019|1.0|Criação da page |Matheus Toscano|
 |08/04/2019|1.1|Adição do INT01 e INT02 |Matheus Toscano|
 |10/04/2019|1.2|Adição do INT03 |Matheus Toscano|
 |10/04/2019|1.3|Adição imagem rastreabilidade |Matheus Toscano|
+|10/04/2019|1.4|Adição do INT04 |Marcos Vinícius Rodrigues|
+
 
 ##  Sumário
 
@@ -17,12 +19,12 @@
 
 
 ### 1. Introdução
-A introspecção consiste em entender quais funcionalidades o sistema deve contar para atingir com sucesso sua execução. Um processo de imaginar caracteristicas dentro do sistema que você, como usuário, iria necessitar para executar alguma funcionalidade. Serve como um ponto de partida para as outras técnicas de elicitação.
+A Introspecção consiste em entender quais funcionalidades o sistema deve contar para atingir com sucesso sua execução. Um processo de imaginar caracteristicas dentro do sistema que você, como usuário, iria necessitar para executar alguma funcionalidade. Serve como um ponto de partida para as outras técnicas de elicitação.
 
 ### 2. Metodologia
 Está técnica requer que o analista de requisitos desenvolva requisitos baseados no que ele imagina que os stakeholder, usuarios do sistema querem ou precisam que sejam fornecidos pelo software. Pegando uma funcionalidade do sistema e imaginando como o usuario utilizaria e quais outras funcionalidades poderiam ajuda-lo a cumprir com sucesso uma ação dentro do aplicativo.
 
-Utilizando uma forma de diário enquanto ocorria a introspecção, foi possível organizar de forma fluida e identificar alguns requisitos.
+Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível organizar de forma fluida e identificar alguns requisitos.
 
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/WhatsApp%20Image%202019-04-10%20at%2014.11.05.jpeg)
 
@@ -39,7 +41,7 @@ Alguem que quer ir á um local definido, tem o endereço, tem até pontos de ref
 |4| Deve ser possível ter acesso ao gps do celular |Must| 
 |`5`| `Deve ser possível atualizar em tempo real a posição e tempo até a chegada`|Should|
 |6| Deve ser possível selecionar uma hora especifica para iniciar o trajeto|Should| 
-|7| Deve ser possível filtrar o meio de transporte a ser utilizado|Must|
+|7| Deve ser possível filtrar o meio de transporte a ser utilizado||Must|
 |8| Deve ser possível sugerir mais de um trajeto até o destino|Should| 
 |`9`| `Deve ser possível mostrar o valor total em reais gasto em passagem até o destino`|Should|
 |10| Deve ser possível apresentar em ordem cada transporte necessário para chegar ao destino|Must|
@@ -53,29 +55,65 @@ Alguem que foi informado para estar em algum lugar mas que a unica informação 
 
 |ID|Requisito|Prioridade|
 |:---|:---|:---|
-|1| Deve ser possível selecionar uma lista com as linhas de ônibus|Must| 
-|2| Deve ser possível pesquisar por uma linha |Must| 
+|1| Deve ser possível selecionar uma lista com as linhas de ônibus||Must| 
+|2| Deve ser possível pesquisar por uma linha ||Must| 
 |3| Deve ser possível mostrar a cor do ônibus dessa linha|Could| 
-|4| Deve ser possível mostrar o início e o destino dessa linha|Must|
-|5| Deve ser possível detalhar o trajeto dessa linha em um mapa|Must| 
-|6| Deve ser possível alterar o sentindo desssa linha|Must|
+|4| Deve ser possível mostrar o início e o destino dessa linha||Must|
+|5| Deve ser possível detalhar o trajeto dessa linha em um mapa||Must| 
+|6| Deve ser possível alterar o sentindo desssa linha||Must|
 |7| Deve ser possível apresentar em ordem cada parada do trajeto dessa linha|Could|
-|8| Deve ser possível mostrar os horarios em que a linha passa por determinada parada do trajeto|Must|
+|8| Deve ser possível mostrar os horarios em que a linha passa por determinada parada do trajeto||Must|
 |9| Deve ser possível ler notícias/alertas sobre esta linha|Should|
  
 * ### INT03 - Usuário quer relatar condição do ônibus.
 
-Alguem que utiliza bastante aplicativos de mobilidade urbana, e acha importante colaborar com informações que possam ajudar a população.
+Alguém que utiliza bastante aplicativos de mobilidade urbana, e acha importante colaborar com informações que possam ajudar a população.
 
 |ID|Requisito|Prioridade|
 |:---|:---|:---|
-|1| Deve ser possível ser informado sobre as condições do tranporte|Must| 
-|2| Deve ser possível fazer reclamações sobre as condições do transporte |Must| 
+|1| Deve ser possível ser informado sobre as condições do tranporte||Must|
+|2| Deve ser possível fazer reclamações sobre as condições do transporte ||Must| 
 |`3`| `Deve ser possível ter contato direto com um sac da empresa que faz o transporte`|Should| 
 |4| Deve ser possível ter um sistema que recompense o usuario que contribua com informações|Should|
 |`5`| `Deve ser possível premiar ao final de um período quem mais contribuiu com a plataforma`|Could|
 
+* ### INT04 - Usuário do moovit versão WEB 
+ 
+Levantamento de requisitos atráves da técnica de introspecção para a versão web do moovit. Esses dados serão refinados a partir do levantamento de dados de outras técnicas como exemplos Entrevistas, questionários, Brainstorms e etc.
+
+|ID| Descrição | Comentário |	Prioridade|	Plataforma|	Rastreabilidade|
+| --------- | -------- | --------- | ------- | ------- | ------ |
+| RF00 | Seleção de Localidade país/cidade | O usuário escolhe um país e uma cidade em uma lista e esses dados serão utilizados para filtrar os resultados dos demais campos de pesquisa.| Must | WEB | Introspecção|
+|RF01|	Adicionar local de partida via caixa de pesquisa|O usuário informa pra onde deseja partir via texto.	|Must|	WEB|	Introspecção|
+|RF02|	Adicionar local de destino via caixa de pesquisa| O usuário informa via texto o local de destino.		|Must|WEB|	Introspecção|
+|RF03|	Adicionar local de partida via mapa	|O usuário clica diretamente no mapa o local de partida.	|Must|WEB|	Introspecção|
+|RF04|	Adicionar local de chegada via mapa	|O usuário clica diretamente no mapa o local de destino.	|Must|WEB|	Introspecção|
+|RF05|	Adicionar Linha de onibus/metrô via caixa de pesquisa|	O usuário informa a linha, ou uma cidade e tem como retorno uma lista de linhas.	|Must|WEB|	Introspecção|
+|RF06|	Visualizar alertas emitidos por orgãos competentes.|	Informações sobre alterações de linhas, estações, paradas, horários.	|Must|WEB|	Introspecção|
+|RF07|	Editar idioma da página|	As informações básicas da página devem ser alteradas de acordo com o idioma do usuário.	|Must|WEB|	Introspecção|
+|RF08|	Marcar local de partida no mapa caso adicionado via caixa de pesquisa RF01|	Usuário marca no mapa de maneira direta o local de partida.	|Must|WEB|	Introspecção|
+|RF09|	Marcar local de destino no mapa caso adicionado via caixa de pesquisa RF02|	Usuário marca no mapa de maneira direta o local de chegada.	|Must|WEB|	Introspecção|
+|RF10|	Mostrar caixa com rotas sugeridas e estimativa de tempo pra cada percurso (RF01,...,RF05)|	Mostra uma lista de possíveis trajetos com suas linhas e tempo estimado de acordo com as entradas das (RF01,...,RF05).	|Must|WEB|	Introspecção|
+|RF11|	Mostrar trajeto no mapa com indicações de paradas (RF01,...,RF05)	|Mostra o trajeto selecionado no mapa com suas paradas. 	|Must|WEB|	Introspecção|
+|RF12|	Exibir filtro com tipos de rota e transporte.|	Filtros com opções de trajeto mais rápido, menos paradas, mais caminhada.	|Must|WEB|	Introspecção|
+|RF13|	Exibir filtro com opções de horários e datas de partida e chegada	|Definir horário  e data, de saída, chegada, últimas partidas do dia.	|Must|WEB|	Introspecção|
+|RF14|	Compartilhar resultados da viagem RF10|	Geração de link para compartilhar informações da viagem, caixa para enviar direto para um email específico, integração com messenger.	|Must|WEB|	Introspecção|
+|RF15|	Compartilhar trajeto de determinada linha RF05|	Geração de link para compartilhar informações das linhas, caixa para enviar direto para um email específico, integração com messenger.	|Must|WEB|	Introspecção|
+|RF16|	Compartilhar alerta RF06	|Geração de link para compartilhar alertas, caixa para enviar direto para um email específico, integração com messenger.	|Must|WEB|	Introspecção|
+|RF17|	Compartilhar Local (RF01, ... ,RF04)|	Geração de link para compartilhar informações de locais, caixa para enviar direto para um email específico, integração com messenger.	|Must|WEB|	Introspecção|
+|RF18|	Exibir caixa com links de download do aplicativo mobile	|Links de download da versão mobile Android e IOS.	|Must|WEB|	Introspecção|
+|RF19|	Exibir caixa com link para participação da comunidade mooviter|	Link direto para o cadastro para se tornar um editor do mooviter onde a própria comunidade insere dados e mudanças nas informações do aplicativo principal.	|Must|WEB|	Introspecção|
+|RF20|	Exibir caixa com links para os outros produtos da empresa	|Link à plicação MUMA (Moovit Urban Mobility Analytics) um produto do moovit que faz análises detalhadas do sistema de transporte com foco em Governos e empresas de Transporte.	|Must|WEB|	Introspecção|
+|`RF21`|`	Exibir caixa com informações da empresa e artigos da imprensa `|`	Caixa contendo ícone que leva para uma lista de artigos e notícias relacionadas ao moovit.`|	`Should`	|`WEB`|	`Introspecção`|
+|`RF22`|`	Compartilhar link direto com mais sites e aplicativos`|	`Ao compartilhar algo refentente a aplicação ter acesso de maneira direta a outros aplicativos. Ex: twitter, facebook, whatsapp, telegram...`|`Could`	|`WEB`|`	Introspecção`|
+|`RF23`|	`Reportar informações incorretas.`|	`O usuário deve ser capaz de reportar possíveis erros em trajetos, informações de linhas.`|	`Should`|	`WEB`|	`Introspecção`|
+|`RF24`|	`Link de compartilhamento do próprio aplicativo`|	`A aplicação deve possuir de maneira legível um botão/link que permita o compartilhamento da própria aplicação em outros aplicativos. Ex: twitter, facebook, whatsapp, telegram...`|	`Could`	|`WEB`|`	Introspecção`|
+
+Data:09/04/2019
+
+
 ### 4. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
-KHAN, QadeeM; UL-ARIF, Samir. REQUIREMENTS ENGINEERING PROCESSES, TOOLS/TECHNOLOGIES, & METHODOLOGIES.  International Journal of Reviews in Computing. 2009-2010 
+KHAN, QadeeM; UL-ARIF, Samir. REQUIREMENTS ENGINEERING PROCESSES, TOOLS/TECHNOLOGIES, & METHODOLOGIES.  International Journal of Reviews in Computing. 2009-2010
+					
