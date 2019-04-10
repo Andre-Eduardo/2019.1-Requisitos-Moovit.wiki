@@ -1,0 +1,41 @@
+|Data|Versão|Descrição|Autor|
+|:---|:---|:---|:---|
+|10/04/2019|1.0|Criação e edição de conteúdo|Mikhaelle Bueno|
+
+# Sumário
+
+1. [Introdução](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#1-introdu%C3%A7%C3%A3o)
+
+2. [Objetivo](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#2-objetivo)
+
+3. [Metodologia](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#3-metodologia)
+
+4. [First Things First](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#4-brainstorming)
+
+5. [Conclusão](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#5-conclus%C3%A3o)
+
+6. [Referências](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#6-refer%C3%AAncias)
+
+# 1. Introdução
+O **First Things First**(em português "primeiras coisas primeiro") é uma técnica de priorização de requisitos que equilibra os benefícios de cada função contra seus custos, defini as implicações que serão acarretadas na arquitetura, alinha requisitos e regras de negócio e estabelece risco técnico e demais dificuldades associados a um dado requisito.
+
+# 2. Objetivo
+O **First Things First** tem como objetivo produzir uma tabela que prioriza os requisitos sem que haja desbalanceamento por parte apenas do cliente, do desenvolvedor. Ele envolve 3 papeis, o gerente, o representante dos clientes e o representante do desenvolvimento 
+
+# 3. Metodologia
+A metologia segue 8 passos :
+* passo 1: Listar todos os requisitos em uma tabela, retirando aqueles dependentes de outro requisito
+* passo 2: Estimar o benefício relativo que cada recurso fornece ao cliente ou ao negócio de 1 a 9, em que 1 é o menos significativo
+* passo 3: Estimar a penalidade que o negócio sofreria, se o recurso não for incluído, de 1 a 9, em que 1 é o com menor penalidade
+* passo 4: A Coluna valor total é a soma do (Benefício Relativo * Peso Relativo + Penalidade Relativa * Peso Relativo)
+* passo 5: 
+
+# 4. Brainstorming
+## [Versão 1.0](https://docs.google.com/spreadsheets/d/1m_QAwoBa_0PupjO_ofeXSBXI0TvPlciYxj9SM9AUjPc/edit?usp=sharing)
+
+# 5. Conclusão
+
+
+# 6. Referências
+
+* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
