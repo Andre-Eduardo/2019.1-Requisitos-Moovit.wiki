@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |08/04/2019|1.0|Criação da page |Matheus Toscano|
 |08/04/2019|1.1|Adição do INT01 e INT02 |Matheus Toscano|
+|10/04/2019|1.2|Adição do INT03 |Matheus Toscano|
 
 ##  Sumário
 
