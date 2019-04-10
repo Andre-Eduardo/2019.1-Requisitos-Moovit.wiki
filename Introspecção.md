@@ -33,7 +33,7 @@ Alguem que quer ir á um local definido, tem o endereço, tem até pontos de ref
 
 |ID|Requisito|Prioridade|
 |:---|:---|:---|
-|1| Deve ser possível baixar um pacote inicial que permita o uso sem internet|Should|
+|`1`| `Deve ser possível baixar um pacote inicial que permita o uso sem internet`|Should|
 |2| Deve ser possível digitar o endereço do local de destino|Must| 
 |`3`| `Deve ser possível mostrar imagens de pontos de referência conhecidos proximos ao destino`|Could|
 |4| Deve ser possível ter acesso ao gps do celular |Must| 
