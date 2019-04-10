@@ -21,6 +21,10 @@ A introspecção consiste em entender quais funcionalidades o sistema deve conta
 ### 2. Metodologia
 Está técnica requer que o analista de requisitos desenvolva requisitos baseados no que ele imagina que os stakeholder, usuarios do sistema querem ou precisam que sejam fornecidos pelo software. Pegando uma funcionalidade do sistema e imaginando como o usuario utilizaria e quais outras funcionalidades poderiam ajuda-lo a cumprir com sucesso uma ação dentro do aplicativo.
 
+Utilizando uma forma de diário enquanto ocorria a introspecção, foi possível organizar de forma fluida e identificar alguns requisitos.
+
+
+
 ### 3. Introspecções
 * ### INT01 - Usuário com destino final definido.
 
