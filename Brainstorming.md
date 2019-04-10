@@ -39,6 +39,7 @@ Existem regras a serem seguidas em uma sessão de **Brainstorming**. São elas:
 ## [Versão 1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming-Vers%C3%A3o-2.0)
 
 # 5. Conclusão
+Essa técnica de elicitação de requisitos se mostrou eficiente para elicitar novas ideias. Entretanto para ideias que já se aplicam ao projeto, o Brainstorming não consegue mais explorar novas ideias.
 
 
 # 6. Referências
