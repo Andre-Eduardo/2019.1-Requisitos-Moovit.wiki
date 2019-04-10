@@ -48,6 +48,8 @@ Alguem que quer ir á um local definido, tem o endereço, tem até pontos de ref
 |12| Deve ser possível alertar o passageiro quando próximo ao destino|Must|
 |13| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should| 
 
+*`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
+
 * ### INT02 - Usuário sabe a linha que deve pegar.
 
 Alguem que foi informado para estar em algum lugar mas que a unica informação relevante é a linha do ônibus que passa perto do destino final. Não tem a possibilidade de pesquisar por um endereço pois não conhece.
@@ -63,7 +65,9 @@ Alguem que foi informado para estar em algum lugar mas que a unica informação 
 |7| Deve ser possível apresentar em ordem cada parada do trajeto dessa linha|Could|
 |8| Deve ser possível mostrar os horarios em que a linha passa por determinada parada do trajeto|Must|
 |9| Deve ser possível ler notícias/alertas sobre esta linha|Should|
- 
+
+*`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
+
 * ### INT03 - Usuário quer relatar condição do ônibus.
 
 Alguem que utiliza bastante aplicativos de mobilidade urbana, e acha importante colaborar com informações que possam ajudar a população.
@@ -75,6 +79,8 @@ Alguem que utiliza bastante aplicativos de mobilidade urbana, e acha importante 
 |`3`| `Deve ser possível ter contato direto com um sac da empresa que faz o transporte`|Should| 
 |4| Deve ser possível ter um sistema que recompense o usuario que contribua com informações|Should|
 |`5`| `Deve ser possível premiar ao final de um período quem mais contribuiu com a plataforma`|Could|
+
+*`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
 
 ### 4. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
