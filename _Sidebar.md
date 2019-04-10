@@ -11,5 +11,5 @@
 * [Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 * [Brainsortming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming)
 
-Priorização de Requisitos
+### Priorização de Requisitos
 * [First Things First](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First)
