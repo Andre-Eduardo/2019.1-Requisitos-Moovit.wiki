@@ -22,17 +22,22 @@ Está técnica requer que o analista de requisitos desenvolva requisitos baseado
 
 ### 3. Introspecções
 * ### INT01 - Usuário com destino final definido.
+
+Alguem que quer ir á um local definido, tem o endereço, tem até pontos de referência mas nunca ou pouca vezes foi até o seu destino usando outro meio de transporte que não fosse o carro particular. 
+
 |ID|Requisito|Prioridade|
 |:---|:---|:---|
 |1| Deve ser possível digitar o endereço do local de destino|Must| 
-|2| Deve ser possível ter acesso ao gps do celular |Must| 
-|3| Deve ser possível selecionar uma hora especifica para iniciar o trajeto|Should| 
-|4| Deve ser possível filtrar o meio de transporte a ser utilizado|Must|
-|5| Deve ser possível sugerir mais de um trajeto até o destino|Should| 
-|6| Deve ser possível apresentar em ordem cada transporte necessário para chegar ao destino|Must|
-|7| Deve ser possível compartilhar o trajeto selecionado em aplicativos de bate papo|Could|
-|8| Deve ser possível alertar o passageiro quando próximo ao destino|Must|
-|9| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should| 
+|`2`| Deve ser possível mostrar imagens de pontos de referência conhecidos proximos ao destino|Could|
+|3| Deve ser possível ter acesso ao gps do celular |Must| 
+|`4`| Deve ser possível atualizar em tempo real a posição e tempo até a chegada|Should|
+|5| Deve ser possível selecionar uma hora especifica para iniciar o trajeto|Should| 
+|6| Deve ser possível filtrar o meio de transporte a ser utilizado|Must|
+|7| Deve ser possível sugerir mais de um trajeto até o destino|Should| 
+|8| Deve ser possível apresentar em ordem cada transporte necessário para chegar ao destino|Must|
+|9| Deve ser possível compartilhar o trajeto selecionado em aplicativos de bate papo|Could|
+|10| Deve ser possível alertar o passageiro quando próximo ao destino|Must|
+|11| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should| 
 
 * ### INT02 - Usuário sabe a linha que deve pegar.
 |ID|Requisito|Prioridade|
