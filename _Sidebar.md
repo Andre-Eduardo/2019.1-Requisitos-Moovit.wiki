@@ -9,3 +9,4 @@
 * [Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling)
 * [Entrevistas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Entrevistas)
 * [Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+* [Brainsortming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming)
