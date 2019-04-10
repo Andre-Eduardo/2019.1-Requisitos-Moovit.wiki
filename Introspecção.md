@@ -23,7 +23,7 @@ Está técnica requer que o analista de requisitos desenvolva requisitos baseado
 
 Utilizando uma forma de diário enquanto ocorria a introspecção, foi possível organizar de forma fluida e identificar alguns requisitos.
 
-
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/WhatsApp%20Image%202019-04-10%20at%2014.11.05.jpeg)
 
 ### 3. Introspecções
 * ### INT01 - Usuário com destino final definido.
