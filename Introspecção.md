@@ -28,6 +28,7 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/WhatsApp%20Image%202019-04-10%20at%2014.11.05.jpeg)
 
+
 ### 3. Introspecções
 * ### INT01 - Usuário com destino final definido.
 
@@ -49,6 +50,8 @@ Alguem que quer ir á um local definido, tem o endereço, tem até pontos de ref
 |12| Deve ser possível alertar o passageiro quando próximo ao destino|Must|
 |13| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should| 
 
+*`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
+
 * ### INT02 - Usuário sabe a linha que deve pegar.
 
 Alguem que foi informado para estar em algum lugar mas que a unica informação relevante é a linha do ônibus que passa perto do destino final. Não tem a possibilidade de pesquisar por um endereço pois não conhece.
@@ -64,7 +67,9 @@ Alguem que foi informado para estar em algum lugar mas que a unica informação 
 |7| Deve ser possível apresentar em ordem cada parada do trajeto dessa linha|Could|
 |8| Deve ser possível mostrar os horarios em que a linha passa por determinada parada do trajeto||Must|
 |9| Deve ser possível ler notícias/alertas sobre esta linha|Should|
- 
+
+*`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
+
 * ### INT03 - Usuário quer relatar condição do ônibus.
 
 Alguém que utiliza bastante aplicativos de mobilidade urbana, e acha importante colaborar com informações que possam ajudar a população.
@@ -77,6 +82,7 @@ Alguém que utiliza bastante aplicativos de mobilidade urbana, e acha importante
 |4| Deve ser possível ter um sistema que recompense o usuario que contribua com informações|Should|
 |`5`| `Deve ser possível premiar ao final de um período quem mais contribuiu com a plataforma`|Could|
 
+<<<<<<< HEAD
 * ### INT04 - Usuário do moovit versão WEB 
  
 Levantamento de requisitos atráves da técnica de introspecção para a versão web do moovit. Esses dados serão refinados a partir do levantamento de dados de outras técnicas como exemplos Entrevistas, questionários, Brainstorms e etc.
@@ -111,6 +117,9 @@ Levantamento de requisitos atráves da técnica de introspecção para a versão
 
 Data:09/04/2019
 
+=======
+*`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
+>>>>>>> 4d478644133a7cb8cc6d5c6990f8a0525ad9d5e0
 
 ### 4. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.

@@ -1,20 +1,21 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |10/04/2019|1.0|Criação e edição de conteúdo|Mikhaelle Bueno|
+|10/04/2019|1.0|Revisão dos links|Gustavo Duarte Moreira|
 
 # Sumário
 
-1. [Introdução](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#1-introdu%C3%A7%C3%A3o)
+1. [Introdução](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#1-introdução)
 
-2. [Objetivo](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#2-objetivo)
+2. [Objetivo](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#2-objetivo)
 
-3. [Metodologia](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#3-metodologia)
+3. [Metodologia](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#3-metodologia)
 
-4. [First Things First](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#4-brainstorming)
+4. [First Things First](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#4-tabela-first-things-first)
 
-5. [Conclusão](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#5-conclus%C3%A3o)
+5. [Conclusão](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#5-conclusão)
 
-6. [Referências](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming/_edit#6-refer%C3%AAncias)
+6. [Referências](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First#6-referências)
 
 # 1. Introdução
 O **First Things First**(em português "primeiras coisas primeiro") é uma técnica de priorização de requisitos que equilibra os benefícios de cada função contra seus custos, defini as implicações que serão acarretadas na arquitetura, alinha requisitos e regras de negócio e estabelece risco técnico e demais dificuldades associados a um dado requisito.
@@ -34,7 +35,7 @@ A metologia segue 8 passos :
 * passo 7: Calcular a prioridade para cada requisito usando: valor % / (custo % * Peso custo + risco % * Peso Risco). O Peso custo e risco aqui utilizados foram de 1.
 * passo 8: Ordenar a lista em ordem decrescente de prioridade.
 
-# 4. Brainstorming
+# 4. Tabela First Things First
 ## [Versão 1.0](https://docs.google.com/spreadsheets/d/1m_QAwoBa_0PupjO_ofeXSBXI0TvPlciYxj9SM9AUjPc/edit?usp=sharing)
 
 # 5. Conclusão
