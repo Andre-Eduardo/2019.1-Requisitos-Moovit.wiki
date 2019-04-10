@@ -8,7 +8,7 @@
 
 
 |Nome|Papel|Observação|
-|:---|:---|:---|:---|
+|:---|:---|:---|
 |André|Anotações|Membro da equipe|
 |Arthur|Anotações|Membro da equipe|
 |Bruno|Narrador|Usuário do app|
