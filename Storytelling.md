@@ -3,6 +3,7 @@
 |07/04/2019|1.0|Criação da page |Andre Eduardo|
 |07/04/2019|1.1|Adição de conteúdo |Andre Eduardo|
 |09/04/2019|1.2|Adição de conteúdo |Andre Eduardo|
+|10/04/2019|1.3|Adição de conteúdo |Arthur Rodrigues|
 
 
 # Introdução
@@ -26,16 +27,32 @@ Alguns dias após passar na entrevista de emprego o usuário deu início no trab
 |RF| O usuário deve ser avisado quando estiver na hora de descer do ônibus|Must|Story| 
 |RF|o app pode sugerir adicionar uma rota muito usada aos favoritos|Could|Story| 
 
-# Storytelling 2 - Usabilidade
+# Storytelling 2
 
-Um usuário que foi visitar um amigo num lugar distante, decidiu utilizar o moovit para auxiliá-lo na volta pra casa. Ele, que não era muito familiarizado com tecnologias, optou pelo moovit pela fácil usabilidade e bonito layout. Como ele já estava perto de um ponto de ônibus, ele gostaria de visualizar as linhas que passavam naquele ponto específico e os seus possíveis horários fixos. Ao chegar no ponto ele esperou cerca de 30 minutos para a linha dele passar, e percebeu que poderia ter ficado mais tempo com o amigo se ele tivesse alguma informação em tempo real da localidade do veículo e o tempo previsto para sua chegada. Ele decidiu compartilhar a informação da rota com algumas pessoas pelo whatsapp e como estava chovendo bastante e difícil a visibilidade ele gostaria de ser notificado em qual parada descer. 
+Um certo dia, Bruno, de 22 anos, estudante, precisou fazer uma visita a seu amigo que morava distante de sua cidade. Ele que era familiarizado com tecnologias, decidiu utilizar algum aplicativo que o ajudasse nesta viagem, pois ele não conhecia a cidade do amigo, e por isso ele podia se perder. Ao pesquisar na biblioteca de aplicativos de seu smartphone, encontrou o aplicativo Moovit e decidiu fazer o download, pois a aplicação tinha uma boa avaliação dos usuários; era compatível com o seu dispositivo, devido a versão do sistema operacional do celular dele não ser a mais nova, podia não executar; era leve, e isso era importante pra ele, pois não tinha muito espaço para armazenamento; e o fato de ser gratuito. Ao abrir o app se deparou com uma interface agradável e bonita, e isso ja o fez ele ter uma boa impressão além do fato do aplicativo não exigir uma autenticação do usuário. Como não conhecia o destino para onde estava indo, decidiu colocar o endereço na caixa de pesquisa, que estava localizada no centro da tela, em vez de pesquisar por linhas ou pontos de ônibus.
+
+Ao ir para a página de resultados, Bruno ali viu que podia alterar a qualquer momento o ponto de partida, que por padrão seria a localização dele, se assim ele desse permissão ao aplicativo para coletar esse dado; Ele era cético com essas questões, pois via nos noticiários vários escândalos de empresas que vendiam dados dos usuários, mas ele se sentiu confortável em relação a isso com o aplicativo e decidiu o app coletar seus dados de localização. Bruno optou por marcar no mapa, pois não seria ali, onde ele estava naquele exato momento, o seu ponto de partida. O resultado da busca por rotas foram alguns trajetos que surgiram logo após poucos segundos da solicitação.
+
+ Ao chegar a hora de ir, Bruno optou por escolher linhas que possuiam GPS, para promover uma interação em tempo real e melhorar sua experiência de uso com a aplicação, além de otimizar o seu tempo. Como ele gostava de interagir com o sistema, decidiu apertar em criar uma conta e acabou vinculando a sua conta do Google para reportar possíveis adversidades com sua viagem como a condição dos transportes públicos, se o veículo parou ou não, e viu que poderia ganhar pontos por isso, e com esses pontos subir de nível para deixar de ser iniciante e se tornar um usuário experiente, pois Bruno era competitivo. Ele gostava de dar seus feedbacks e ajudar as pessoas e com isso decidiu cadastrar novos pontos e linhas de ônibus que não existiam anteriormente na aplicação assim contribuindo com a comunidade a mapear a sua cidade e deixar o aplicativo mais rico em informações e informações precisas.
+
+ Bruno então iniciou sua viagem e compartilhou sua rota com seu amigo, para ele saber o horário e onde ele iria descer para ir ao encontro dele.
+
+
 
 |ID|Requisito|Prioridade| Rastro | 
 |:---|:---|:---|:---| 
-|RF|o app deve ter uma opção de busca por ponto de ônibus|Must|Story| 
-|RF| o app deve ter um mapa que mostre os pontos de ônibus mais próximos com base na localização do usuário|Must|Story|
-|RF|o app deve ter informações estimadas sobre os horários das linhas de ônibus|Must|Story|
-|RF| O app deve ter informações em tempo real dos horários das linhas de ônibus|Should|Story| 
-|RF|o app deve ter a opção de compartilhar viagem |Could|Story| 
-|RNF|O app deve ter uma interface intuitiva   |Should|Story| 
-|RNF|O app deve ter um layout agradável e bonito.  |Could|Story| 
+|RF|O app deve ter uma opção de busca por caixa de pesquisa|Must|Story|
+|RNF|O app deve ser compatível com diferentes sistemas|Must|Story|
+|RNF|O app deve ter uma interface intuitiva   |Must|Story|
+|RF|O app deve ter a opção de marcar no mapa o seu lugar de partida|Must|Story|
+|RF|O app não deve exigir uma autenticação de usuário para executar as principais funcionalidades |Must|Story|
+|RF|O app deve ter informações em tempo real dos horários das linhas de ônibus|Must|Story|
+|RNF|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo|Should|Story|
+|RF|O app deve coletar dados de localização do usuário, se o mesmo autorizar, quando ele estiver ou não usando o aplicativo |Should|Story|
+|RNF|O app deve ter um layout agradável e bonito.  |Should|Story|
+|RF|O app deve ter a opção de criar conta|Should|Story|
+|RF|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|Should|Story|
+|RNF|O app deve exigir pouco espaço de armazenamento|Could|Story|
+|RF|O app deve ter a opção de compartilhar viagem |Would|Story|
+
+
