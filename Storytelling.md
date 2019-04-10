@@ -20,11 +20,11 @@ Alguns dias após passar na entrevista de emprego o usuário deu início no trab
 
 |ID|Requisito|Prioridade| Rastro | 
 |:---|:---|:---|:---| 
-|RF|O app deve ter acesso a localização via GPS||| 
-|RF| O usuário deve poder escolher o horário de chegada ao seu destino || 
-|RF|O app deve organizar a exibição dos ônibus pelo tempo de trajeto|| 
-|RF| O usuário deve ser avisado quando estiver na hora de descer do ônibus||| 
-|RF|||| 
+|RF|O app deve ter acesso a localização via GPS|Must|Story| 
+|RF| O usuário deve poder escolher o horário de chegada ao seu destino |Should|Story| 
+|RF|O app deve organizar a exibição dos ônibus pelo tempo de trajeto|Should|Story|
+|RF| O usuário deve ser avisado quando estiver na hora de descer do ônibus|Must|Story| 
+|RF|o app pode sugerir adicionar uma rota muito usada aos favoritos|Could|Story| 
 
 # Storytelling 2 - Usabilidade
 
@@ -32,11 +32,10 @@ Um usuário que foi visitar um amigo num lugar distante, decidiu utilizar o moov
 
 |ID|Requisito|Prioridade| Rastro | 
 |:---|:---|:---|:---| 
-|RF|o app deve ter uma opção de busca por ponto de ônibus 
-||| 
-|RF| o app deve ter um mapa que mostre os pontos de ônibus mais próximos com base na localização do usuário || 
-|RF|o app deve ter informações estimadas sobre os horários das linhas de ônibus|| 
-|RF| O app deve ter informações em tempo real dos horários das linhas de ônibus||| 
-|RF|o app deve ter a opção de compartilhar viagem ||| 
-|RNF|O app deve ter uma interface intuitiva   ||| 
-|RNF|O app deve ter um layout agradável e bonito.  ||| 
+|RF|o app deve ter uma opção de busca por ponto de ônibus|Must|Story| 
+|RF| o app deve ter um mapa que mostre os pontos de ônibus mais próximos com base na localização do usuário|Must|Story|
+|RF|o app deve ter informações estimadas sobre os horários das linhas de ônibus|Must|Story|
+|RF| O app deve ter informações em tempo real dos horários das linhas de ônibus|Should|Story| 
+|RF|o app deve ter a opção de compartilhar viagem |Could|Story| 
+|RNF|O app deve ter uma interface intuitiva   |Should|Story| 
+|RNF|O app deve ter um layout agradável e bonito.  |Could|Story| 
