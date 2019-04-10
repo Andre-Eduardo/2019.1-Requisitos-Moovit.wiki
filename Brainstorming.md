@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |09/04/2019|1.0|Criação e adição de conteúdo|Gustavo Duarte Moreira|
 |09/04/2019|1.2|Adição de conteúdo|Fabiana Ribas|
+|09/04/2019|1.3|Adição das imagens brainstorming |Gustavo Duarte Moreira|
 ***
 
 # Sumário
@@ -33,7 +34,7 @@ Existem regras a serem seguidas em uma sessão de **Brainstorming**. São elas:
 * Para o bom andamento, deve-se reapresentar uma ideia modificada ou combinação de ideias que já foram apresentadas;
 
 # 4. Brainstorming
-
+## [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming-Vers%C3%A3o-1.0)
 
 # 5. Conclusão
 
