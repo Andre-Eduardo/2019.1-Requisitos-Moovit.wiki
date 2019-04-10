@@ -39,10 +39,11 @@ Alguem que quer ir á um local definido, tem o endereço, tem até pontos de ref
 |5| Deve ser possível selecionar uma hora especifica para iniciar o trajeto|Should| 
 |6| Deve ser possível filtrar o meio de transporte a ser utilizado|Must|
 |7| Deve ser possível sugerir mais de um trajeto até o destino|Should| 
-|8| Deve ser possível apresentar em ordem cada transporte necessário para chegar ao destino|Must|
-|9| Deve ser possível compartilhar o trajeto selecionado em aplicativos de bate papo|Could|
-|10| Deve ser possível alertar o passageiro quando próximo ao destino|Must|
-|11| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should| 
+|`8`| Deve ser possível mostrar o valor total em reais gasto em passagem até o destino|Should|
+|9| Deve ser possível apresentar em ordem cada transporte necessário para chegar ao destino|Must|
+|10| Deve ser possível compartilhar o trajeto selecionado em aplicativos de bate papo|Could|
+|11| Deve ser possível alertar o passageiro quando próximo ao destino|Must|
+|12| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should| 
 
 * ### INT02 - Usuário sabe a linha que deve pegar.
 
