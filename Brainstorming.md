@@ -43,4 +43,4 @@ Existem regras a serem seguidas em uma sessão de **Brainstorming**. São elas:
 * Wikipédia - Brainstorming, https://pt.wikipedia.org/wiki/Brainstorming acessado em 09/04/2019
 * Baumgartner, J. (2005). Key factors to successful brainstorming. http://www.jpb.com/creative/keyfactors.php
 * Elkenberry, K. (2007). Brainstorming strategies: Seven questions that spur better solutions. http://www.sideroad.com/Meetings/brainstormingstrategies.html
-* Guide Strategies Brainstorming. https://www.niu.edu/facdev/_pdf/guide/strategies/brainstorming.pdf
+* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
