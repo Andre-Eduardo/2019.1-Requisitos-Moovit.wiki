@@ -13,3 +13,7 @@
 
 ### Priorização de Requisitos
 * [First Things First](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First)
+
+### Modelagem Inicial
+* [Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cenarios)
+* [Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos)
