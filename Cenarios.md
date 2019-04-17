@@ -1,6 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:----|
 |16/04/2019|1.0|Criação da page |André Eduardo|
+|17/04/2019|1.1|Adição de conteúdo |André Eduardo|
+
 
 
 
