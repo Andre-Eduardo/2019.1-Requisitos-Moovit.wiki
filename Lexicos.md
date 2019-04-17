@@ -49,3 +49,10 @@
 **Sinônimos**|  Moovit <br>
 **Noção**| Moovit é um aplicativo gratuito de mobilidade urbana com foco em informações de transporte público e de navegação, desenvolvido pela start-up israelense Tranzmate.
 **Impacto**| Uma grande variedade e quantidade de informações relevantes para a mobilidade urbana em transportes públicos.|
+
+### **<a name="gps">GPS</a>**
+|  |  |
+-|-
+**Sinônimos**|  Localização em tempo real<br>
+**Noção**| O GPS é um sistema de navegação por satélite a partir de um dispositivo móvel, que envia informações sobre a posição de algo em qualquer horário e em qualquer condição climática.
+**Impacto**| informações refentes ao posicionamento em tempo real do [usuário](#usuario), que permite acesso a diversas funcionalidades no [Moovit](#moovit).
