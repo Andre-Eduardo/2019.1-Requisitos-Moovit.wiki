@@ -25,10 +25,10 @@
 
 **Título**| Consultar grade horaria de uma [linha](Lexico#linha) específica |
 -|-
-**Objetivo**| Descrever o processo realizado por um [Usuário](./Léxicos#usuario) do [Moovit](./Léxicos#moovit), que deseja buscar o horario de um meio de trasporte a partir da sua linha.
-**Ator(es)**|  [Usuário](./Léxicos#usuario)
-**Recursos**| Dispositivo que possibilite a utilização da aplicação [web](./Léxicos#web) ou [mobile](./Léxicos#mobile).
-**Pré-condições**| Acesso à internet e acesso ao [Moovit](./Léxicos#moovit).
-**Pós-condições**| O [Usuário ](./Léxicos#Usuario) obtém informações referentes a linha transporte escolhida.
-**Episódios**| O [Usuário](./Léxicos#usuario) clica no botão "Linhas".<br/> O [Usuário](./Léxicos#usuario)  pesquisa uma linha.<br/>O [Usuário](./Léxicos#usuario) seleciona uma opção de linha.<br/> O [Usuário](./Léxicos#usuario) clicla no no link "Grade Horaria Completa"
+**Objetivo**| Descrever o processo realizado por um [Usuário](./Lexicos#usuario) do [Moovit](./Lexicos#usuario), que deseja buscar o horario de um meio de trasporte a partir da sua linha.
+**Ator(es)**|  [Usuário](./Lexicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da aplicação [web](./Lexicos#web) ou [mobile](./Lexicos#mobile).
+**Pré-condições**| Acesso à internet e acesso ao [Moovit](./Lexicos#moovit).
+**Pós-condições**| O [Usuário ](./Lexicos#Usuario) obtém informações referentes a linha transporte escolhida.
+**Episódios**| O [Usuário](./Lexicos#usuario) clica no botão "Linhas".<br/> O [Usuário](./Lexicos#usuario)  pesquisa uma linha.<br/>O [Usuário](./Lexicos#usuario) seleciona uma opção de linha.<br/> O [Usuário](./Lexicos#usuario) clicla no no link "Grade Horaria Completa"
 **Exceções**| A [linha](Lexico#linha) fornecida pode não existir ou não constar no banco de dados.
