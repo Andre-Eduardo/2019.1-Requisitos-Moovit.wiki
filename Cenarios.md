@@ -39,7 +39,7 @@
 **Objetivo**| Descrever o processo realizado por um [Usuário](./Lexicos#usuario) do [Moovit](./Lexicos#usuario), que deseja definir uma [rota](Lexico#rota).
 **Ator(es)**|  [Usuário](./Lexicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da aplicação [web](./Lexicos#web) ou [mobile](./Lexicos#mobile), [Gps](Lexico#gps).
-**Pré-condições**| Acesso à internet, acesso ao [Moovit](./Lexicos#moovit), [localização](Lexico#gps) do [usuario](Lexico#usuario) e do destino final .
+**Pré-condições**| Acesso à internet, acesso ao [Moovit](./Lexicos#moovit), [localização](Lexico#gps) do [usuário](Lexico#usuario) e do destino final .
 **Pós-condições**| O [Usuário ](./Lexicos#Usuario) obtém varias informações referentes a [rota](Lexico#rota) definida.
 **Episódios**| O [Usuário](./Lexicos#usuario) clica na barra de pesquisa "para onde você quer ir?".<br/> O [Usuário](./Lexicos#usuario) digita o endereço, nome do local ou pesquisa no mapa.<br/> O [Usuário](./Lexicos#usuario) seleciona uma das opções sugeridas pelo Moovit .<br/> O [Usuário](./Lexicos#usuario) clica na barra de pesquisa "escolha o local de partida"<br> O [Usuário](./Lexicos#usuario) digita o local, ou insere sua [localização](./Lexicos#gps) atual, ou escolhe no mapa.<br>O [Usuário](./Lexicos#usuario) clica em "Encontrar rotas".
-**Exceções**| A [localização](./Lexicos#gps) fornecida pode não existir ou não constar no banco de dados.<br> O [Gps](./Lexicos#gps) pode estar desabilitado.<br> O [Moovit](./Lexicos#usuario) pode não encontrar rotas para aquela [localização](./Lexicos#gps).
+**Exceções**| A [localização](./Lexicos#gps) fornecida pode não existir ou não constar no banco de dados.<br> O [GPS](./Lexicos#gps) pode estar desabilitado.<br> O [Moovit](./Lexicos#moovit) pode não encontrar rotas para aquela [localização](./Lexicos#gps).
