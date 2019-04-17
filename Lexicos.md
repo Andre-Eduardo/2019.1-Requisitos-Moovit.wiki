@@ -33,7 +33,7 @@
 -|-
 **Sinônimos**| Aplicação Desktop, Aplicação para Computador, Aplicação para notebook <br>
 **Noção**| Aplicação Otimizada para dispositivos que possua um navegador web, que sao utilizados em um desktop.
-**Impacto**| Uma experiência otimizada para computadores, oferecendo assim um maior aproveitamento dos recursos proporcionados pela aplicação, melhorando a experiência do usuário especificamente em um Desktop ou notebook.
+**Impacto**| Uma experiência otimizada para computadores, oferecendo assim um maior aproveitamento dos recursos proporcionados pela aplicação, melhorando a experiência do [usuário](#usuario) especificamente em um Desktop ou notebook.
 
 ### **<a name="mobile">Aplicação Mobile</a>**
 |  |  |
