@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:----|
 |16/04/2019|1.0|Criação da page |André Eduardo|
+|17/04/2019|1.1|Adição de conteúdo |André Eduardo|
 
 
 
@@ -41,3 +42,10 @@
 **Sinônimos**|  Aplicação para Celular, Aplicativo, App <br>
 **Noção**| Aplicação desenvolvida com foco com para usabilidade em um dispositivo portátil.
 **Impacto**| Uma experiência otimizada em um dispositivo portátil, oferecendo assim um maior aproveitamento dos recursos proporcionados pela aplicação em um dispositivo móvel, como celular ou tablet.
+
+### **<a name="moovit">Moovit</a>**
+|  |  |
+-|-
+**Sinônimos**|  Moovit <br>
+**Noção**| Moovit é um aplicativo gratuito de mobilidade urbana com foco em informações de transporte público e de navegação, desenvolvido pela start-up israelense Tranzmate.
+**Impacto**| Uma grande variedade e quantidade de informações relevantes para a mobilidade urbana em transportes públicos.|
