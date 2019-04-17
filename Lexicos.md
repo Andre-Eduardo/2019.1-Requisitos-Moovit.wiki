@@ -27,3 +27,17 @@
 |**Sinônimos**|Usuários|
 |**Noção**|Pessoa que utiliza o Moovit;<br>Quem faz uso da aplicação Moovit para Buscar [rotas](#Rotas) e Horario de [linhas](#Linhas), seja via aplicação mobile, ou web.|
 |**Impacto**|O usuários pode buscar uma [linhas](#Linhas) de trasporte especifica;<br>O usuários pode buscar por [Estações](#estacoes);<br>O usuários pode definir [direções](#direcoes).|
+
+### **<a name="web">Aplicação Web</a>**
+|  |  |
+-|-
+**Sinônimos**| Aplicação Desktop, Aplicação para Computador, Aplicação para notebook <br>
+**Noção**| Aplicação Otimizada para dispositivos que possua um navegador web, que sao utilizados em um desktop.
+**Impacto**| Uma experiência otimizada para computadores, oferecendo assim um maior aproveitamento dos recursos proporcionados pela aplicação, melhorando a experiência do usuário especificamente em um Desktop ou notebook.
+
+### **<a name="mobile">Aplicação Mobile</a>**
+|  |  |
+-|-
+**Sinônimos**|  Aplicação para Celular, Aplicativo, App <br>
+**Noção**| Aplicação desenvolvida com foco com para usabilidade em um dispositivo portátil.
+**Impacto**| Uma experiência otimizada em um dispositivo portátil, oferecendo assim um maior aproveitamento dos recursos proporcionados pela aplicação em um dispositivo móvel, como celular ou tablet.
