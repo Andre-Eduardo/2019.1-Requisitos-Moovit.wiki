@@ -26,7 +26,7 @@
 |||
 -|-
 |**Sinônimos**|Usuários|
-|**Noção**|Pessoa que utiliza o Moovit;<br>Quem faz uso da aplicação Moovit para Buscar [rotas](#Rotas) e Horario de [linhas](#Linhas), seja via aplicação mobile, ou web.|
+|**Noção**|Pessoa que utiliza o [Moovit](#moovit);<br>Quem faz uso da aplicação Moovit para Buscar [rotas](#Rotas) e Horario de [linhas](#Linhas), seja via aplicação mobile, ou web.|
 |**Impacto**|O usuários pode buscar uma [linhas](#Linhas) de trasporte especifica;<br>O usuários pode buscar por [Estações](#estacoes);<br>O usuários pode definir [direções](#direcoes).|
 
 ### **<a name="web">Aplicação Web</a>**
