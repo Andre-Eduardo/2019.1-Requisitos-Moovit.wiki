@@ -30,5 +30,5 @@
 **Recursos**| Dispositivo que possibilite a utilização da aplicação [web](./Léxicos#web) ou [mobile](./Léxicos#mobile).
 **Pré-condições**| Acesso à internet e acesso ao [Moovit](./Léxicos#moovit).
 **Pós-condições**| O [Usuário ](./Léxicos#Usuario) obtém informações referentes a linha transporte escolhida.
-**Episódios**| O [Usuario](./Léxicos#usuario) clica no botão "Linhas".<br/> O [Usuario](./Léxicos#usuario)  pesquisa uma linha.<br/>O [Usuario](./Léxicos#usuario) seleciona uma opção de linha.<br/> O [Usuario](./Léxicos#usuario) clicla no no link "Grade Horaria Completa"
+**Episódios**| O [Usuário](./Léxicos#usuario) clica no botão "Linhas".<br/> O [Usuário](./Léxicos#usuario)  pesquisa uma linha.<br/>O [Usuário](./Léxicos#usuario) seleciona uma opção de linha.<br/> O [Usuário](./Léxicos#usuario) clicla no no link "Grade Horaria Completa"
 **Exceções**| A [linha](Lexico#linha) fornecida pode não existir ou não constar no banco de dados.
