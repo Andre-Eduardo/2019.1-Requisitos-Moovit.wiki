@@ -15,5 +15,5 @@
 * [First Things First](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First)
 
 ### Modelagem Inicial
-* [Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cenarios)
+* [Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cenários)
 * [Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos)
