@@ -20,7 +20,7 @@
 
 ### 2. Metodologia
 
-## 2. <a name="2">Cénarios</a>
+## 2. <a name="2">Cenários</a>
 
 
 |**Título**| Consultar grade horaria de uma [linha](Lexicos#linha) específica |
