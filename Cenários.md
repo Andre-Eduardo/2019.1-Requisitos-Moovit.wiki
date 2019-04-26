@@ -13,13 +13,28 @@
 
 2. [Metodologia]()
 
+3.[Referências]()
+
 
 
 
 ### 1. Introdução
-
+Cenário é uma técnica de descrição que vem sendo utilizado por algum tempo. Esta técnica auxilia o entendimento de uma situação específica
+de uma aplicação de software, priorizando o seu comportamento. O processo
+de construção de cenários está relacionado à existência do Léxico, onde seus termos expressam a denotação e a conotação dos conceitos da aplicação. [[1]](#Referẽncias)
 
 ### 2. Metodologia
+Faz uso de algumas abstrações específicas, são elas:<br>
+1. Título;<br>
+2. Metas/Objetivos;<br>
+3. Contexto;<br>
+4. Ator(es);<br>
+5. Recursos;<br>
+6. Exceção;<br>
+7. Episódios<br>
+<br>
+Onde é descrito, para cada tópico, as informações relacionadas àquele cenário. <br> 
+O processo de construção de cenários está relacionado à existência dos Lexicos
 
 ## 2. <a name="2">Cenários</a>
 
@@ -304,3 +319,8 @@
 |**Exceções**|Greve de metrô<br>Metrô quebrado<br>Metrô se atrasar|
 <br><br>
 
+## Referências
+1. C&L: Um Ambiente para Edição e Visualização de
+Cenários e Léxicos, disponível em: http://pes.inf.puc-rio.br/cel/Artigos/C&L.pdf
+
+2. SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 010. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
