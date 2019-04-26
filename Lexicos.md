@@ -30,14 +30,16 @@
 |**Sinonimos**|dentro
 |**Noção**|Periodo em que o [usuario](#usuario) esta dentro do [meio de transporte](#meio-de-transporte) |
 |**Impacto**|Informa a aplicaçao de que o [usuario](#usuario) esta dentro do [transporte](#transporte) . |
-### ***<a name="alerta dos operadores">Alerta dos operadores</a>***
+|**Classificação**| Estado
 
+### ***<a name="alerta dos operadores">Alerta dos operadores</a>***
 
 |Versão|1.0
 |-|:-|
 |**Sinonimos**|
 |**Noção**|Disponibilizados pela as operadoras para os usuarios. Sao avisos relacionados ao [transporte](#transporte) publico. |
 |**Impacto**|Deixa o [usuario](#usuario) informado sobre as condições do [transporte](#transporte) , estaçoes e [linhas](#linhas) . O [usuario](#usuario) pode optar por outro plano de viajem dependendo do aviso. |
+|**Classificação**| Estado
 ### ***<a name="aplicacao mobile">Aplicação mobile</a>***
 
 
@@ -46,6 +48,7 @@
 |**Sinonimos**|aplicativo, aplicativo mobile, mobile, app.
 |**Noção**|Aplicação desenvolvida com foco com para usabilidade em um dispositivo portátil.|
 |**Impacto**|Uma experiência otimizada em um dispositivo portátil, oferecendo assim um maior aproveitamento dos recursos proporcionados pela aplicação em um dispositivo móvel, como celular ou tablet.|
+|**Classificação**| Objeto
 ### ***<a name="aplicacao web">Aplicação web</a>***
 
 
@@ -54,6 +57,7 @@
 |**Sinonimos**|aplicação para notebook, aplicação para computador, aplicação desktop, web.
 |**Noção**|Aplicação Otimizada para dispositivos que possua um navegador web, que são utilizados em um desktop.|
 |**Impacto**|Uma experiência otimizada para computadores, oferecendo assim um maior aproveitamento dos recursos proporcionados pela aplicação, melhorando a experiência do usuário especificamente em um Desktop ou notebook.|
+|**Classificação**| Objeto
 ### ***<a name="avaliar motorista">Avaliar motorista</a>***
 
 
@@ -62,6 +66,7 @@
 |**Sinonimos**|
 |**Noção**|Realizado pelo [usuario](#usuario) . O [usuario](#usuario) avalia as habilidades de quem conduzir o [transporte](#transporte) publico durante ou após a [viagem](#viagem) . |
 |**Impacto**|O [usuario](#usuario) é capaz de avaliar o motorista. O motorista é avaliado pela suas habilidades na conduçao do [veiculo](#veiculo) . |
+|**Classificação**| Verbo
 ### ***<a name="avaliar viagem">Avaliar viagem</a>***
 
 
@@ -70,6 +75,7 @@
 |**Sinonimos**|
 |**Noção**|Realizado pelo usuário. Acontece pós o [passageiro](#passageiro) chegar ao seu [destino](#destino) . [passageiro](#passageiro) estima a qualidade do [trajeto](#trajeto) . |
 |**Impacto**|Ao chegar ao [destino](#destino) , o [usuario](#usuario) é capaz de avaliar a qualidade da [viagem](#viagem) . |
+|**Classificação**| Verbo
 ### ***<a name="avaliacao de usuarios">Avaliação de usuários</a>***
 
 
@@ -78,6 +84,7 @@
 |**Sinonimos**|
 |**Noção**|Feedback sobre as condições de [transporte](#transporte) de determinada [linha](#linha) (reportar limpeza, lotaçao, reportar incidente, reportar temperatura...). |
 |**Impacto**|Informar a transportadora alguma condição específica no [meio de transporte](#meio-de-transporte) |
+|**Classificação**| Verbo
 ### ***<a name="bicicletario">Bicicletário</a>***
 
 
@@ -86,6 +93,7 @@
 |**Sinonimos**|
 |**Noção**|Lugar próprio para estacionar ou guardar bicicletas.|
 |**Impacto**|O [plano de viagem](#plano-de-viagem) deve disponibilizar informaçoes sobre bicicletários para usuarios; O usuário pode procurar locais de bicicletarios no [aplicativo](#aplicação-mobile) ; |
+|**Classificação**| Objeto
 ### ***<a name="chegada">Chegada</a>***
 
 
@@ -94,6 +102,7 @@
 |**Sinonimos**|
 |**Noção**|Ocorre quando um [usuario](#usuario) chega a um lugar/ [destino](#destino) / [endereço](#endereco) / [parada](#parada) |
 |**Impacto**|Usuário define [horario de chegada](#horario-de-chegada) . [plano de viagem](#plano-de-viagem) informa [horario de chegada](#horario-de-chegada) a um lugar/ [destino](#destino) / [endereço](#endereco) / [parada](#parada) . |
+|**Classificação**| Objeto
 ### ***<a name="ciclovia">Ciclovia</a>***
 
 
@@ -102,6 +111,7 @@
 |**Sinonimos**|
 |**Noção**|Pista destinada exclusivamente à circulação de bicicletas.|
 |**Impacto**|O [plano de viagem](#plano-de-viagem) disponibiliza rotas em ciclovias para o usuário  de bicicletas; |
+|**Classificação**| Objeto
 ### ***<a name="compartilhar">Compartilhar</a>***
 
 
@@ -110,6 +120,7 @@
 |**Sinonimos**|
 |**Noção**|Dividir informações com outras pessoas [dentro](#a-bordo) ou fora do [aplicativo](#aplicação-mobile) . |
 |**Impacto**|Dar uma oportunidade ao [usuario](#usuario) de compartilhar sua [rota](#rota) . Compartilhar o [aplicativo](#aplicação-mobile) com outras pessoas. |
+|**Classificação**| Verbo
 ### ***<a name="comunidade">Comunidade</a>***
 
 
@@ -118,6 +129,7 @@
 |**Sinonimos**|
 |**Noção**|Grupo de usuários que vive num dado lugar ou região, ligados pelo uso do [aplicativo](#aplicação-mobile) |
 |**Impacto**|Identificados como mooviters. São usuários com cadastro no [aplicativo](#aplicação-mobile) . São capazes de [avaliar motorista](#avaliar-motorista) , [avaliar viagem](#avaliar-viagem) , [compartilhar](#compartilhar) . |
+|**Classificação**| Objeto
 ### ***<a name="desembarcar">Desembarcar</a>***
 
 
@@ -126,6 +138,7 @@
 |**Sinonimos**|
 |**Noção**|Sair de um [meio de transporte](#meio-de-transporte) |
 |**Impacto**|Instrução dada ao usuário para ele completar a [rota](#rota) ou alternar entre veículos durante a [viagem](#viagem) . |
+|**Classificação**| Verbo
 ### ***<a name="destino">Destino</a>***
 
 
@@ -134,6 +147,7 @@
 |**Sinonimos**|
 |**Noção**|[localização](#localizacao-atual) escolhida pelo [passageiro](#passageiro) na qual ele tem o objetivo de chegar. |
 |**Impacto**|"Ao sair do local de [partida](#partida) e completar a [rota](#rota) traçada, o usuário chega ou destino final.<br>O usuário define o destino antes do começo da [viagem](#viagem) ." |
+|**Classificação**| Objeto
 ### ***<a name="dftrans">Dftrans</a>***
 
 
@@ -142,6 +156,7 @@
 |**Sinonimos**|
 |**Noção**|Órgão público que administra o [transporte](#transporte) publico do df |
 |**Impacto**|[linhas](#linhas) Previsao de [chegada](#chegada) [horario de chegada](#horario-de-chegada) horario de saida<br>rotas [notificações](#notificacoes) |
+|**Classificação**| Sujeito
 ### ***<a name="direcao">Direção</a>***
 
 
@@ -150,6 +165,7 @@
 |**Sinonimos**|
 |**Noção**|Sentido que o usuário deseja ir. Sentido em que o [percurso](#percurso) / [trajeto](#trajeto) vai ser seguido |
 |**Impacto**|Direção e definida pelo usuário ao planejar uma [viagem](#viagem) . Encontrada no [plano de viagem](#plano-de-viagem) ;<br>Deixa o usuário ciente para onde aquele onibus está indo |
+|**Classificação**| Objeto
 ### ***<a name="endereco">Endereço</a>***
 
 
@@ -158,6 +174,7 @@
 |**Sinonimos**|
 |**Noção**|Conjunto de dados (nome de rua, número de casa, prédio ou terreno etc.) que tornam possível a [localização](#localizacao-atual) de um imóvel e/ou lugar |
 |**Impacto**|O usuário pode definir um endereço para a [origem](#origem) e/ou para o [destino](#destino) ; Endereço é necessário pra o [plano de viagem](#plano-de-viagem) . |
+|**Classificação**| Objeto
 ### ***<a name="estacao">Estação</a>***
 
 
@@ -166,6 +183,7 @@
 |**Sinonimos**|
 |**Noção**|[ponto](#parada) de [parada](#parada) dos meios de [transporte](#transporte) de passageiros/usuários. [ponto de partida](#ponto-de-partida) de [transportes](#transporte) ou passageiros/usuários |
 |**Impacto**|Usuário pode escolher uma estação de ônibus ou metro; O plano de viajem pode sugerir uma estaçao como [destino](#destino) ou [ponto de partida](#ponto-de-partida) |
+|**Classificação**| Objeto
 ### ***<a name="favoritos">Favoritos</a>***
 
 
@@ -174,6 +192,7 @@
 |**Sinonimos**|
 |**Noção**|Trajetos mais usados definidos pelo usuário para facilitar a pesquisa de rotas; Definido pelo usuário.|
 |**Impacto**|Quando a [rota](#rota) / [trajeto](#trajeto) e definida pelo usuário como favorita ela fica salva na tela principal. |
+|**Classificação**| Estado
 ### ***<a name="fora de servico">Fora de serviço</a>***
 
 
@@ -182,6 +201,7 @@
 |**Sinonimos**|
 |**Noção**|Quando um [transporte](#transporte) está impossibilitado de rodar |
 |**Impacto**|É avisado através do [alerta dos operadores](#alerta-dos-operadores) . Deixa a [linha](#linha) indisponível para uso. |
+|**Classificação**| Estado
 ### ***<a name="gps">Gps</a>***
 
 
@@ -190,6 +210,7 @@
 |**Sinonimos**|
 |**Noção**|O GPS é um sistema de navegação por satélite a partir de um dispositivo móvel, que envia informações sobre a posição do [transporte](#transporte) / [passageiro](#passageiro) ou usuário em qualquer horário |
 |**Impacto**|Fornece informações refentes a [localização em tempo real](#localizacao-em-tempo-real) do usuário, que permite acesso a diversas funcionalidades no [moovit](#moovit) . |
+|**Classificação**| Objeto
 ### ***<a name="grade horaria">Grade horária</a>***
 
 
@@ -198,6 +219,7 @@
 |**Sinonimos**|
 |**Noção**|Lista todos os horários de [partida](#partida) e horários de [chegada](#chegada) do [transporte](#transporte) . Estimados por [gps](#gps) |
 |**Impacto**|Encontrada no [plano de viagem](#plano-de-viagem) . Presente no menu de [linhas](#linhas) de metro/trem e [linhas](#linhas) de ônibus. |
+|**Classificação**| Objeto
 ### ***<a name="horario de chegada">Horario de chegada</a>***
 
 
@@ -206,6 +228,7 @@
 |**Sinonimos**|
 |**Noção**|Horário previsto para a [chegada](#chegada) ao [destino](#destino) |
 |**Impacto**|Definida pelo usuário/ [passageiro](#passageiro) o horario de [chegada](#chegada) ao [destino](#destino) escolhido. <br>Dado como estimativa nas rotas. |
+|**Classificação**| Objeto
 ### ***<a name="horario de operacao">Horario de operação</a>***
 
 
@@ -214,6 +237,7 @@
 |**Sinonimos**|
 |**Noção**|Horário que uma [linha](#linha) está ativa em determinada [rota](#rota) . |
 |**Impacto**|Disponibilidade da [linha](#linha) . Calculo de [horario de partida](#horario-de-partida) e [horario de chegada](#horario-de-chegada) . |
+|**Classificação**| Objeto
 ### ***<a name="horario de partida">Horario de partida</a>***
 
 
@@ -222,6 +246,7 @@
 |**Sinonimos**|
 |**Noção**|Horário previsto para sair do [ponto](#parada) inicial ao [destino](#destino) ; |
 |**Impacto**|Utilizado pelo [gps](#gps) para calcular o [horario de chegada](#horario-de-chegada) e tempo que falta para a [chegada](#chegada) do [meio de transporte](#meio-de-transporte) a [parada](#parada) inicial |
+|**Classificação**| Objeto
 ### ***<a name="horarios de pico">Horários de pico</a>***
 
 
@@ -230,6 +255,7 @@
 |**Sinonimos**|
 |**Noção**|Horário do dia em cidades com tráfego cheio e congestionado nas ruas e estradas, além do [transporte público](#transporte-público) , que geralmente lota nestes momentos. |
 |**Impacto**|[usuario](#usuario) pode saber os horário de pico no [transporte](#transporte) e nas rotas escolhidas |
+|**Classificação**| Objeto
 ### ***<a name="linha">Linha</a>***
 
 
@@ -238,6 +264,7 @@
 |**Sinonimos**|
 |**Noção**|Caracterizada ou nao por um serie de numeros onde e possivel identificar as rotas/trajetos que a mesma realiza|
 |**Impacto**|Podem ser [linhas](#linhas) de onibus e [linhas](#linhas) de metro. Podem ser classificada como favorita pelo [usuario](#usuario) . Sugeridas no [plano de viagem](#plano-de-viagem) |
+|**Classificação**| Objeto
 ### ***<a name="linha de metro e ou trem">Linha de metro e ou trem</a>***
 
 
@@ -246,6 +273,7 @@
 |**Sinonimos**|
 |**Noção**|Código/nome que identifica as rotas/trajetos do metro/trem.|
 |**Impacto**|Definida após escolher o [ponto de partida](#ponto-de-partida) e [destino](#destino) . Informada no [plano de viagem](#plano-de-viagem) |
+|**Classificação**| Objeto
 ### ***<a name="linha de onibus">Linha de onibus</a>***
 
 
@@ -254,6 +282,7 @@
 |**Sinonimos**|
 |**Noção**|Código que identifica as rotas/trajetos dos onibus|
 |**Impacto**|Definida após escolher o [ponto de partida](#ponto-de-partida) e [destino](#destino) . Informada no [plano de viagem](#plano-de-viagem) |
+|**Classificação**| Objeto
 ### ***<a name="linhas">Linhas</a>***
 
 
@@ -262,6 +291,7 @@
 |**Sinonimos**|
 |**Noção**|plural de [linha](#linha) |
 |**Impacto**|impacta no [trajeto](#trajeto) que o [usuario](#usuario) vai ter |
+|**Classificação**| Objeto
 ### ***<a name="linhas ativas">Linhas ativas</a>***
 
 
@@ -270,6 +300,7 @@
 |**Sinonimos**|
 |**Noção**|Todas as [linhas](#linhas) de onibus/ [linhas](#linhas) de metro e ou trem que estão disponiveis aos usuarios/ [comunidade](#comunidade) /passageiros |
 |**Impacto**|Disponivel como informação das [linhas](#linhas) de metro e ou trem, [linhas](#linhas) de onibus. Serve como informação para o [plano de viagem](#plano-de-viagem) |
+|**Classificação**| Estado
 ### ***<a name="localizacao atual">Localização atual</a>***
 
 
@@ -278,6 +309,7 @@
 |**Sinonimos**|localização
 |**Noção**|Local em que se situa uma pessoa/ [usuario](#usuario) ou a [origem](#origem) deste. |
 |**Impacto**|"Localização permite definir o local de [partida](#partida) de um [usuario](#usuario) ; Ao planejar uma [viagem](#viagem) o [usuario](#usuario) define o local de [partida](#partida) ;<br>O [passageiro](#passageiro) pode definir o local de [partida](#partida) manualmente, digitar um [endereço](#endereco) específico ou definir no [mapa](#mapa) ;""" |
+|**Classificação**| Estado
 ### ***<a name="localizacao em tempo real">Localização em tempo real</a>***
 
 
@@ -286,6 +318,7 @@
 |**Sinonimos**|
 |**Noção**|Uma informação, exclusiva para o [transporte](#transporte) ônibus, que mostra em tempo real onde o veículo se encontra naquele momento |
 |**Impacto**|Essa informação é de grande importância, pois o usuário pode otimizar o seu tempo para sair de casa|
+|**Classificação**| Estado
 ### ***<a name="lotacao">Lotação</a>***
 
 
@@ -294,6 +327,7 @@
 |**Sinonimos**|
 |**Noção**|[meio de transporte](#meio-de-transporte) em sua capacidade máxima |
 |**Impacto**|Usuário pode reportar uma lotação pela avaliação de usuarios.|
+|**Classificação**| Objeto
 ### ***<a name="mapa">Mapa</a>***
 
 
@@ -302,6 +336,7 @@
 |**Sinonimos**|mapas
 |**Noção**|Representação gráfica, em escala reduzida, da superfície total ou parcial da Terra, de uma região, cidade, estado etc;|
 |**Impacto**|O [usuario](#usuario) pode definir sua [localização](#localizacao-atual) atravez do  mapa; |
+|**Classificação**| Objeto
 ### ***<a name="meio de transporte">Meio de transporte</a>***
 
 
@@ -310,6 +345,7 @@
 |**Sinonimos**|
 |**Noção**|Meios utilizados pelos usuarios para se locomover de um [ponto de partida](#ponto-de-partida) a um [destino](#destino) |
 |**Impacto**|Calculo do [horario de chegada](#horario-de-chegada) . Tipos de [linha](#linha) , [linhas ativas](#linhas-ativas) . |
+|**Classificação**| Objeto
 ### ***<a name="mobilidade urbana">Mobilidade urbana</a>***
 
 
@@ -318,6 +354,7 @@
 |**Sinonimos**|
 |**Noção**|É a condição criada para as pessoas poderem se locomover entre as diferentes zonas de uma cidade|
 |**Impacto**|O meio em que a aplicação utiliza para levar o usuário de um [ponto](#parada) ao outro. |
+|**Classificação**| Objeto
 ### ***<a name="moovit">Moovit</a>***
 
 
@@ -326,6 +363,7 @@
 |**Sinonimos**|moovit
 |**Noção**|Moovit é um [aplicativo](#aplicação-mobile) gratuito de [mobilidade urbana](#mobilidade-urbana) com foco em informações de [transporte público](#transporte-público) e de navegação, desenvolvido pela start-up israelense Tranzmate. |
 |**Impacto**|Uma grande variedade e quantidade de informações relevantes para a [mobilidade urbana](#mobilidade-urbana) em [transportes](#transporte) públicos. |
+|**Classificação**| Objeto
 ### ***<a name="mooviter">Mooviter</a>***
 
 
@@ -334,6 +372,7 @@
 |**Sinonimos**|
 |**Noção**|Voluntários cadastrados que mapeiam informações do [transporte público](#transporte-público) onde elas não estão facilmente disponíveis. |
 |**Impacto**|deixar o [usuario](#usuario) se sentir pertencente a [comunidade](#comunidade) |
+|**Classificação**| Sujeito
 ### ***<a name="mudanca de direcao">Mudança de direção</a>***
 
 
@@ -342,6 +381,7 @@
 |**Sinonimos**|
 |**Noção**|Mudança no sentido da [direção](#direcao) que o usuário deseja ir. |
 |**Impacto**|Muda o sentido do [plano de viagem](#plano-de-viagem) definido. |
+|**Classificação**| Estado
 ### ***<a name="notificacao">Notificação</a>***
 
 
@@ -350,6 +390,7 @@
 |**Sinonimos**|
 |**Noção**|Ato de levar uma informação a alguém|
 |**Impacto**|Deixa o usuário informado a respeito de possíveis alterações de rotas, mudança de horários e notícias a respeito de [transportes](#transporte) |
+|**Classificação**| Objeto
 ### ***<a name="notificacoes">Notificações</a>***
 
 
@@ -358,6 +399,7 @@
 |**Sinonimos**|
 |**Noção**|Plural de [notificação](#notificacao) |
 |**Impacto**|alertar o [usuario](#usuario) sobre alteracoes no contingente, obras na pista |
+|**Classificação**| Objeto
 ### ***<a name="operador">Operador</a>***
 
 
@@ -366,6 +408,7 @@
 |**Sinonimos**|
 |**Noção**|Empresas que prestam o serviço;<br>Autarquias/secretárias que regulamentam o serviço de [transporte](#transporte) plubiclo para a população. |
 |**Impacto**|Prestação de serviço.<br>Regulamentação do serviço.|
+|**Classificação**| Sujeito
 ### ***<a name="origem">Origem</a>***
 
 
@@ -374,6 +417,7 @@
 |**Sinonimos**|
 |**Noção**|[localização](#localizacao-atual) escolhida pelo [passageiro](#passageiro) ou fornecida pelo [gps](#gps) onde será o início da [viagem](#viagem) |
 |**Impacto**|Usuário escolhe onde será o início da [viagem](#viagem) para planejar a [rota](#rota) até o [destino](#destino) final; |
+|**Classificação**| Estado
 ### ***<a name="parada">Parada</a>***
 
 
@@ -382,6 +426,7 @@
 |**Sinonimos**|ponto
 |**Noção**|Lugar em que se para;|
 |**Impacto**|[usuario](#usuario) pode definir um local de parada; O [plano de viagem](#plano-de-viagem) pode definir/sugerir um local de parada; |
+|**Classificação**| Objeto
 ### ***<a name="parada de onibus">Parada de onibus</a>***
 
 
@@ -390,6 +435,7 @@
 |**Sinonimos**|
 |**Noção**|Local de [parada](#parada) / [paradas](#paradas) dos ônibus onde os passageiros/ [passageiro](#passageiro) podem embarcar e [desembarcar](#desembarcar) |
 |**Impacto**|Facilitar o embarque e o desembarque dos passageiros|
+|**Classificação**| Objeto
 ### ***<a name="paradas">Paradas</a>***
 
 
@@ -398,6 +444,7 @@
 |**Sinonimos**|
 |**Noção**|plural de [parada](#parada) |
 |**Impacto**|local onde o [usuario](#usuario) pegara o onibus |
+|**Classificação**| Objeto
 ### ***<a name="partida">Partida</a>***
 
 
@@ -406,6 +453,7 @@
 |**Sinonimos**|
 |**Noção**|Local de onde o usuário deseja começar a [viagem](#viagem) . |
 |**Impacto**|Calculo de horário de [chegada](#chegada) , horário de saída. Definição de rotas. |
+|**Classificação**| Verbo
 ### ***<a name="passageiro">Passageiro</a>***
 
 
@@ -414,6 +462,7 @@
 |**Sinonimos**|
 |**Noção**|[usuario](#usuario) que utiliza algum [meio de transporte](#meio-de-transporte) para deslocar-se. |
 |**Impacto**|Utiliza onibus como [transporte](#transporte) . Utiliza metro como [transporte](#transporte) . Utiliza carro como [transporte](#transporte) . Faz parte da [comunidade](#comunidade) . Podem [avaliar motorista](#avaliar-motorista) , [avaliar viagem](#avaliar-viagem) ; |
+|**Classificação**| Sujeito
 ### ***<a name="percurso">Percurso</a>***
 
 
@@ -422,6 +471,7 @@
 |**Sinonimos**|
 |**Noção**|[trajeto](#trajeto) de [viagem](#viagem) ou da [linha](#linha) de [transporte](#transporte) com informações de sobre início e fim da [viagem](#viagem) . |
 |**Impacto**|Determina horário de [chegada](#chegada) , horário de saída, [paradas](#paradas) de ônibus, avisa quando descer. |
+|**Classificação**| Objeto
 ### ***<a name="planejador de viagens">Planejador de viagens</a>***
 
 
@@ -430,6 +480,7 @@
 |**Sinonimos**|
 |**Noção**|Página em que o usuário coloca a [origem](#origem) e o [destino](#destino) e escolhe o [meio de transporte](#meio-de-transporte) e a [rota](#rota) . |
 |**Impacto**|Define [meio de transporte](#meio-de-transporte) , [rota](#rota) , horário de [chegada](#chegada) , horário de saída, quanto tempo até a [parada](#parada) e quanto tempo o [transporte](#transporte) está longe da [parada](#parada) .O usuário pode adicionar a [viagem](#viagem) aos [favoritos](#favoritos) |
+|**Classificação**| Objeto
 ### ***<a name="plano de viagem">Plano de viagem</a>***
 
 
@@ -438,6 +489,7 @@
 |**Sinonimos**|
 |**Noção**|Indicação dos caminhos, ruas, distâncias, horários, [linhas](#linhas) , [paradas](#paradas) etc., da ida de um [ponto](#parada) a outro |
 |**Impacto**|Plano de [viagem](#viagem) informa [linha](#linha) ; Plano de [viagem](#viagem) informa estações, Plano de [viagem](#viagem) informa horarios; |
+|**Classificação**| Objeto
 ### ***<a name="plataforma">Plataforma</a>***
 
 
@@ -446,6 +498,7 @@
 |**Sinonimos**|
 |**Noção**|Local onde o [passageiro](#passageiro) pode embarcar no onibus ou metro/trem. |
 |**Impacto**|A plataforma esta em estaçoes e contem [linhas](#linhas) de metro e onibus. Podem ser avaliadas pelos usuarios |
+|**Classificação**| Objeto
 ### ***<a name="ponto de partida">Ponto de partida</a>***
 
 
@@ -454,6 +507,7 @@
 |**Sinonimos**|
 |**Noção**|Representa o lugar de onde o usuário irá começar a sua [viagem](#viagem) , podendo ser utilizado a [localização atual](#localizacao-atual) , caixa de pesquisa ou marcando no [mapa](#mapa) |
 |**Impacto**|Permite uma escolhe direta de [ponto](#parada) de [partida](#partida) em vez de procurar Navegação a partir de uma [estação](#estacao) |
+|**Classificação**| Estado
 ### ***<a name="pontuacao">Pontuacao</a>***
 
 
@@ -462,6 +516,7 @@
 |**Sinonimos**|
 |**Noção**|É somada a partir de tarefas que ao serem realizadas tem valores associados que somam ao resultado total do usuário|
 |**Impacto**|Aumenta o nível de experiência do usuário além de tentar mante-lo engajado.|
+|**Classificação**| Objeto
 ### ***<a name="previsao de chegada">Previsão de chegada</a>***
 
 
@@ -470,6 +525,7 @@
 |**Sinonimos**|
 |**Noção**|Baseado em informações da [linha](#linha) , coletadas via [gps](#gps) , usuários ou orgãos de [transporte](#transporte) o sistema entrega uma possível hora de [chegada](#chegada) . |
 |**Impacto**|Impacta no tempo de [trajeto](#trajeto) e [horario de chegada](#horario-de-chegada) |
+|**Classificação**| Estado
 ### ***<a name="procurar rotas">Procurar rotas</a>***
 
 
@@ -478,6 +534,7 @@
 |**Sinonimos**|
 |**Noção**|Ato de colocar local de [partida](#partida) e local de [chegada](#chegada) para procurar uma determinada [rota](#rota) |
 |**Impacto**|Selecionar a [rota](#rota) no [planejador de viagens](#planejador-de-viagens) |
+|**Classificação**| Verbo
 ### ***<a name="rota">Rota</a>***
 
 
@@ -486,6 +543,7 @@
 |**Sinonimos**|
 |**Noção**|Um caminho a ser percorrido pelo [transporte](#transporte) ou [usuario](#usuario) . |
 |**Impacto**|O usuário pode escolher entre rotas distintas se assim o houver. A rota e definida apos a marcação de uma [origem](#origem) e [destino](#destino) . Está no [plano de viagem](#plano-de-viagem) |
+|**Classificação**| Objeto
 ### ***<a name="rotas alternativas">Rotas alternativas</a>***
 
 
@@ -494,6 +552,7 @@
 |**Sinonimos**|
 |**Noção**|Caminho a seguir para ir de um lugar a outro; itinerário, [trajeto](#trajeto) no qual o [usuario](#usuario) pode escolher uma ou mais possibilidades pelas quais se pode optar. |
 |**Impacto**|O [usuario](#usuario) pode escolha a melhor [rota](#rota) de acordo com o horario, [transporte](#transporte) e [linha](#linha) |
+|**Classificação**| Objeto
 ### ***<a name="trajeto">Trajeto</a>***
 
 
@@ -502,6 +561,7 @@
 |**Sinonimos**|
 |**Noção**|Espaço que é preciso percorrer para ir de um lugar a outro; [rota](#rota) , [percurso](#percurso) |
 |**Impacto**|O [usuario](#usuario) e capaz de traçar um trajeto a partir da [localização](#localizacao-atual) , [origem](#origem) e [destino](#destino) . <br>O trajeto e disponibilizado no [plano de viagem](#plano-de-viagem) . |
+|**Classificação**| Objeto
 ### ***<a name="transito">Transito</a>***
 
 
@@ -510,6 +570,7 @@
 |**Sinonimos**|
 |**Noção**|Fluxo de veículos nas ruas|
 |**Impacto**|Interfere na [previsão de chegada](#previsao-de-chegada) Gerar [notificações](#notificacoes) sobre as rotas |
+|**Classificação**| Objeto
 ### ***<a name="transporte">Transporte</a>***
 
 
@@ -518,6 +579,7 @@
 |**Sinonimos**|transportes
 |**Noção**|Veículo que serve para levar ou conduzir pessoas. onibus/metro/trem/carro/bicicleta/|
 |**Impacto**|Escolhido pelo [usuario](#usuario) como uma forma de seguir o [plano de viagem](#plano-de-viagem) e prever o horarrio de [chegada](#chegada) e [horario de partida](#horario-de-partida) |
+|**Classificação**| Objeto
 ### ***<a name="transporte público">Transporte público</a>***
 
 
@@ -526,6 +588,7 @@
 |**Sinonimos**|
 |**Noção**|[meio de transporte](#meio-de-transporte) do qual os passageiros não são proprietários. Usado por toda [comunidade](#comunidade) , passageiros, usuarios |
 |**Impacto**|[usuario](#usuario) tem opção de escolha entre [transporte](#transporte) publico no qual engloba onibus e metro, bicicleta, a pé. [transporte](#transporte) publico tem grade horaria, [linha](#linha) e [estação](#estacao) |
+|**Classificação**| Objeto
 ### ***<a name="tracar a rota">Traçar a rota</a>***
 
 
@@ -534,6 +597,7 @@
 |**Sinonimos**|
 |**Noção**|Tarefa realizada pelo [usuario](#usuario) . Acontece quando o [usuario](#usuario) define uma [origem](#origem) e uma [destino](#destino) . Define uma [rota](#rota) , [trajeto](#trajeto) |
 |**Impacto**|Pode gerar ou nao um [plano de viagem](#plano-de-viagem) . |
+|**Classificação**| Verbo
 ### ***<a name="usuario">Usuario</a>***
 
 
@@ -542,6 +606,7 @@
 |**Sinonimos**|
 |**Noção**|"Pessoa que utiliza o [moovit](#moovit) ;<br>Quem faz uso da aplicação [moovit](#moovit) para Buscar rotas e Horario de [linhas](#linhas) , seja via [aplicação mobile](#aplicação-mobile) , ou [web](#aplicação-web) ." |
 |**Impacto**|"O usuários pode buscar uma [linhas](#linhas) de trasporte especifica;<br>O usuários pode buscar por estaçoes;<br>O usuários pode definir direçoes." |
+|**Classificação**| Sujeito
 ### ***<a name="veiculo">Veiculo</a>***
 
 
@@ -550,6 +615,7 @@
 |**Sinonimos**|
 |**Noção**|Qualquer meio usado para transportar ou conduzir pessoas de um lugar para outro. Como metro, onibus, carro e bicicleta|
 |**Impacto**|O [usuario](#usuario) deve escolher qual veiculo vai usar para realizar a [viagem](#viagem) ; <br>O [usuario](#usuario) deve definir veiculo no [plano de viagem](#plano-de-viagem) ; |
+|**Classificação**| Objeto
 ### ***<a name="viagem">Viagem</a>***
 
 
@@ -558,3 +624,4 @@
 |**Sinonimos**|
 |**Noção**|Planejamento feito apos definir um [ponto](#parada) de [origem](#origem) e um [destino](#destino) ; Planejado pelo [usuario](#usuario) . |
 |**Impacto**|O [usuario](#usuario) pode planejar uma viagem no [aplicativo](#aplicação-mobile) a partir de [origem](#origem) , [destino](#destino) , [transporte](#transporte) e horário. Expecificado no [plano de viagem](#plano-de-viagem) |
+|**Classificação**| Objeto
