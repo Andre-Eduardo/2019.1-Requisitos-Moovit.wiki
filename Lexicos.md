@@ -38,7 +38,8 @@ mais sinônimos. Cada sinônimo de um termo tem sua noção e seus impactos igua
 respectivamente, à noção e aos impactos de seu termo sinônimo, mas são nomeados
 diferentemente.
 ### 3. <a name="Lexicos">Léxicos</a>
-
+|Quantidade de Léxicos| 67|
+|-|-|
 ### ***<a name="a bordo">A bordo</a>***
 
 
