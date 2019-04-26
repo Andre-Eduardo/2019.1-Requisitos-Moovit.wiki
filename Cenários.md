@@ -27,17 +27,17 @@
 
 |**Objetivo**|descrever o processo para adicionar um local aos [favoritos](./Lexicos#favoritos) |
 |--|:--|
-|**Contexto**|Local= em qualquer lugar<br>Tempo= a qualquer momento<br>Pré-condição= definir uma [localização](./Lexicos#localizacao-atual) como sendo favorita |
+|**Contexto**|Local= em qualquer lugar<br>Tempo= a qualquer momento<br>Pré-condição= definir uma [localização](./Lexicos#localização-atual) como sendo favorita |
 |**Ator(es)**|[moovit](./Lexicos#moovit) [usuario](./Lexicos#usuario) |
 |**Recursos**|[gps](./Lexicos#gps) internet<br>acesso a [aplicação web](./Lexicos#aplicação-web) ou [mobile](./Lexicos#aplicação-mobile) |
-|**Episódios**|clicar em "Adicionar" no campo favorito;<br>Digitar o local na barra de pesquisa ou,<br>escolher a [localização atual](./Lexicos#localizacao-atual) ou,<br>escolher no [mapa](./Lexicos#mapa) ;<br>clicar em "Salvar" |
-|**Exceções**|[usuario](./Lexicos#usuario) sem internet. [usuario](./Lexicos#usuario) não encontrar [localização](./Lexicos#localizacao-atual) desejada |
+|**Episódios**|clicar em "Adicionar" no campo favorito;<br>Digitar o local na barra de pesquisa ou,<br>escolher a [localização atual](./Lexicos#localização-atual) ou,<br>escolher no [mapa](./Lexicos#mapa) ;<br>clicar em "Salvar" |
+|**Exceções**|[usuario](./Lexicos#usuario) sem internet. [usuario](./Lexicos#usuario) não encontrar [localização](./Lexicos#localização-atual) desejada |
 <br><br>
 ### ***<a name="Alterar Configurações Sobre A Cidade, Região">Alterar configurações sobre a cidade, região</a>***
 
 |**Objetivo**|Mostrar o processo de alterar a localidade em que o [usuario](./Lexicos#usuario) está |
 |--|:--|
-|**Contexto**|O [usuario](./Lexicos#usuario) de uma cidade x viajou para uma cidade y e precisa alterar a sua [localização](./Lexicos#localizacao-atual) para aparecer dados sobre a cidade atual |
+|**Contexto**|O [usuario](./Lexicos#usuario) de uma cidade x viajou para uma cidade y e precisa alterar a sua [localização](./Lexicos#localização-atual) para aparecer dados sobre a cidade atual |
 |**Ator(es)**|[usuario](./Lexicos#usuario) [veiculo](./Lexicos#veiculo) [moovit](./Lexicos#moovit) |
 |**Recursos**|Internet [aplicação mobile](./Lexicos#aplicação-mobile) ou [aplicação web](./Lexicos#aplicação-web) |
 |**Episódios**|O [usuario](./Lexicos#usuario) clica em configurações<br>Depois clica em cidade / região<br>Escolhe a cidade desejada |
@@ -110,8 +110,8 @@
 |**Contexto**|Local= em qualquer lugar<br>Tempo= a qualquer momento<br>Pré-condição= definir um local de [origem](./Lexicos#origem) e [destino](./Lexicos#destino) |
 |**Ator(es)**|[usuario](./Lexicos#usuario) [moovit](./Lexicos#moovit) |
 |**Recursos**|Dispositivo [aplicação web](./Lexicos#aplicação-web) ou [mobile](./Lexicos#aplicação-mobile) [gps](./Lexicos#gps) . |
-|**Episódios**|O [usuario](./Lexicos#usuario) clica na barra de pesquisa "para onde você quer ir?", digita o [endereço](./Lexicos#endereco) , nome do local ou pesquisa no [mapa](./Lexicos#mapa) , seleciona uma das opções sugeridas pelo [moovit](./Lexicos#moovit) , clica na barra de pesquisa "escolha o local de [partida](./Lexicos#partida) ", digita o local, ou insere sua [localização atual](./Lexicos#localizacao-atual) , ou escolhe no [mapa](./Lexicos#mapa) .<br>O [usuario](./Lexicos#usuario) clica em "Encontrar rotas". |
-|**Exceções**|A [localização](./Lexicos#localizacao-atual) fornecida pode não existir ou não constar no banco de dados.<br>O [moovit](./Lexicos#moovit) pode não encontrar rotas para aquela [localização](./Lexicos#localizacao-atual) .<br>o [usuario](./Lexicos#usuario) não informar a [localização](./Lexicos#localizacao-atual) inicial<br>o [usuario](./Lexicos#usuario) não informar o [destino](./Lexicos#destino) |
+|**Episódios**|O [usuario](./Lexicos#usuario) clica na barra de pesquisa "para onde você quer ir?", digita o [endereço](./Lexicos#endereco) , nome do local ou pesquisa no [mapa](./Lexicos#mapa) , seleciona uma das opções sugeridas pelo [moovit](./Lexicos#moovit) , clica na barra de pesquisa "escolha o local de [partida](./Lexicos#partida) ", digita o local, ou insere sua [localização atual](./Lexicos#localização-atual) , ou escolhe no [mapa](./Lexicos#mapa) .<br>O [usuario](./Lexicos#usuario) clica em "Encontrar rotas". |
+|**Exceções**|A [localização](./Lexicos#localização-atual) fornecida pode não existir ou não constar no banco de dados.<br>O [moovit](./Lexicos#moovit) pode não encontrar rotas para aquela [localização](./Lexicos#localização-atual) .<br>o [usuario](./Lexicos#usuario) não informar a [localização](./Lexicos#localização-atual) inicial<br>o [usuario](./Lexicos#usuario) não informar o [destino](./Lexicos#destino) |
 <br><br>
 ### ***<a name="Divulgar O Moovit">Divulgar o moovit</a>***
 
@@ -239,7 +239,7 @@
 |--|:--|
 |**Contexto**|Local = em qualquer lugar<br>Templo = a qualquer momento;<br>Pré-condição = [usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) |
 |**Ator(es)**|[usuario](./Lexicos#usuario) ; [linha](./Lexicos#linha) ; [estação](./Lexicos#estacao) ; [transporte](./Lexicos#transporte) ; [moovit](./Lexicos#moovit) ; [alerta dos operadores](./Lexicos#alerta-dos-operadores) ; |
-|**Recursos**|Internet; [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) ; [localização](./Lexicos#localizacao-atual) ; [grade horária](./Lexicos#grade-horaria) |
+|**Recursos**|Internet; [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) ; [localização](./Lexicos#localização-atual) ; [grade horária](./Lexicos#grade-horária) |
 |**Episódios**|O [usuario](./Lexicos#usuario) pode visualizar: [visualizar alerta dos operadores](#visualizar-alerta-dos-operadores) [visualizar as ultimas linhas do dia de uma rota](#visualizar-as-ultimas-linhas-do-dia-de-uma-rota) [visualizar mapa offline](#visualizar-mapa-offline) [visualizar todas as estacoes do metro](#visualizar-todas-as-estacoes-do-metro) [visualizar todas as linhas de uma estacao](#visualizar-todas-as-linhas-de-uma-estacao) |
 |**Exceções**|sistema fora do ar; [usuario](./Lexicos#usuario) sem internet; |
 <br><br>
@@ -279,7 +279,7 @@
 |--|:--|
 |**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer momento<br>Pré-condição = [usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) |
 |**Ator(es)**|[usuario](./Lexicos#usuario) [parada](./Lexicos#parada) [estação](./Lexicos#estacao) |
-|**Recursos**|internet [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) [localização](./Lexicos#localizacao-atual) |
+|**Recursos**|internet [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) [localização](./Lexicos#localização-atual) |
 |**Episódios**|O [usuario](./Lexicos#usuario) clica no menu de " [linhas](./Lexicos#linhas) " clica na [linha](./Lexicos#linha) desejada e recebe uma lista de todas as estações onde a [linha](./Lexicos#linha) do metrô para. |
 |**Exceções**|sistema fora do ar [usuario](./Lexicos#usuario) sem internet |
 <br><br>
@@ -289,7 +289,7 @@
 |--|:--|
 |**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer momento<br>Pré-condição = [usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) ou [usuario](./Lexicos#usuario) [web](./Lexicos#aplicação-web) |
 |**Ator(es)**|[usuario](./Lexicos#usuario) [linha](./Lexicos#linha) [estação](./Lexicos#estacao) [transporte](./Lexicos#transporte) |
-|**Recursos**|internet [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) [gps](./Lexicos#gps) ligado [grade horária](./Lexicos#grade-horaria) |
+|**Recursos**|internet [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) [gps](./Lexicos#gps) ligado [grade horária](./Lexicos#grade-horária) |
 |**Episódios**|O [usuario](./Lexicos#usuario) clica no menu de "estações" clica no botão " [visualizar](#visualizar) todas as [linha](./Lexicos#linha) desta [estação](./Lexicos#estacao) " e recebe uma lista de todas as [linhas](./Lexicos#linhas) que partem e chegam na [estação](./Lexicos#estacao) . |
 |**Exceções**|sistema fora do ar [usuario](./Lexicos#usuario) sem internet |
 <br><br>
