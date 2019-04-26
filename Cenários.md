@@ -3,6 +3,7 @@
 |16/04/2019|1.0|Criação da page |André Eduardo|
 |17/04/2019|1.1|Adição de conteúdo |André Eduardo|
 |26/04/2019|1.2| Adição de conteúdo|Todo o grupo|
+|26/04/2019|1.3|Adição de conteúdo| Arthur Rodrigues|
 
 
 
