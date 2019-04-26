@@ -321,7 +321,7 @@ O processo de construção de cenários está relacionado à existência dos Lex
 |**Exceções**|Greve de metrô<br>Metrô quebrado<br>Metrô se atrasar|
 <br><br>
 
-## Referências
+### 4. Referências
 1. C&L: Um Ambiente para Edição e Visualização de
 Cenários e Léxicos, disponível em: http://pes.inf.puc-rio.br/cel/Artigos/C&L.pdf
 
