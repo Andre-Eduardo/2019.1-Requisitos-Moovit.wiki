@@ -3,6 +3,7 @@
 |16/04/2019|1.0|Criação da page |André Eduardo|
 |17/04/2019|1.1|Adição de conteúdo |André Eduardo|
 |26/04/2019|1.2|Adição de conteúdo| Todo o grupo|
+|26/04/2019|1.3|Adição de conteúdo|Arthur Rodrigues|
 
 
 ##  Sumário
@@ -11,15 +12,31 @@
 
 2. [Metodologia](#Metodologia)
 
-3.[Léxicos](#Lexicos)
+3. [Léxicos](#Lexicos)
+
+4. [Referências](#Referencias)
 
 
 
 ### 1. <a name="Introducao">Introdução</a>
+Um léxico é por definição a junção das palavras existentes numa língua.Um exemplo de notação que utiliza termos via léxicos é o LAL - Léxico Ampliado da Linguagem:
+Trata-se de uma técnica que procura descrever os símbolos de uma linguagem.
+Estas descrições seguem o princípio da circularidade e o princípio do
+vocabulário mínimo. O princípio da circularidade faz com que cada descrição de
+denotação ou conotação faça referência a outros símbolos da linguagem. As partes da
+descrição que não são símbolos devem ser de um subconjunto reduzido de palavras com
+significado bem definido seguindo, assim, o princípio do vocabulário mínimo.
+
 
 
 ### 2. <a name="Metodologia">Metodologia</a>
-
+Os termos utilizados no LAL são descritos de maneira a retratar dois aspectos: a
+noção, i.e., denotação e o impacto, i.e., conotação. A noção representa o significado do
+termo e o impacto representa como o termo exerce influência no contexto onde está
+inserido. O LAL também permite que cada termo do vocabulário mínimo tenha um ou
+mais sinônimos. Cada sinônimo de um termo tem sua noção e seus impactos iguais,
+respectivamente, à noção e aos impactos de seu termo sinônimo, mas são nomeados
+diferentemente.
 ### 3. <a name="Lexicos">Léxicos</a>
 
 ### ***<a name="a bordo">A bordo</a>***
@@ -625,3 +642,9 @@
 |**Noção**|Planejamento feito apos definir um [ponto](#parada) de [origem](#origem) e um [destino](#destino) ; Planejado pelo [usuario](#usuario) . |
 |**Impacto**|O [usuario](#usuario) pode planejar uma viagem no [aplicativo](#aplicação-mobile) a partir de [origem](#origem) , [destino](#destino) , [transporte](#transporte) e horário. Expecificado no [plano de viagem](#plano-de-viagem) |
 |**Classificação**| Objeto
+
+### 4. <a name="Referencias">Referências</a>
+1. C&L: Um Ambiente para Edição e Visualização de
+Cenários e Léxicos, disponível em: http://pes.inf.puc-rio.br/cel/Artigos/C&L.pdf
+
+2. SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 010. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
