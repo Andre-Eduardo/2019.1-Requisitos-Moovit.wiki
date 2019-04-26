@@ -85,7 +85,7 @@
 |-|:-|
 |**Sinonimos**|
 |**Noção**|Lugar próprio para estacionar ou guardar bicicletas.|
-|**Impacto**|O [plano de viagem](#plano-de-viagem) deve disponibilizar informaçoes sobre bicicletários para usuarios; O usuário pode procurar locais de bicicletarios no [aplicativo](#aplicacao-mobile) ; |
+|**Impacto**|O [plano de viagem](#plano-de-viagem) deve disponibilizar informaçoes sobre bicicletários para usuarios; O usuário pode procurar locais de bicicletarios no [aplicativo](#aplicação-mobile) ; |
 ### ***<a name="chegada">Chegada</a>***
 
 
@@ -108,16 +108,16 @@
 |Versão|1.0
 |-|:-|
 |**Sinonimos**|
-|**Noção**|Dividir informações com outras pessoas [dentro](#a-bordo) ou fora do [aplicativo](#aplicacao-mobile) . |
-|**Impacto**|Dar uma oportunidade ao [usuario](#usuario) de compartilhar sua [rota](#rota) . Compartilhar o [aplicativo](#aplicacao-mobile) com outras pessoas. |
+|**Noção**|Dividir informações com outras pessoas [dentro](#a-bordo) ou fora do [aplicativo](#aplicação-mobile) . |
+|**Impacto**|Dar uma oportunidade ao [usuario](#usuario) de compartilhar sua [rota](#rota) . Compartilhar o [aplicativo](#aplicação-mobile) com outras pessoas. |
 ### ***<a name="comunidade">Comunidade</a>***
 
 
 |Versão|1.0
 |-|:-|
 |**Sinonimos**|
-|**Noção**|Grupo de usuários que vive num dado lugar ou região, ligados pelo uso do [aplicativo](#aplicacao-mobile) |
-|**Impacto**|Identificados como mooviters. São usuários com cadastro no [aplicativo](#aplicacao-mobile) . São capazes de [avaliar motorista](#avaliar-motorista) , [avaliar viagem](#avaliar-viagem) , [compartilhar](#compartilhar) . |
+|**Noção**|Grupo de usuários que vive num dado lugar ou região, ligados pelo uso do [aplicativo](#aplicação-mobile) |
+|**Impacto**|Identificados como mooviters. São usuários com cadastro no [aplicativo](#aplicação-mobile) . São capazes de [avaliar motorista](#avaliar-motorista) , [avaliar viagem](#avaliar-viagem) , [compartilhar](#compartilhar) . |
 ### ***<a name="desembarcar">Desembarcar</a>***
 
 
@@ -324,7 +324,7 @@
 |Versão|1.0
 |-|:-|
 |**Sinonimos**|moovit
-|**Noção**|Moovit é um [aplicativo](#aplicacao-mobile) gratuito de [mobilidade urbana](#mobilidade-urbana) com foco em informações de [transporte público](#transporte-público) e de navegação, desenvolvido pela start-up israelense Tranzmate. |
+|**Noção**|Moovit é um [aplicativo](#aplicação-mobile) gratuito de [mobilidade urbana](#mobilidade-urbana) com foco em informações de [transporte público](#transporte-público) e de navegação, desenvolvido pela start-up israelense Tranzmate. |
 |**Impacto**|Uma grande variedade e quantidade de informações relevantes para a [mobilidade urbana](#mobilidade-urbana) em [transportes](#transporte) públicos. |
 ### ***<a name="mooviter">Mooviter</a>***
 
@@ -540,7 +540,7 @@
 |Versão|1.0
 |-|:-|
 |**Sinonimos**|
-|**Noção**|"Pessoa que utiliza o [moovit](#moovit) ;<br>Quem faz uso da aplicação [moovit](#moovit) para Buscar rotas e Horario de [linhas](#linhas) , seja via [aplicação mobile](#aplicacao-mobile) , ou [web](#aplicacao-web) ." |
+|**Noção**|"Pessoa que utiliza o [moovit](#moovit) ;<br>Quem faz uso da aplicação [moovit](#moovit) para Buscar rotas e Horario de [linhas](#linhas) , seja via [aplicação mobile](#aplicação-mobile) , ou [web](#aplicação-web) ." |
 |**Impacto**|"O usuários pode buscar uma [linhas](#linhas) de trasporte especifica;<br>O usuários pode buscar por estaçoes;<br>O usuários pode definir direçoes." |
 ### ***<a name="veiculo">Veiculo</a>***
 
@@ -557,4 +557,4 @@
 |-|:-|
 |**Sinonimos**|
 |**Noção**|Planejamento feito apos definir um [ponto](#parada) de [origem](#origem) e um [destino](#destino) ; Planejado pelo [usuario](#usuario) . |
-|**Impacto**|O [usuario](#usuario) pode planejar uma viagem no [aplicativo](#aplicacao-mobile) a partir de [origem](#origem) , [destino](#destino) , [transporte](#transporte) e horário. Expecificado no [plano de viagem](#plano-de-viagem) |
+|**Impacto**|O [usuario](#usuario) pode planejar uma viagem no [aplicativo](#aplicação-mobile) a partir de [origem](#origem) , [destino](#destino) , [transporte](#transporte) e horário. Expecificado no [plano de viagem](#plano-de-viagem) |
