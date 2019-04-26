@@ -21,7 +21,7 @@
 ### 1. Introdução
 Cenário é uma técnica de descrição que vem sendo utilizado por algum tempo. Esta técnica auxilia o entendimento de uma situação específica
 de uma aplicação de software, priorizando o seu comportamento. O processo
-de construção de cenários está relacionado à existência do Léxico, onde seus termos expressam a denotação e a conotação dos conceitos da aplicação. [[1]](#Referẽncias)
+de construção de cenários está relacionado à existência do Léxico, onde seus termos expressam a denotação e a conotação dos conceitos da aplicação. [[1]](#Referências)
 
 ### 2. Metodologia
 Faz uso de algumas abstrações específicas, são elas:<br>
