@@ -9,11 +9,13 @@
 
 ##  Sumário
 
-1. [Introdução]()
+1. [Introdução](#1-introdução)
 
-2. [Metodologia]()
+2. [Metodologia](#2-metodologia)
 
-3. [Referências]()
+3. [Cenários](#3-cenários)
+
+4. [Referências](#4-referências)
 
 
 
@@ -36,7 +38,7 @@ Faz uso de algumas abstrações específicas, são elas:<br>
 Onde é descrito, para cada tópico, as informações relacionadas àquele cenário. <br> 
 O processo de construção de cenários está relacionado à existência dos Lexicos
 
-## 2. <a name="2">Cenários</a>
+## 3. <a name="2">Cenários</a>
 
 ### ***<a name="Adicionar Locais Favoritos">Adicionar locais favoritos</a>***
 
