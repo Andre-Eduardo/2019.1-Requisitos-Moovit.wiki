@@ -40,7 +40,8 @@ Onde é descrito, para cada tópico, as informações relacionadas àquele cená
 O processo de construção de cenários está relacionado à existência dos Lexicos
 
 ## 3. <a name="2">Cenários</a>
-
+|Quantidade de cenários| 28|
+|-|-|
 ### ***<a name="Adicionar Locais Favoritos">Adicionar locais favoritos</a>***
 
 |**Objetivo**|descrever o processo para adicionar um local aos [favoritos](./Lexicos#favoritos) |
