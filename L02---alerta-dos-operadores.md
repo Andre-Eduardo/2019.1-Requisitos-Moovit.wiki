@@ -9,7 +9,7 @@
 
 ### Léxico 01 - Alerta Dos Operadores
 
-|Versão|2.1
+|Versão|3.0
 |:-|:-|
 |**Sinonimos**|notificaçao das empresas 
 |**Classificação**| Estado |
