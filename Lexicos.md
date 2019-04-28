@@ -48,13 +48,6 @@ diferentemente.
 - #### [L01 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
 
 
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|dentro
-|**Noção**|Periodo em que o [usuario](#usuario) esta dentro do [meio de transporte](#meio-de-transporte) |
-|**Impacto**|Informa a aplicaçao de que o [usuario](#usuario) esta dentro do [transporte](#transporte) . |
-|**Classificação**| Estado
-
 ### ***<a name="alerta dos operadores">Alerta dos operadores</a>***
 
 |Versão|1.0
