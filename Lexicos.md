@@ -64,23 +64,8 @@ diferentemente.
 - #### [L17 - endereços](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L17---endereços)
 - #### [L18 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---estação)
 
-### ***<a name="alerta dos operadores">Alerta dos operadores</a>***
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Disponibilizados pela as operadoras para os usuarios. Sao avisos relacionados ao [transporte](#transporte) publico. |
-|**Impacto**|Deixa o [usuario](#usuario) informado sobre as condições do [transporte](#transporte) , estaçoes e [linhas](#linhas) . O [usuario](#usuario) pode optar por outro plano de viajem dependendo do aviso. |
-|**Classificação**| Estado
-### ***<a name="aplicacao mobile">Aplicação mobile</a>***
 
 
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|aplicativo, aplicativo mobile, mobile, app.
-|**Noção**|Aplicação desenvolvida com foco com para usabilidade em um dispositivo portátil.|
-|**Impacto**|Uma experiência otimizada em um dispositivo portátil, oferecendo assim um maior aproveitamento dos recursos proporcionados pela aplicação em um dispositivo móvel, como celular ou tablet.|
-|**Classificação**| Objeto
 ### ***<a name="aplicacao web">Aplicação web</a>***
 
 
