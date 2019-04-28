@@ -45,9 +45,9 @@ diferentemente.
 |Quantidade de Léxicos| 67|
 |-|-|
 
-- #### [L01 - A Bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)(#a_bordo)
-- #### [L02 - Alerta Dos Operadores](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)(#alerta_dos_operadores)
-- #### [L03 - Aplicação Mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplicaçao-mobile)(#aplicação_mobile)
+- #### [L01 - A Bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)[
+- #### [L02 - Alerta Dos Operadores](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)
+- #### [L03 - Aplicação Mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplicaçao-mobile)
 - #### [L04 - aplicaçao web](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04---aplicacao-web)
 - #### [L05 - avaliaçao de usuarios](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario)
 - #### [L06 - avaliar motorista](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L06---avaliar-motorista)
