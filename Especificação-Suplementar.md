@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação da page|Fabiana Ribas|
+|29/04/2019|1.2|Adição de conteúdo|Fabiana Ribas|
 ***
 ##  Sumário
 
