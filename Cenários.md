@@ -4,6 +4,7 @@
 |17/04/2019|1.1|Adição de conteúdo |André Eduardo|
 |26/04/2019|1.2| Adição de conteúdo|Todo o grupo|
 |26/04/2019|1.3|Adição de conteúdo| Arthur Rodrigues|
+|28/04/2019|1.4|Adição de conteúdo| Mikhaelle Bueno|
 
 
 
@@ -44,6 +45,14 @@ O processo de construção de cenários está relacionado à existência dos Lex
 ## 3. <a name="2">Cenários</a>
 |Quantidade de cenários| 28|
 |-|-|
+
+- ### [C01- Adicionar Locais Favoritos]()
+- ### [C02 - Alterar Configurações Sobre A Cidade, Região]()
+- ### [C03 - Avaliar O Aplicativo]()
+- ### [C04 - canal de acesso direto ao moovit]()
+
+
+
 ### ***<a name="Adicionar Locais Favoritos">Adicionar locais favoritos</a>***
 
 |**Objetivo**|descrever o processo para adicionar um local aos [favoritos](./Lexicos#favoritos) |
@@ -325,12 +334,12 @@ O processo de construção de cenários está relacionado à existência dos Lex
 |**Exceções**|Greve de metrô<br>Metrô quebrado<br>Metrô se atrasar|
 <br><br>
 
-## 4. <a name="Padronização de Cenários">padronização</a>
+## 4. <a name="Padronização">Padronização de Cenários</a>
 - Adicionar versionamento com descrição e autor
 - Contexto deve ter sempre Local, Tempo e Pré-condição
 - Não utilizar acento nas descrições e começar o nome do cenário com minusculo
 
-### 5. <a name="Referências">referências</a>
+### 5. <a name="referências">Referências</a>
 1. C&L: Um Ambiente para Edição e Visualização de
 Cenários e Léxicos, disponível em: http://pes.inf.puc-rio.br/cel/Artigos/C&L.pdf
 
