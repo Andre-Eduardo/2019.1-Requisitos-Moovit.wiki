@@ -5,6 +5,7 @@
 |26/04/2019|1.2| Adição de conteúdo|Todo o grupo|
 |26/04/2019|1.3|Adição de conteúdo| Arthur Rodrigues|
 |28/04/2019|1.4|Adição de conteúdo| Mikhaelle Bueno|
+|28/04/2019|1.4|Adição de conteúdo| Fabiana Ribas|
 
 
 
@@ -50,6 +51,11 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C02 - Alterar Configurações Sobre A Cidade, Região]()
 - ### [C03 - Avaliar O Aplicativo]()
 - ### [C04 - canal de acesso direto ao moovit]()
+- ### [C15 - reportar]()
+- ### [C16 - reportar condições de limpeza do transporte ou linha]()
+- ### [C17 - reportar condicoes do onibus]()
+- ### [C18 - reportar incidente na estação ou linha ou transporte]()
+- ### [C19 - reportar lotação do transporte]()
 
 
 
