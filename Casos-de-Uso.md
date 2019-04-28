@@ -20,10 +20,10 @@
 
 ### 2. Metodologia
 
-## 3. <a name="Casos-de-uso">Casos de Uso</a>
+### 3. <a name="Casos-de-uso">Casos de Uso</a>
 
 
-## 4. <a name="Conclusão">Conclusão</a>
+### 4. <a name="Conclusão">Conclusão</a>
 
 
 ### 5. <a name="referências">Referências</a>
