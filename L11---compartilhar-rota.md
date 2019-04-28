@@ -11,7 +11,7 @@
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Verbo |
-|**Noção**|Dividir informações com outras pessoas dentro ou fora do aplicativo.|
+|**Noção**|Dividir informações com outras pessoas dentro ou fora do [aplicativo](#aplicação-mobile).|
 |**Impacto**|Dar uma oportunidade ao [usuario](#usuario) de compartilhar sua rota. Compartilhar o aplicativo com outras pessoas.|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
 
@@ -21,5 +21,5 @@
 |**Sinonimos**|
 |**Classificação**| Verbo |
 |**Noção**|Dividir informações da rota seguida pelo usuário com outras pessoas através das redes sociais.|
-|**Impacto**|Dar uma oportunidade ao [usuario](#usuario) de compartilhar sua rota. O [usuario](#usuario) é capaz de compartilhar o aplicativo com outras pessoas.|
+|**Impacto**|Dar uma oportunidade ao [usuario](#usuario) de compartilhar sua rota. O [usuario](#usuario) é capaz de compartilhar o [aplicativo](#aplicação-mobile) com outras pessoas.|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
