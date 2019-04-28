@@ -9,9 +9,9 @@
 
 2. [Metodologia](#2-metodologia)
 
-3. [Cenários](#3-Casos-de-uso)
+3. [Casos de Uso](#3-Casos-de-uso)
 
-4. [Padronização de Cenários](#4-Conclusão)
+4. [Conclusão](#4-Conclusão)
 
 5. [Referências](#4-referências)
 
