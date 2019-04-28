@@ -4,7 +4,8 @@
 |20/04/2019|1.1|Adição de conteúdo|Fabiana Ribas|
 |22/04/2019|1.2|Atualização noção e impacto. Adição ao C&L|Mikhaelle Bueno|
 |28/04/2019|2.0|Adicionando link da rastreabilidade|Fabiana Ribas|
-|28/04/2019|2.1|Adição ao github|Arthur Rodrigues|
+|28/04/2019|2.1|Adição ao github|Arthur Rodrigues, Mikhaelle Bueno|
+|28/04/2019|3.0|Atualização de conteúdo|Mikhaelle Bueno|
 
 ### Léxico 01 - Alerta Dos Operadores
 
@@ -12,9 +13,6 @@
 |:-|:-|
 |**Sinonimos**|notificaçao das empresas 
 |**Classificação**| Estado |
-|**Noção**|* Noticias disponibilizadas pelas operadoras para os usuarios. 
-* Avisos relacionados ao [transporte](#transporte) publico como acidentes, reparo nas vias e mudança nas [linhas](#linhas), condiços de [transporte](#transporte), [estacoes](#estacoes), entre outros.|
-|**Impacto**|* Deixa o [usuario](#usuario) informado sobre acidentes, reparo nas vias e mudança nas [linhas](#linhas), condiços de [transporte](#transporte) e [estacoes](#estacoes).
-* O [usuario](#usuario) pode acabar optar por outro plano de viajem dependendo do aviso.
-* O [usuario](#usuario) pode ter seu [horario de chegada](horario de chegada) ou [horario de partida](#horario de partida) modificados |
+|**Noção**|- Noticias disponibilizadas pelas operadoras para os usuarios. - Avisos relacionados ao [transporte](#transporte) publico como acidentes, reparo nas vias e mudança nas [linhas](#linhas), condiços de [transporte](#transporte), [estacoes](#estacoes), entre outros.|
+|**Impacto**|- Deixa o [usuario](#usuario) informado sobre acidentes, reparo nas vias e mudança nas [linhas](#linhas), condiços de [transporte](#transporte) e [estacoes](#estacoes). - O [usuario](#usuario) pode acabar optar por outro plano de viajem dependendo do aviso. - O [usuario](#usuario) pode ter seu [horario de chegada](horario de chegada) ou [horario de partida](#horario de partida) modificados |
 |**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Versão-1.2#rp012---usuário-mobile-cadastrado-e-não-cadastrado)|
