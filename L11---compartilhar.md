@@ -11,7 +11,7 @@
 |**Sinonimos**|
 |**Classificação**| Verbo |
 |**Noção**|Dividir informações com outras pessoas dentro ou fora do [aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile).|
-|**Impacto**|Dar uma oportunidade ao [usuario]() de compartilhar sua [rota](). Compartilhar o aplicativo com outras pessoas.|
+|**Impacto**|- Dar uma oportunidade ao [usuario]() de compartilhar sua [rota]().<br> - Compartilhar o aplicativo com outras pessoas.|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
 
 
@@ -20,5 +20,5 @@
 |**Sinonimos**|
 |**Classificação**| Verbo |
 |**Noção**|Dividir informações da rota seguida pelo [usuario]() com outras pessoas através das redes sociais.|
-|**Impacto**|Dar uma oportunidade ao [usuario]() de compartilhar sua rota. O [usuario]() é capaz de compartilhar o [aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) com outras pessoas.|
+|**Impacto**|- Dar uma oportunidade ao [usuario]() de compartilhar sua rota.<br> - O [usuario]() é capaz de compartilhar o [aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) com outras pessoas.|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
