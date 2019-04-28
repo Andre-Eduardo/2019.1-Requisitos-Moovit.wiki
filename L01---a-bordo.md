@@ -1,10 +1,9 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|30/03/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
-|31/03/2019|1.1|Adicionando rastreabilidade e classificação|Fabiana Ribas|
-|31/03/2019|1.2|Atualização noção e impacto. Adição ao C&L|Mikhaelle Bueno|
-|31/03/2019|2.0|Adicionando link da rastreabilidade|Fabiana Ribas|
-|31/03/2019|2.1|Adição ao github|Arthur Rodrigues|
+|20/04/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
+|22/04/2019|1.1|Atualização noção e impacto. Adição ao C&L|Mikhaelle Bueno|
+|28/04/2019|2.0|Adicionando link da rastreabilidade|Fabiana Ribas|
+|28/04/2019|2.1|Adição ao github|Arthur Rodrigues|
 
 ### Léxico 01 - a bordo
 
