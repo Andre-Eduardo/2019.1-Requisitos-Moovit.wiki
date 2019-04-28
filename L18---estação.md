@@ -20,5 +20,5 @@
 |**Sinonimos**|
 |**Classificação**| Objeto |
 |**Noção**|- Ponto]() de [parada]() dos meios de [transporte]() de passageiros / [usuários]().<br> - Ponto de partida de transportes ou passageiros / [usuários]().|
-|**Impacto**|-Usuário pode escolher uma estação de ônibus ou metro; O [plano de viajem]() pode sugerir uma estaçao como [destino]() ou [ponto de partida]()|
+|**Impacto**|-Usuário pode escolher uma estação de ônibus ou metro; O [plano de viajem]() pode sugerir uma estaçao como [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino) ou [ponto de partida]()|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
