@@ -11,6 +11,6 @@
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
-|**Noção**|Grupo de [usuarios](#usuario) que vive num dado lugar ou região, ligados pelo uso do [aplicativo](#aplicação-mobile)|
-|**Impacto**|Identificados como [mooviters](#mooviters). São [usuarios](#usuario) com cadastro no [aplicativo](#aplicação-mobile). Os [mooviters](#mooviters) são capazes de [avaliar motorista](#avaliar-motorista), [avaliar viagem](#avaliar-viagem), [compartilhar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhar-rota).|
+|**Noção**|Grupo de [usuarios](#usuario) que vive num dado lugar ou região, ligados pelo uso do [aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile)|
+|**Impacto**|Identificados como [mooviters](#mooviters). São [usuarios](#usuario) com cadastro no [aplicativo](#aplicação-mobile). Os [mooviters](#mooviters) são capazes de [avaliar motorista](#avaliar-motorista), [avaliar viagem](#avaliar-viagem), [compartilhar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhar).|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---moovit-como-servi%C3%A7o)|
