@@ -8,54 +8,106 @@
 
 1.1 [Finalidade](#1.1-finalidade)
 
-1.2 [Escopo](#1.2-escopo) 
+1.2 [Definições, Acrônimos e Abreviações](#1.2-definições-acrônimos-e-abreviações)
 
-1.3 [Definições, Acrônimos e Abreviações](#1.3-definições-acrônimos-e-abreviações)
+1.3 [Visão Geral](#1.3-visao-geral)
 
-1.4 [Referências](#1.4-referencias)
+2. [Usabilidade](#2-usabilidade)
 
-1.5 [Visão Geral](#1.5-visao-geral)
+2.1 [Requisito de Usabilidade](#2.1-requisitos-de-usabilidade)
 
-2. [Funcionalidade](#2-funcionalidade)
+3. [Confiabilidade](#3-confiabilidade)
 
-2.1 [Requisitos não Funcionais](#2.1-requisitos-nao-funcionais)
+3.1 [Requisito de Confiabilidade](#3.1-requisito-de-confiabilidade)
 
-3. [Usabilidade](#3-usabilidade)
+4. [Suportabilidade](#4-suportabilidade)
 
-3.1 [Requisito de Usabilidade](#3.1-requisitos-de-usabilidade)
+4.1 [Requisito de Suportabilidade](#4.1-requisito-de-suportabilidade)
 
-4. [Confiabilidade](#4-confiabilidade)
+5. [Restrições de Design](#5-restrições-de-design)
 
-4.1 [Requisito de Confiabilidade](#4.1-requisito-de-confiabilidade)
+5.1 [Restrição de Design](#5.1-restrição-de-design)
 
-5. [Desempenho](#5-Desempenho)
+6. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#6-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
 
-5.1 [Requisito de Desempenho](#5.1-requisito-de-desempenho)
+7. [Componentes Utilizados](#7-componentes-utilizados)
 
-6. [Suportabilidade](#6-suportabilidade)
+8. [Interfaces](#8-interfaces)
 
-6.1 [Requisito de Suportabilidade](#6.1-requisito-de-suportabilidade)
+8.1 [Interfaces do Usuário](#8.1-interfaces-de-usuário)
 
-7. [Restrições de Design](#7-restrições-de-design)
+8.2 [Interfaces de Hardware](#8.2-interfaces-de-hardware)
 
-7.1 [Restrição de Design](#7.1-restrição-de-design)
+8.3 [Interfaces de Software](#8.3-interfaces-de-software)
 
-8. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#8-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
+8.4 [Interfaces de Comunicação](#8.4-interfaces-de-comunicação)
 
-9. [Componentes Adquiridos](#9-componentes-adquiridos)
+9. [Requisitos de Licenciamento](#9-requisitos-de-licenciamento)
 
-10. [Interfaces](#10-interfaces)
+10. [Observações Legais, de Copyright e Outras](#10-observações-legais-de-copyright-e-outras)
 
-10.1 [Interfaces do Usuário](#10.1-interfaces-de-usuário)
+11. [Padrões Aplicáveis](#11-padrões-aplicáveis)
 
-10.2 [Interfaces de Hardware](#10.2-interfaces-de-hardware)
+12. [Referências](#12-referências)
 
-10.3 [Interfaces de Software](#10.3-interfaces-de-software)
+## 1. Introdução
+Este documento de Especificação Suplementar é um complemento para os Casos de Uso  e outas técnicas de elicitação aplicadas ou caso do aplicativo [Moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki#sobre-o-moovit), para documentar os requisitos do sistema. Esses requisitos englobam o conjunto de: requisitos de usabilidade, confiabilidade, requisitos não funcionais, suportabilidade, desempenho entre outros.
 
-10.4 [Interfaces de Comunicação](#10.4-interfaces-de-comunicação)
+### 1.1 Finalidade
+A finalidade deste documento é definir e complementar os requisitos do aplicativo Moovit levantados por Caso de Uso e [outras técnicas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki#sobre-o-moovit). O conjunto dessas técnicas capturam um conjunto completo de requisitos do sistema.
 
-11. [Requisitos de Licenciamento](#11-requisitos-de-licenciamento)
+### 1.2 Definições, Acrônimos e Abreviações
+Consulte o documento de [Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos) e [Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios).
 
-12. [Observações Legais, de Copyright e Outras](#12-observações-legais-de-copyright-e-outras)
+### 1.3 Visão Geral
+Este documento apresenta os requisitos suplementares distribuídos em:
+* funcionalidade;
+* usabilidade;
+* confiabilidade;
+* desempenho;
+* suportabilidade;
+* restrições de design;
+* requisitos de sistemas de ajuda e de documentação de usuário on-line;
+* interfaces;
+* requisitos de licenciamento;
+* observações legais de Copyright e outras e padrões aplicáveis.
 
-13. [Padrões Aplicáveis](#13-padrões-aplicáveis)
+## 2. Usabilidade
+
+### 2.1 Requisito de Usabilidade
+
+## 3. Confiabilidade
+
+### 3.1 Requisito de Confiabilidade
+
+## 4. Suportabilidade
+
+### 4.1 Requisito de Suportabilidade
+
+## 5. Restrições de Design
+
+### 5.1 Restrição de Design
+
+## 6. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+
+## 7. Componentes Utilizados
+
+## 8. Interfaces
+
+### 8.1 Interfaces do Usuário
+### 8.2 Interfaces de Hardware
+### 8.3 Interfaces de Software
+### 8.4 Interfaces de Comunicação
+
+## 9. Requisitos de Licenciamento
+
+## 10. Observações Legais, de Copyright e Outras
+
+##11. Padrões Aplicáveis
+
+
+## 12. Referências
+
+* POLITICA DE PRIVACIDADE, Moovit. Disponível em: https://moovitapp.com/en-us/legal/privacy-policy-pt-pt/​ . Acesso em: 28 de Abr. 2019
+
+* TERMOS DE SERVIÇO, Moovit. Disponível em: https://moovitapp.com/en-us/legal/terms-of-service-pt-pt/ . Acesso em: 28 de Abr. 2019
