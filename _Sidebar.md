@@ -17,3 +17,7 @@
 ### Modelagem Inicial
 * [Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cenários)
 * [Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos)
+
+### Modelagem Tradicional
+* [Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Casos-de-Uso)
+* [Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especificação-Suplementar)
