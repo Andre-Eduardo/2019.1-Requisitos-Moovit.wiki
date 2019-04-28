@@ -16,7 +16,9 @@
 
 3. [Cenários](#3-cenários)
 
-4. [Referências](#4-referências)
+4. [Padronização de Cenários](#4-padronização)
+
+5. [Referências](#4-referências)
 
 
 
@@ -323,7 +325,12 @@ O processo de construção de cenários está relacionado à existência dos Lex
 |**Exceções**|Greve de metrô<br>Metrô quebrado<br>Metrô se atrasar|
 <br><br>
 
-### 4. Referências
+## 4. <a name="Padronização de Cenários">padronização</a>
+- Adicionar versionamento com descrição e autor
+- Contexto deve ter sempre Local, Tempo e Pré-condição
+- Não utilizar acento nas descrições e começar o nome do cenário com minusculo
+
+### 5. <a name="Referências">referências</a>
 1. C&L: Um Ambiente para Edição e Visualização de
 Cenários e Léxicos, disponível em: http://pes.inf.puc-rio.br/cel/Artigos/C&L.pdf
 
