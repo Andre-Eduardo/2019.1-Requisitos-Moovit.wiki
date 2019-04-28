@@ -45,7 +45,7 @@ diferentemente.
 |Quantidade de Léxicos| 67|
 |-|-|
 
-- #### [L01 - A Bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)[
+- #### [L01 - A Bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
 - #### [L02 - Alerta Dos Operadores](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)
 - #### [L03 - Aplicação Mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplicaçao-mobile)
 - #### [L04 - aplicaçao web](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04---aplicacao-web)
