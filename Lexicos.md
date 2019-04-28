@@ -45,7 +45,7 @@ diferentemente.
 |Quantidade de Léxicos| 67|
 |-|-|
 
-- #### [L01 - a bordo]()
+- #### [L01 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
 
 
 |Versão|1.0
