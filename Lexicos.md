@@ -4,6 +4,7 @@
 |17/04/2019|1.1|Adição de conteúdo |André Eduardo|
 |26/04/2019|1.2|Adição de conteúdo| Todo o grupo|
 |26/04/2019|1.3|Adição de conteúdo|Arthur Rodrigues|
+|26/04/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
 
 
 ##  Sumário
@@ -14,7 +15,9 @@
 
 3. [Léxicos](#Lexicos)
 
-4. [Referências](#Referencias)
+4. [Padronização dos Léxicos](#Padronização)
+
+5. [Referências](#Referencias)
 
 
 
@@ -37,6 +40,7 @@ inserido. O LAL também permite que cada termo do vocabulário mínimo tenha um 
 mais sinônimos. Cada sinônimo de um termo tem sua noção e seus impactos iguais,
 respectivamente, à noção e aos impactos de seu termo sinônimo, mas são nomeados
 diferentemente.
+
 ### 3. <a name="Lexicos">Léxicos</a>
 |Quantidade de Léxicos| 67|
 |-|-|
@@ -643,8 +647,12 @@ diferentemente.
 |**Noção**|Planejamento feito apos definir um [ponto](#parada) de [origem](#origem) e um [destino](#destino) ; Planejado pelo [usuario](#usuario) . |
 |**Impacto**|O [usuario](#usuario) pode planejar uma viagem no [aplicativo](#aplicação-mobile) a partir de [origem](#origem) , [destino](#destino) , [transporte](#transporte) e horário. Expecificado no [plano de viagem](#plano-de-viagem) |
 |**Classificação**| Objeto
+### 4. <a name="Padronização dos léxicos">Padronização</a>
+- Cada léxico possui uma versão diferente. Sempre que o léxico for modificado deve ser adicionada a nova versão, a tag de versionamento(1.1, 2.2, 3.0), o que foi modificado e o autor da modificação.
+- Não utilizar acentuação no nome, sinônimo, noção e impacto do léxico.
+- Começar os léxicos com letras minúsculas no C&L
 
-### 4. <a name="Referencias">Referências</a>
+### 5. <a name="Referencias">Referências</a>
 1. C&L: Um Ambiente para Edição e Visualização de
 Cenários e Léxicos, disponível em: http://pes.inf.puc-rio.br/cel/Artigos/C&L.pdf
 
