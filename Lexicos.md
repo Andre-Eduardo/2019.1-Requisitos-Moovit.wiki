@@ -55,7 +55,7 @@ diferentemente.
 - #### [L08 - bicicletario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L08---bicicletario)
 - #### [L09 - chegada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L09---chegada)
 - #### [L10 - ciclovia](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L10---ciclovia)
-- #### [L11 - compartilhamento](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhamento)
+- #### [L11 - compartilhar rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhar-rota)
 - #### [L12 - comunidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L12---comunidade)
 - #### [L13 - desembarque](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L13---desembarque)
 - #### [L14 - destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino)
