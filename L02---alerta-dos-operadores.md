@@ -3,9 +3,9 @@
 |19/04/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
 |20/04/2019|1.1|Adição de conteúdo|Fabiana Ribas|
 |22/04/2019|1.2|Atualização noção e impacto. Adição ao C&L|Mikhaelle Bueno|
-|28/04/2019|2.0|Adicionando link da rastreabilidade|Fabiana Ribas|
-|28/04/2019|2.1|Adição ao github|Arthur Rodrigues, Mikhaelle Bueno|
-|28/04/2019|3.0|Atualização de conteúdo|Mikhaelle Bueno|
+|28/04/2019|1.4|Adicionando link da rastreabilidade|Fabiana Ribas|
+|28/04/2019|1.5|Adição ao github|Arthur Rodrigues, Mikhaelle Bueno|
+|28/04/2019|1.6|Atualização de conteúdo|Mikhaelle Bueno|
 
 ### Léxico 01 - Alerta Dos Operadores
 
