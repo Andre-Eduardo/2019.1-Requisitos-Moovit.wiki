@@ -46,7 +46,29 @@ diferentemente.
 |-|-|
 
 - #### [L01 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-
+- #### [L02 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L03 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L04 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L06 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L07 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L08 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
+- #### [L05 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
 
 ### ***<a name="alerta dos operadores">Alerta dos operadores</a>***
 
