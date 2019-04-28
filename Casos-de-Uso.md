@@ -9,7 +9,7 @@
 
 2. [Metodologia](#2-metodologia)
 
-3. [Cenários](#3-Casos de uso)
+3. [Cenários](#3-Casos-de-uso)
 
 4. [Padronização de Cenários](#4-Conclusão)
 
@@ -20,7 +20,7 @@
 
 ### 2. Metodologia
 
-## 3. <a name="Casos de uso">Casos de Uso</a>
+## 3. <a name="Casos-de-uso">Casos de Uso</a>
 
 
 ## 4. <a name="Conclusão">Conclusão</a>
