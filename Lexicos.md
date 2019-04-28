@@ -54,21 +54,6 @@ diferentemente.
 - #### [L07 - avaliar viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L07---avaliar-viagem)
 - #### [L08 - bicicletario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L08---bicicletario)
 - #### [L09 - chegada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L09---chegada)
-- #### [L10 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L11 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L12 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L13 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L14 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L15 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L16 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L17 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L18 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L19 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L20 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L21 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L22 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L23 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
-- #### [L24 - a bordo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)
 
 ### ***<a name="alerta dos operadores">Alerta dos operadores</a>***
 
