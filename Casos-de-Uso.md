@@ -4,6 +4,7 @@
 |29/04/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
 |29/04/2019|1.2|Adição de conteúdo|Mikhaelle Bueno|
 |29/04/2019|1.2|Criação de link para Casos de Uso|Gustavo Duarte Moreira|
+|29/04/2019|1.2|Adição de conteúdo|Marcos Vinicius Rodrigues|
 
 ***
 
@@ -67,6 +68,9 @@ Os casos de uso são compostos por:
 ### [UC020- Configurar Aplicação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC020-Configurar-Aplica%C3%A7%C3%A3o)
 ### [UC021- Enviar Comentário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)
 ### [UC022- Trocar De Avatar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC022-Trocar-De-Avatar)
+### [UC023- Visualizar Alertas - WEB]()
+### [UC024- Pesquisar Linhas - WEB]()
+### [UC025- Pesquisar Percursos - WEB]()
 
 ### 5. <a name="Conclusão">Conclusão</a>
 
