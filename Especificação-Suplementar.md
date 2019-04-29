@@ -209,10 +209,13 @@ O hardware deverá estar atualizado para comportar versões estáveis do aplicat
 A interface deve ser intuitiva e interativa de modo que diferentes tipos de usuário consigam utilizar o serviço fornecido pelo Moovit.
 
 ### 9.4 Interfaces de Comunicação
-A comunicação será feita pelo aplicativo via  email, notificações e avisos 
+
+A comunicação será feita pelo aplicativo via  email, notificações, avisos e mensagens na caixa de entrada. 
 
 ## 10. Observações Legais, de Copyright e Outras
 
+Ao entrar, conectar-se, acessar ou usar o Serviço, o usuário deve reconhecer que leu e entendeu primeiramente os termos e condições, incluindo os termos de [Política de Privacidade](http://bitly.com/moovit_privacy_policy) e que concorda em ficar vinculado a eles
+e cumprir todas as leis e regulamentos aplicáveis ​​em relação ao seu uso do Serviço. Além de reconhecer que estes Termos constituem um contrato legal vinculante e executável entre o Moovit e o usuário. Estes Termos de Serviço são um contrato juridicamente vinculativo entre o usuário e o Moovit com relação ao seu uso do Serviço. Caso o usuário não concorde com os termos, ele não deve, de maneira alguma, fazer o uso da aplicação ou acessar e fazer download de conteúdo que possa ter siodo disponibilizado.
 
 ## 11. Padrões Aplicáveis
 
