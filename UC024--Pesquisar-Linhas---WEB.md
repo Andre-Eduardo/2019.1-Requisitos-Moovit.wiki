@@ -6,7 +6,7 @@
 
 |Versão|1.0
 |:-|:-|
-|**Descrição**| Este caso de uso tem como funcionalidade pesquisar pelas linhas de transporte público diretamente.<br> Funcionalidades: <br> - Pesquisar uma linha <br> - Listar Todas As Linhas <br> |
+|**Descrição**| Este caso de uso tem como funcionalidade pesquisar na versão WEB pelas linhas de transporte público diretamente.<br> Funcionalidades: <br> - Pesquisar uma linha <br> - Listar Todas As Linhas <br> |
 |**Pré-Condições**| - O usuário deve ter o acesso a internet <br> |
 |**Linha de Eventos**| Evento 1: Linhas -> Listar todas as Linhas <br> Evento 2:  Linhas -> Pesquisar Linhas -> Pesquisar Em Todas As Linhas  |
 |**Fluxo Principal:**| **FP01 - Pesquisar uma Linha :** <br> 1. O Ator clica em linhas <br> 2. O Ator clica em Pesquise uma linha <br> 3. O Ator procura na tela a linha desejada <br> 4. O Ator seleciona a linha<br>|
