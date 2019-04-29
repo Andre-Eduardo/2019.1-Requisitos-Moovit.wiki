@@ -38,31 +38,31 @@
 
 5.1 [Requisito de Suportabilidade](#4.1-requisito-de-suportabilidade)
 
-5. [Restrições de Design](#5-restrições-de-design)
+6. [Restrições de Design](#6-restrições-de-design)
 
-5.1 [Restrição de Design](#5.1-restrição-de-design)
+6.1 [Restrição de Design](#6.1-restrição-de-design)
 
-6. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#6-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
+7. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#7-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
 
-7. [Componentes Utilizados](#7-componentes-utilizados)
+8. [Componentes Utilizados](#8-componentes-utilizados)
 
-8. [Interfaces](#8-interfaces)
+9. [Interfaces](#9-interfaces)
 
-8.1 [Interfaces do Usuário](#8.1-interfaces-de-usuário)
+9.1 [Interfaces do Usuário](#9.1-interfaces-de-usuário)
 
-8.2 [Interfaces de Hardware](#8.2-interfaces-de-hardware)
+9.2 [Interfaces de Hardware](#9.2-interfaces-de-hardware)
 
-8.3 [Interfaces de Software](#8.3-interfaces-de-software)
+9.3 [Interfaces de Software](#9.3-interfaces-de-software)
 
-8.4 [Interfaces de Comunicação](#8.4-interfaces-de-comunicação)
+9.4 [Interfaces de Comunicação](#9.4-interfaces-de-comunicação)
 
-9. [Requisitos de Licenciamento](#9-requisitos-de-licenciamento)
+10. [Requisitos de Licenciamento](#10-requisitos-de-licenciamento)
 
-10. [Observações Legais, de Copyright e Outras](#10-observações-legais-de-copyright-e-outras)
+11. [Observações Legais, de Copyright e Outras](#11-observações-legais-de-copyright-e-outras)
 
-11. [Padrões Aplicáveis](#11-padrões-aplicáveis)
+12. [Padrões Aplicáveis](#12-padrões-aplicáveis)
 
-12. [Referências](#12-referências)
+13. [Referências](#13-referências)
 
 ## 1. Introdução
 Este documento de Especificação Suplementar é um complemento para os Casos de Uso  e outas técnicas de elicitação aplicadas ou caso do aplicativo [Moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki#sobre-o-moovit), para documentar os requisitos do sistema. Esses requisitos englobam o conjunto de: requisitos de usabilidade, confiabilidade, requisitos não funcionais, suportabilidade, desempenho entre outros.
