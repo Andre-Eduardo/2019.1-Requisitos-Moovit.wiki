@@ -8,7 +8,7 @@
 ### Léxico 51 - pontuação
 |Versão|2.0
 |:-|:-|
-|**Sinonimos**|
+|**Sinonimos**| Placar, escore
 |**Classificação**| Objeto |
 |**Noção**|É somada a partir de tarefas que ao serem realizadas tem valores associados que somam ao resultado total do usuário|
 |**Impacto**|Aumenta o nível de experiência do usuário além de tentar mante-lo engajado.|
