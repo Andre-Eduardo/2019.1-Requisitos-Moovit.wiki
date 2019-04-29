@@ -5,7 +5,7 @@
 |26/04/2019|1.2|Adição de conteúdo| Todo o grupo|
 |26/04/2019|1.3|Adição de conteúdo|Arthur Rodrigues|
 |26/04/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
-|29/04/2019|1.4|Adição de conteúdo|Ingrid Galvão|
+|29/04/2019|1.5|Adição de conteúdo|Ingrid Galvão|
 
 ##  Sumário
 
