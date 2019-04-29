@@ -44,7 +44,7 @@ Os casos de uso são compostos por:
 
 ### 4. <a name="Casos-de-uso">Casos de Uso</a>
 
-### [UC001- Pesquisar Linhas]()
+### [UC001- Pesquisar Linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)
 ### [UC002- Pesquisar Estação]()
 ### [UC003- Procurar Rotas]()
 ### [UC004- Gerenciar Viagens Recentes]()
