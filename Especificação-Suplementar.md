@@ -50,9 +50,6 @@
 6.1 [Restrição de Design](#6.1-restrição-de-design)
 
 7. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#7-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
-O sistema conta com uma central de ajuda tanto na versão mobile quanto no site 
-[I'm an inline-style link with title](https://moovitapp.zendesk.com/hc/pt "Central de Ajuda") para auxiliar o usuário nas mais diversas questões de uso do aplicativo. Possui categorias e listas de questões mais procuradas e também uma opção de digitar sua duvida personalizadamente.
-
 
 8. [Componentes Utilizados](#8-componentes-utilizados)
 
@@ -181,6 +178,9 @@ O website é suportado para navegadores em qualquer sistema operacional (Windows
 A definição da paleta de cores na aplicação foi feita para ser compatível com as cores das linhas de transporte público tais como metrô e ônibus, facilitando o reconhecimento para o usurário.A exposição dos dados na telas do aplicativo foram feitas em forma de lista para que o usuário entenda de forma clara as informações dispostas.  Além disso as telas da aplicação mobile e web devem ser responsivas de modo a se ajustar a tela do dispositivo de cada usuário. No menu principal e no conjunto de telas do Moovit, a funcionalidade principal do sistema, "planejar uma viagem" deve estar em destaque, para agilizar o uso do aplicativo. Todas as funcionalidades devem estar á uma distância de no máximo 3(três) clicks para ser realizadas, já que o aplicativo envolve horário/tempo das rotas e transportes.
 
 ## 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+
+O sistema conta com uma central de ajuda tanto na versão mobile quanto no site 
+[Central de ajuda](https://moovitapp.zendesk.com/hc/pt "Central de Ajuda") para auxiliar o usuário nas mais diversas questões de uso do aplicativo. Possui categorias e listas de questões mais procuradas e também uma opção de digitar sua duvida personalizadamente.
 
 
 ## 8. Componentes Utilizados
