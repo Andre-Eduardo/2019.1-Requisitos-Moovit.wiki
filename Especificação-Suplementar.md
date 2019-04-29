@@ -115,6 +115,27 @@ desejados.
 
 ### 3.1 Requisito de Confiabilidade
 
+As informações apresentadas pelo sistema ao usuário devem condizer inequivocadamente com a
+realidade do que foi registrado no banco de dados, pois o PHP Software Company trabalhará com
+dados que refletem a situação financeira do usuário e que servirão para a tomada de decisões.
+
+### 3.1.1 RC01
+
+***Importância***: ​ Essencial.
+
+**Disponibilidade do sistema**: O sistema estará disponível de acordo com os horários das frotas de ônibus e metrô. Devido a um robusto mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real.
+
+### 3.1.2 RC02
+
+***Importância***: ​ Essencial.
+
+***Avisos e informações em tempo real***: A aplicação porta um mecanismo de alertas de serviço que sempre mantém seus usuários cientes das alterações e interrupções de última hora.
+
+### 3.1.3 RC03
+
+***Importância***: ​ Essencial.
+******:
+
 ## 4. Suportabilidade
 
 O website é suportado para navegadores em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. Já o aplicativo para as versões mobile, é oferecido suporte para Android (Google Play e Windows Phone) e Apple Store.
