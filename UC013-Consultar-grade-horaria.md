@@ -2,9 +2,10 @@
 |:---|:---|:---|:---|
 |29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
 |29/04/2019|0.2|adição de conteúdo|André Eduardo|
+|29/04/2019|0.3|Alteração do título|Gustavo Duarte Moreira|
 
-### UC015 - Consultar grade horaria
-|Versão|0.1
+### UC013 - Consultar grade horaria
+|Versão|0.3
 |:-|:-|
 |**Descrição**| Este caso de uso consiste em representar o processo de consultar a grade horaria de um trasporte |
 |**Pré-Condições**| 1. ter acesso a aplicação web ou mobile<br>  2. Ter acesso a internet |
