@@ -1,11 +1,11 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
-|29/04/2019|1.10|Adição de conteúdo|Arthur Rodrigues|
+|29/04/2019|1.0|Adição de conteúdo|Arthur Rodrigues|
 
 ### UC012 - Escolher No Mapa
 
-|Versão|0.1
+|Versão|1.0
 |:-|:-|
 |**Descrição**|Este caso de uso consiste em representar uma pessoa escolhendo uma localidade no mapa |
 |**Pré-Condições**| 1. Ter o aplicativo instalado<br>2. Ter acesso a internet<br>3. Escolher um local para ir|
