@@ -3,9 +3,9 @@
 |29/04/2019|1.0|Criação da page|Fabiana Ribas|
 |29/04/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
 |29/04/2019|1.2|Adição de conteúdo|Mikhaelle Bueno|
-|29/04/2019|1.2|Criação de link para Casos de Uso|Gustavo Duarte Moreira|
-|29/04/2019|1.2|Adição de conteúdo|Marcos Vinicius Rodrigues|
-
+|29/04/2019|1.3|Criação de link para Casos de Uso|Gustavo Duarte Moreira|
+|29/04/2019|1.4|Adição de conteúdo|Marcos Vinicius Rodrigues|
+|29/04/2019|1.5|Adição de conteúdo|Ingrid Galvão|
 ***
 
 ##  Sumário
