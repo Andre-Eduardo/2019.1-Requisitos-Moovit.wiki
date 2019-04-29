@@ -43,6 +43,30 @@ Os casos de uso são compostos por:
 ### [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Versão-1.1---Casos-de-Uso)
 
 ### 4. <a name="Casos-de-uso">Casos de Uso</a>
+
+### [UC001- Pesquisar Linhas]()
+### [UC002- Pesquisar Estação]()
+### [UC003- Procurar Rotas]()
+### [UC004- Gerenciar Viagens Recentes]()
+### [UC005- Gerenciar Viagens Favoritas]()
+### [UC006- Pesquisar Todas As Linhas]()
+### [UC007- Pesquisar Ônibus ou Metrô]()
+### [UC008- Pesquisar Linhas Favoritas]()
+### [UC009- Pesquisar Estações Ao Redor]()
+### [UC010- Mover Mapa Ao Redor]()
+### [UC011- Acompanhar Viagem]()
+### [UC012- Escolher No Mapa]()
+### [UC013- Planejar Viagem]()
+### [UC014- Reportar Condições Da Linha]()
+### [UC015- Pesquisar Estações Favoritas]()
+### [UC016- Reportar Dados Incorretos]()
+### [UC017- Visualizar perfil]()
+### [UC018- Visualizar Notificações]()
+### [UC019- Baixar Mapas Offline]()
+### [UC020- Configurar Aplicação]()
+### [UC021- Enviar Comentário]()
+### [UC022- Trocar De Avatar]()
+
 ### 5. <a name="Conclusão">Conclusão</a>
 
 
