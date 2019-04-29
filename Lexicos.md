@@ -66,7 +66,7 @@ diferentemente.
 - #### [L51 - planejador de viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---planejador-de-viagem)
 - #### [L52 - plano de viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L52---plano-de-viagem)
 - #### [L53 - plataforma](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L53---plataforma)
-- #### [L54 - plano de partida](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L54---plano-de-partida)
+- #### [L54 - ponto de partida](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L54---plano-de-partida)
 - #### [L55 - pontuação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L55---pontuacao)
 - #### [L56 - previsão de chegada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L56---previsao-de-chegada)
 - #### [L57 - procurar rotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L57---procurar-rotas)
