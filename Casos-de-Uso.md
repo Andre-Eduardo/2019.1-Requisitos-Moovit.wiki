@@ -66,7 +66,7 @@ Os casos de uso são compostos por:
 ### [UC014- Reportar Dados Incorretos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC014-Reportar-dados-incorretos)
 ### [UC015- Visualizar perfil](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Visualizar-perfil)
 ### [UC016- Visualizar Notificações](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Visualizar-Notifica%C3%A7%C3%B5es)
-### [UC017- Baixar Mapas Offline](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Baixar-Mapas-Offline)
+### [UC017- Baixar Mapas Offline](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Baixar-Mapas-Offline)
 ### [UC018- Configurar Aplicação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC020-Configurar-Aplica%C3%A7%C3%A3o)
 ### [UC019- Enviar Comentário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)
 ### [UC020- Trocar De Avatar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC022-Trocar-De-Avatar)
