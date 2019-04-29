@@ -2,7 +2,8 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação da page|Fabiana Ribas|
 |29/04/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
-|30/04/2019|1.2|Adição de conteúdo|Mikhaelle Bueno|
+|29/04/2019|1.2|Adição de conteúdo|Mikhaelle Bueno|
+|29/04/2019|1.2|Criação de link para Casos de Uso|Gustavo Duarte Moreira|
 
 ***
 
@@ -62,10 +63,10 @@ Os casos de uso são compostos por:
 ### [UC016- Reportar Dados Incorretos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC016)
 ### [UC017- Visualizar perfil](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Visualizar-perfil)
 ### [UC018- Visualizar Notificações](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Visualizar-Notifica%C3%A7%C3%B5es)
-### [UC019- Baixar Mapas Offline]()
-### [UC020- Configurar Aplicação]()
-### [UC021- Enviar Comentário]()
-### [UC022- Trocar De Avatar]()
+### [UC019- Baixar Mapas Offline](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC019-Baixar-Mapas-Offline)
+### [UC020- Configurar Aplicação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC020-Configurar-Aplica%C3%A7%C3%A3o)
+### [UC021- Enviar Comentário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)
+### [UC022- Trocar De Avatar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC022-Trocar-De-Avatar)
 
 ### 5. <a name="Conclusão">Conclusão</a>
 
