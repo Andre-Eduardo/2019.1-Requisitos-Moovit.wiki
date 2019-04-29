@@ -6,10 +6,10 @@
 
 |Versão|0.1
 |:-|:-|
-|**Descrição**| inserir |
-|**Pré-Condições**| - inserir |
-|**Linha de Eventos**| Evento 1: ... |
-|**Fluxo Principal:**| **FP01 - Visualizar Notificações :** |
-|**Fluxos Alternativos:**|Inserir fluxos alternativos|
+|**Descrição**| Este caso de uso tem como funcionalidade visualizar notificações de eventos envolvendo os operadores|
+|**Pré-Condições**| - O usuário deve ter o aplicativo baixado <br> - O usuário deve ter acesso a internet  |
+|**Linha de Eventos**| Evento 1: Direções -> Menu lateral -> Visualizar Informações |
+|**Fluxo Principal:**| **FP01 - Visualizar Notificações :** <br> Este fluxo tem como finalidade visualizar informações sobre eventos que envolvem os operadores |
+|**Fluxos Alternativos:**|-|
 |**Fluxos De Exceção:**|-|
-|**Pós-Condições:**| Inserir pós-condição|
+|**Pós-Condições:**|-|
