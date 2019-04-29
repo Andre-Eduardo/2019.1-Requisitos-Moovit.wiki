@@ -180,9 +180,20 @@ O website é suportado para navegadores em qualquer sistema operacional (Windows
 ## 9. Interfaces
 
 ### 9.1 Interfaces do Usuário
+
+As interfaces apresentadas pela aplicação serão visualizadas através de dispositivo mobile e navegador web.
+
 ### 9.2 Interfaces de Hardware
+
+O hardware deverá ser capaz de se conectar à internet/3G e possuir um sistema de localização (GPS).
+
 ### 9.3 Interfaces de Software
+
+A interface deve ser intuitiva e interativa de modo que diferentes tipos de usuário consigam utilizar o serviço fornecido pelo Moovit.
+
 ### 9.4 Interfaces de Comunicação
+
+
 
 ## 10. Requisitos de Licenciamento
 
