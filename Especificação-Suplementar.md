@@ -16,9 +16,10 @@
 2. [Usabilidade](#2-usabilidade)
 
 2.1 [Requisito de Usabilidade](#2.1-requisitos-de-usabilidade)
-2.1.4 RU04
-2.1.4 RU04
-2.1.4 RU04
+2.1.1 [RU01](#2.1.1-RU01)
+2.1.2 [RU02](#2.1.2-RU02)
+2.1.3 [RU03](#2.1.3-RU03)
+2.1.4 [RU04](#2.1.4-RU04)
 
 3. [Confiabilidade](#3-confiabilidade)
 
