@@ -6,8 +6,7 @@
 |26/04/2019|1.3|Adição de conteúdo| Arthur Rodrigues|
 |28/04/2019|1.4|Adição de conteúdo| Mikhaelle Bueno|
 |28/04/2019|1.4|Adição de conteúdo| Fabiana Ribas|
-
-
+|29/04/2019|1.4|Adição de conteúdo| Ingrid Galvão|
 
 
 ##  Sumário
@@ -56,8 +55,9 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C17 - reportar condicoes do onibus]()
 - ### [C18 - reportar incidente na estação ou linha ou transporte]()
 - ### [C19 - reportar lotação do transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C19---reportar-lota%C3%A7%C3%A3o-do-transporte)
-
-
+- ### [C20 - voltar para casa de metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20---voltar-para-casa-de-metro)
+- ### [C21 - chegar em casa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21---chegar-em-casa)
+- ### [C22 - viajar de ônibus para casa de parentes em Goiás](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-viajar-de-onibus-para-goias)
 
 ### ***<a name="Adicionar Locais Favoritos">Adicionar locais favoritos</a>***
 
