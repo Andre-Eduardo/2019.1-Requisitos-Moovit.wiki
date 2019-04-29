@@ -27,6 +27,10 @@
 
 3.1 [Requisito de Confiabilidade](#3.1-requisito-de-confiabilidade)
 
+3.1.1 [RU04](#311-rc01)
+
+3.1.2 [RU04](#312-rc02)
+
 4. [Suportabilidade](#4-suportabilidade)
 
 4.1 [Requisito de Suportabilidade](#4.1-requisito-de-suportabilidade)
@@ -130,20 +134,14 @@ dados que refletem a situação financeira do usuário e que servirão para a to
 ***Versão***: 1.0
 ***Importância***: ​ Essencial.
 
-**Disponibilidade do sistema**: O sistema estará disponível de acordo com os horários das frotas de ônibus e metrô. Devido a um robusto mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real. Nessa infraestrutura não é possível ter garantia de 100% de disponibilidade do serviço sem internet. Com o sistema off-line todas as informações das linhas também estão off-line. Caso a internet esteja disponível novamente, informações serão sincronizadas, e atualizações de locais de cada usuário, linhas e estações também serão atualizadas.
+**Disponibilidade do sistema**: O sistema estará disponível de acordo com os horários das frotas de ônibus e metrô. Devido ao mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real. Nessa infraestrutura não é possível ter garantia de 100% de disponibilidade do serviço sem internet. Com o sistema off-line todas as informações das linhas também estão off-line. Caso a internet esteja disponível novamente, informações serão sincronizadas, e atualizações de locais de cada usuário, linhas e estações também serão atualizadas.
 
 ### 3.1.2 RC02
 
 ***Versão***: 1.0
 ***Importância***: ​ Essencial.
 
-***Avisos e informações em tempo real***: A aplicação porta um mecanismo de alertas de serviço que sempre mantém seus usuários cientes das alterações e interrupções de última hora.
-
-### 3.1.3 RC03
-
-***Versão***: 1.0
-***Importância***: ​ Essencial.
-*** ***:
+***Avisos e informações em tempo real***: A aplicação porta um mecanismo de alertas de serviço que sempre mantém seus usuários cientes das alterações e interrupções, de transportes e rotas, de última hora.
 
 ## 4. Suportabilidade
 
