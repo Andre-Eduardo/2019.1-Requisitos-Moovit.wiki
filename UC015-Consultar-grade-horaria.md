@@ -1,10 +1,9 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
-|29/04/2019|0.2|adição de conteúdo|Gustavo Duarte Moreira|
+|29/04/2019|0.2|adição de conteúdo|André Eduardo|
 
-### UC017 - Visualizar perfil
-
+### UC015 - Consultar grade horaria
 |Versão|0.1
 |:-|:-|
 |**Descrição**| Este caso de uso consiste em representar o processo de consultar a grade horaria de um trasporte |
