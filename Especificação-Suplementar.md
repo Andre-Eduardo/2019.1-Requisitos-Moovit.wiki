@@ -151,7 +151,7 @@ dados que refletem a situação financeira do usuário e que servirão para a to
 
 ## 4. Suportabilidade
 
-O website é suportado para navegadores em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. Já o aplicativo para as versões mobile, é oferecido suporte para Android (Google Play e Windows Phone) e Apple Store.
+O website é suportado para navegadores em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. Já o aplicativo para as versões mobile, é oferecido suporte para Android (Google Play), Windows Phone e iOS (Apple Store).
 
 ## 5. Restrições de Design
 
@@ -170,6 +170,7 @@ O website é suportado para navegadores em qualquer sistema operacional (Windows
 
 ## 9. Requisitos de Licenciamento
 
+
 ## 10. Observações Legais, de Copyright e Outras
 
 ##11. Padrões Aplicáveis
@@ -180,3 +181,5 @@ O website é suportado para navegadores em qualquer sistema operacional (Windows
 * POLITICA DE PRIVACIDADE, Moovit. Disponível em: https://moovitapp.com/en-us/legal/privacy-policy-pt-pt/​ . Acesso em: 28 de Abr. 2019
 
 * TERMOS DE SERVIÇO, Moovit. Disponível em: https://moovitapp.com/en-us/legal/terms-of-service-pt-pt/ . Acesso em: 28 de Abr. 2019
+
+* LICENÇA, Moovit. Disponível em: http://static.moovitapp.com/userguide/license.pdf
