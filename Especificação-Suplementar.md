@@ -101,6 +101,8 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
+***Rastreabilidade***:[INT04-RF21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+
 **Aprendizado rápido do sistema**: O aplicativo deve exibir ícones(ônibus,metrô,casa,localização),termos próximos a linguagem do usuário além das cores das linhas e estações de transporte, para aumentar a agilidade do mesmo ao utilizar a aplicação.
 
 ### 2.1.2 RU02
@@ -109,13 +111,17 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
-**Consistência e Padronização visual**: O aplicativo deve dar ao usuário formas de reconhecer padrões e informações na medida que ele navega pela aplicação. Fazer os design das paginas o mais próximo possível entre elas.Pois reconhecer padrões fornece muito mais dicas do que tentar acessar memórias.
+***Rastreabilidade***:[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+
+**Consistência e Padronização visual**: O aplicativo deve dar ao usuário formas de reconhecer padrões e informações na medida que ele navega pela aplicação. Fazer os design das paginas o mais próximo possível entre elas.
 
 ### 2.1.3 RU03
 
 ***Versão***: 1.0
 
 ***Importância***: ​ Essencial.
+
+***Rastreabilidade***:[INT04-RF21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
 **Estética e design minimalista**: Para o usuário, manter apenas as informações que são realmente necessárias(favoritos,viagens recentes e barra de pesquisa), as informações secundárias devem ser deixadas em segundo plano (menus, linhas e estações) assim a aplicação se torna eficiente ao transmitir informação aos usuários.
 
@@ -137,6 +143,8 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
+***Rastreabilidade***:[INT01-ID1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+
 **Disponibilidade do sistema**: As informações de transporte estarão disponíveis de acordo com os horários das frotas de ônibus e metrô. Devido ao mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real.<br> Nessa infraestrutura não é possível ter garantia de 100% de disponibilidade do serviço sem internet. Com o sistema off-line todas as informações das linhas também estão off-line. Caso a internet esteja disponível novamente, informações serão sincronizadas, e atualizações de locais de cada usuário, linhas e estações também serão atualizadas.O sistema utiliza o plug-and-play que oferece cronogramas confiáveis ​​em tempo real aos passageiros, ao mesmo tempo em que fornece um painel de controle de operações em tempo real para os administradores.
 
 ### 3.1.2 RC02
@@ -144,6 +152,8 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 ***Versão***: 1.0
 
 ***Importância***: ​ Essencial.
+
+***Rastreabilidade***:[INT04-RF06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o) / [INT02-ID09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
 ***Avisos e informações em tempo real***: A aplicação porta um mecanismo de alertas de serviço que sempre mantém seus usuários cientes das alterações e interrupções, de transportes e rotas, de última hora.
 
@@ -157,6 +167,8 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
+***Rastreabilidade***:[INT01-ID1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+
 ***Conexão com internet***:  O aplicativo deve ter conexão constante com a internet, para que possam ocorrer os processamentos necessários e o usuário usufruir de 100% das funcionalidades do aplicativo.
 
 ### 4.1.2 RD02
@@ -165,11 +177,15 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
-***Permissão para usar o GPS***:  O aplicativo deve ter permissão para utilizar o gps, para que possam ocorrer as requisições necessárias com a api de mapa que o aplicativo usa, é de suma importancia para o usuário usufruir totalmente das funcionalidades presentes no aplicativo.
+***Rastreabilidade***:[INT01-ID4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+
+***Permissão para usar o GPS***:  O aplicativo deve ter permissão para utilizar o gps, para que possam ocorrer as requisições necessárias com a api de mapa que o aplicativo usa, é de suma importância para o usuário usufruir totalmente das funcionalidades presentes no aplicativo.
 
 
 
 ## 5. Suportabilidade
+
+***Rastreabilidade***:[INT01-RF18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
 O website é suportado para navegadores em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. Já o aplicativo para as versões mobile, é oferecido suporte para Android (Google Play), Windows Phone e iOS (Apple Store).
 
