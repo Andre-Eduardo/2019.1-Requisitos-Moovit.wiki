@@ -13,3 +13,4 @@
 |**Fluxos Alternativos:**|Inserir fluxos alternativos|
 |**Fluxos De Exceção:**|-|
 |**Pós-Condições:**| Inserir pós-condição|
+|**Rastreabilidade**| [Cenário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#realizar-uma-viagem)
