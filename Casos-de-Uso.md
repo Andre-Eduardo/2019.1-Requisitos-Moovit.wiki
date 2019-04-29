@@ -1,6 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação da page|Fabiana Ribas|
+|29/04/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
+
 ***
 
 ##  Sumário
@@ -21,7 +23,8 @@
 ### 2. Metodologia
 
 ### 3. <a name="Casos-de-uso">Casos de Uso</a>
-
+### [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/rascunho_casos_de_uso)
+### [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/v1.1_casos_de_uso)
 
 ### 4. <a name="Conclusão">Conclusão</a>
 
