@@ -6,6 +6,7 @@
 |29/04/2019|1.3|Criação de link para Casos de Uso|Gustavo Duarte Moreira|
 |29/04/2019|1.4|Adição de conteúdo|Marcos Vinicius Rodrigues|
 |29/04/2019|1.5|Adição de conteúdo|Ingrid Galvão|
+|29/04/2019|1.6|Adição de conteúdo|Mikhaelle bueno|
 ***
 
 ##  Sumário
@@ -43,6 +44,7 @@ Os casos de uso são compostos por:
 ### 3. <a name="Diagrama-de-Casos-de-uso">Diagrama de Casos de Uso</a>
 ### [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/rascunho_casos_de_uso)
 ### [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Versão-1.1---Casos-de-Uso)
+### [Versão 1.2)(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Versão-1.2---Casos-de-Uso)
 
 ### 4. <a name="Casos-de-uso">Casos de Uso</a>
 
@@ -52,27 +54,25 @@ Os casos de uso são compostos por:
 ### [UC004- Gerenciar Viagens Recentes](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)
 ### [UC005- Gerenciar Viagens Favoritas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005)
 ### [UC006- Pesquisar Todas As Linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas)
-### [UC007- Pesquisar Ônibus ou Metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC007-Pesquisar-%C3%94nibus-ou-Metr%C3%B4)
-### [UC008- Pesquisar Linhas Favoritas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Pesquisar-Linhas-Favoritas)
-### [UC009- Pesquisar Estações Ao Redor](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009)
-### [UC010- Mover Mapa Ao Redor](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Mover-Mapa-Ao-Redor)
-### [UC011- Acompanhar Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Acompanhar-Viagem)
-### [UC012- Escolher No Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Escolher-No-Mapa)
-### [UC013- Planejar Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC013-Planejar-Viagem)
-### [UC014- Reportar Condições Da Linha](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC014)
-### [UC015- Consultar grade Horaria de trasporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Consultar-grade-horaria)
-### [UC016- Reportar Dados Incorretos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC016)
-### [UC017- Visualizar perfil](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Visualizar-perfil)
-### [UC018- Visualizar Notificações](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Visualizar-Notifica%C3%A7%C3%B5es)
-### [UC019- Baixar Mapas Offline](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC019-Baixar-Mapas-Offline)
-### [UC020- Configurar Aplicação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC020-Configurar-Aplica%C3%A7%C3%A3o)
-### [UC021- Enviar Comentário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)
-### [UC022- Trocar De Avatar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC022-Trocar-De-Avatar)
-### [UC023- Visualizar Alertas - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--Pesquisar-Alertas---WEB)
+### [UC007]- Pesquisar Estações Ao Redor](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009)
+### [UC008]- Mover Mapa Ao Redor](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Mover-Mapa-Ao-Redor)
+### [UC009]- Acompanhar Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Acompanhar-Viagem)
+### [UC010]- Escolher No Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Escolher-No-Mapa)
+### [UC011]- Planejar Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC013-Planejar-Viagem)
+### [UC014]- Reportar Condições Da Linha](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC014)
+### [UC015]- Consultar grade Horaria de trasporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Consultar-grade-horaria)
+### [UC016]- Reportar Dados Incorretos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC016)
+### [UC017]- Visualizar perfil](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Visualizar-perfil)
+### [UC018]- Visualizar Notificações](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Visualizar-Notifica%C3%A7%C3%B5es)
+### [UC019]- Baixar Mapas Offline](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC019-Baixar-Mapas-Offline)
+### [UC020]- Configurar Aplicação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC020-Configurar-Aplica%C3%A7%C3%A3o)
+### [UC021]- Enviar Comentário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)
+### [UC022]- Trocar De Avatar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC022-Trocar-De-Avatar)
+### [UC023]- Visualizar Alertas - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--Pesquisar-Alertas---WEB)
 ### [UC024- Pesquisar Linhas - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--Pesquisar-Linhas---WEB)
-### [UC025- Pesquisar Percursos - WEB]()
-### [UC026- Acessar perfil](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC026--acessar-perfil)
-### [UC027- Convidar amigos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC027--convidar-amigos)
+### [UC025]- Pesquisar Percursos - WEB]()
+### [UC026]- Acessar perfil - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC026--acessar-perfil)
+### [UC027]- Convidar amigos - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC027--convidar-amigos)
 
 ### 5. <a name="Conclusão">Conclusão</a>
 
