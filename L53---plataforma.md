@@ -7,7 +7,7 @@
 
 ### Léxico 51 - plataforma
 
-|Versão|1.0
+|Versão|2.0
 |:-|:-|
 |**Sinonimos**| Parada, estação|
 |**Classificação**| Objeto |
