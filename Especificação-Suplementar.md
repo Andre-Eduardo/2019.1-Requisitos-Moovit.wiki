@@ -37,8 +37,6 @@
 
 4.1.1 [RD01](#411-rd01)
 
-4.1.2 [RD02](#412-rd02)
-
 5. [Suportabilidade](#4-suportabilidade)
 
 5.1 [Requisito de Suportabilidade](#4.1-requisito-de-suportabilidade)
@@ -157,13 +155,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
-### 4.1.2 RD02
-
-***Versão***: 1.0
-
-***Importância***: ​ Essencial.
-
-
+***Conectividade com internet***: O aplicativo Moovit deve ter acesso constante à internet caso o usuário queira consultar dados de linhas ou estação ou transportes.
 
 ## 5. Suportabilidade
 
