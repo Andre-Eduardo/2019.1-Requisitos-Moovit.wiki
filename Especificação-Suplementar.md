@@ -157,6 +157,8 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
+***Conexão com internet***:  O aplicativo deve ter conexão constante com a internet, para que possam ocorrer os processamentos necessários e o usuário usufruir de 100% das funcionalidades do aplicativo.
+
 ### 4.1.2 RD02
 
 ***Versão***: 1.0
