@@ -8,7 +8,7 @@
 ### Léxico 51 - rotas alternativas
 |Versão|2.0
 |:-|:-|
-|**Sinonimos**|
+|**Sinonimos**| Itinerário alternativo, curso alternativo
 |**Classificação**| Objeto |
 |**Noção**|Caminho a seguir para ir de um lugar a outro; itinerário, trajeto no qual o usuario pode escolher uma ou mais possibilidades pelas quais se pode optar.|
 |**Impacto**|O usuario pode escolha a melhor rota de acordo com o horario, transporte e linha.|
