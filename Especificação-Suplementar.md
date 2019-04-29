@@ -101,7 +101,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
-***Rastreabilidade***:[INT04-RF21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+***Rastreabilidade***:[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
 **Aprendizado rápido do sistema**: O aplicativo deve exibir ícones(ônibus,metrô,casa,localização),termos próximos a linguagem do usuário além das cores das linhas e estações de transporte, para aumentar a agilidade do mesmo ao utilizar a aplicação.
 
@@ -121,7 +121,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
-***Rastreabilidade***:[INT04-RF21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+***Rastreabilidade***:[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
 **Estética e design minimalista**: Para o usuário, manter apenas as informações que são realmente necessárias(favoritos,viagens recentes e barra de pesquisa), as informações secundárias devem ser deixadas em segundo plano (menus, linhas e estações) assim a aplicação se torna eficiente ao transmitir informação aos usuários.
 
@@ -153,7 +153,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
-***Rastreabilidade***:[INT04-RF06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o) / [INT02-ID09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+***Rastreabilidade***:[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o) / [INT02-ID09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
 ***Avisos e informações em tempo real***: A aplicação porta um mecanismo de alertas de serviço que sempre mantém seus usuários cientes das alterações e interrupções, de transportes e rotas, de última hora.
 
@@ -185,7 +185,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ## 5. Suportabilidade
 
-***Rastreabilidade***:[INT01-RF18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
+***Rastreabilidade***:[INT01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
 O website é suportado para navegadores em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. Já o aplicativo para as versões mobile, é oferecido suporte para Android (Google Play), Windows Phone e iOS (Apple Store).
 
