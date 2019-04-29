@@ -9,9 +9,9 @@
 
 |Versão|1.0
 |:-|:-|
-|**Sinonimos**|
+|**Sinonimos**| Parada, estação|
 |**Classificação**| Objeto |
 |**Noção**| Local onde o passageiro pode embarcar no onibus ou metro/trem.|
 |**Impacto**| A plataforma esta em estaçoes e contem linhas de metro e onibus. Podem ser avaliadas pelos usuarios|
-|**Rastreabilidade**| []()|
+|**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Versão-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
 
