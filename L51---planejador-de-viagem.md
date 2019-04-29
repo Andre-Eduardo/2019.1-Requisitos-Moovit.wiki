@@ -6,10 +6,10 @@
 |28/04/2019|1.3|Adição ao github|Ingrid Galvão|
 
 ### Léxico 51 - planejador de viagem
-|Versão|1.0
+|Versão|2.0
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
 |**Noção**|Página em que o usuário coloca a origem e o destino e escolhe o meio de transporte e a rota.|
 |**Impacto**|Define meio de transporte, rota, horário de chegada, horário de saída, quanto tempo até a parada e quanto tempo o transporte está longe da parada.O usuário pode adicionar a viagem aos favoritos|
-
+|**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---planejador-de-viagens)
