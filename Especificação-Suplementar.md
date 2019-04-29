@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação da page|Fabiana Ribas|
 |29/04/2019|1.2|Adição de conteúdo|Fabiana Ribas|
-|29/04/2019|1.2|Adição de conteúdo|Ingrid Galvão|
+|29/04/2019|1.3|Adição de conteúdo|Ingrid Galvão|
 ***
 ##  Sumário
 
@@ -202,8 +202,10 @@ Software com licença exclusiva do proprietário.
 
 ## 11. Observações Legais, de Copyright e Outras
 
+
 ## 12. Padrões Aplicáveis
 
+Os padrões utilizados pelo Moovit serão baseados em todas documentações em que os alunos da disciplina de Requisitos de Software irão realizar em torno do semestre. Desde de elicitação de documentos, rastreabilidade, modelagem entre outros.
 
 ## 13. Referências
 
