@@ -10,6 +10,6 @@
 |**Objetivo***|Chegar em casa|
 |***Contexto***|Local= estação de metrô <br> Tempo= final do dia<br>Pré-condição= estação e catraca ativas, cobrador na estação, estar com o cartão do DF trans
 |***Atores***|[usuario]()<br>[transporte]()<br>[moovit]()<br>[metrô]()
-|***Recursos***|internet<br>aplicativo mobile<br>dinheiro da passagem<br>passe estudantil
+|***Recursos***|[internet]()<br>[aplicativo mobile]()<br>[dinheiro da passagem]()<br>[passe estudantil]()
 |***Exceção***|greve de metro<br>metrô quebrar
-|***Episódios***|O [usuario]() do moovit clica para [visualizar]() informações da [linha](), escolhe uma opção de adicionar reporte, escolhe a opção de [reportar]() [lotação]() e classifica a lotação entre(vazio, parcial, cheio, lotado)<br>O usuario envia e repassa seu feedback|
+|***Episódios***|O [usuario]() do moovit chega na estação de [metrô]() desejada, clica para [visualizar]() horários de [linhas](), embarca no [metro](), acompanha o trajeto pelo [aplicativo]() e chega no [destino]()|
