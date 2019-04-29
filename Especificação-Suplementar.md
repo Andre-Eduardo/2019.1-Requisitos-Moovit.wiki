@@ -239,6 +239,8 @@ Os padrões utilizados pelo Moovit serão baseados em todas documentações em q
 
 ## 12. Referências
 
+* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 13. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA. Acesso em 24 de Abril de 2019.
+
 * POLITICA DE PRIVACIDADE, Moovit. Disponível em: https://moovitapp.com/en-us/legal/privacy-policy-pt-pt/​ . Acesso em: 28 de Abr. 2019
 
 * TERMOS DE SERVIÇO, Moovit. Disponível em: https://moovitapp.com/en-us/legal/terms-of-service-pt-pt/ . Acesso em: 28 de Abr. 2019
