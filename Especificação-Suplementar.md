@@ -165,7 +165,8 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
-***Conexão com GPS***:  O aparelho deve possuir um sistema de localização (GPS), para que o aplicativo possa localizar o usuário, encontrar endereços e traçar rotas.
+***Permissão para usar o GPS***:  O aplicativo deve ter permissão para utilizar o gps, para que possam ocorrer as requisições necessárias com a api de mapa que o aplicativo usa, é de suma importancia para o usuário usufruir totalmente das funcionalidades presentes no aplicativo.
+
 
 
 ## 5. Suportabilidade
