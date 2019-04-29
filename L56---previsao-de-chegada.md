@@ -6,10 +6,10 @@
 |28/04/2019|1.3|Adição ao github|Ingrid Galvão|
 
 ### Léxico 51 - previsão de chegada
-|Versão|1.0
+|Versão|2.0
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Estado |
 |**Noção**|Baseado em informações da linha, coletadas via gps, usuários ou orgãos de transporte o sistema entrega uma possível hora de chegada.|
 |**Impacto**|Impacta no tempo de trajeto e horario de chegada.|
-
+|**Rastreabilidade**|[RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Versão-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)
