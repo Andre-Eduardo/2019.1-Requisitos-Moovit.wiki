@@ -3,6 +3,7 @@
 |29/04/2019|1.0|Criação da page|Fabiana Ribas|
 |29/04/2019|1.2|Adição de conteúdo|Fabiana Ribas|
 |29/04/2019|1.3|Adição de conteúdo|Ingrid Galvão|
+|29/04/2019|1.4|Adição de conteúdo|Matheus Toscano|
 ***
 ##  Sumário
 
@@ -49,6 +50,9 @@
 6.1 [Restrição de Design](#6.1-restrição-de-design)
 
 7. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#7-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
+O sistema conta com uma central de ajuda tanto na versão mobile quanto no site 
+[I'm an inline-style link with title](https://moovitapp.zendesk.com/hc/pt "Central de Ajuda") para auxiliar o usuário nas mais diversas questões de uso do aplicativo. Possui categorias e listas de questões mais procuradas e também uma opção de digitar sua duvida personalizadamente.
+
 
 8. [Componentes Utilizados](#8-componentes-utilizados)
 
