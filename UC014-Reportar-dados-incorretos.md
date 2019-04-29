@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação e adição de conteúdo|Matheus Toscano|
 
-# UC016 - Reportar dados incorretos
+# UC014 - Reportar dados incorretos
 
 ## Descrição:
 Este caso de uso é referente ao feedback dado pelo usuario sobre dados incorretos presente sobre uma linha presente no aplicativo.
