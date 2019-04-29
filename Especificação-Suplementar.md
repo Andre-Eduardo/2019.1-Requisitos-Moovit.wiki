@@ -214,7 +214,7 @@ A comunicação será feita pelo aplicativo via  email, notificações, avisos e
 
 ## 10. Observações Legais, de Copyright e Outras
 
-Ao entrar, conectar-se, acessar ou usar o Serviço, o usuário deve reconhecer que leu e entendeu primeiramente os termos e condições, incluindo os termos de [Política de Privacidade](http://bitly.com/moovit_privacy_policy) e que concorda em ficar vinculado a eles
+Ao entrar, conectar-se, acessar ou usar o Serviço, o usuário deve reconhecer que leu e entendeu primeiramente os [termos e condições](http://static.moovitapp.com/userguide/moovit_terms_of_service.pdf), incluindo os termos de [Política de Privacidade](http://bitly.com/moovit_privacy_policy) e que concorda em ficar vinculado a eles
 e cumprir todas as leis e regulamentos aplicáveis ​​em relação ao seu uso do Serviço. Além de reconhecer que estes Termos constituem um contrato legal vinculante e executável entre o Moovit e o usuário. Estes Termos de Serviço são um contrato juridicamente vinculativo entre o usuário e o Moovit com relação ao seu uso do Serviço. Caso o usuário não concorde com os termos, ele não deve, de maneira alguma, fazer o uso da aplicação ou acessar e fazer download de conteúdo que possa ter siodo disponibilizado.
 
 ## 11. Padrões Aplicáveis
