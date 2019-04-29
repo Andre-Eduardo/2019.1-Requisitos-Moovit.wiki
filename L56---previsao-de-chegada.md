@@ -8,7 +8,7 @@
 ### Léxico 51 - previsão de chegada
 |Versão|2.0
 |:-|:-|
-|**Sinonimos**|
+|**Sinonimos**| Estimação de acesso
 |**Classificação**| Estado |
 |**Noção**|Baseado em informações da linha, coletadas via gps, usuários ou orgãos de transporte o sistema entrega uma possível hora de chegada.|
 |**Impacto**|Impacta no tempo de trajeto e horario de chegada.|
