@@ -2,9 +2,9 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação da página|Gustavo Duarte Moreira|
 |29/04/2019|1.1|Adição de descrição, fluxo principal|Gustavo Duarte Moreira|
-|29/04/2019|1.2|Correção da numeração do UC018 |Gustavo Duarte Moreira|
+|29/04/2019|1.2|Correção da numeração do UC017 |Gustavo Duarte Moreira|
 
-### UC018 - Baixar Mapas Offline
+### UC017 - Baixar Mapas Offline
 
 |Versão|1.2
 |:-|:-|
