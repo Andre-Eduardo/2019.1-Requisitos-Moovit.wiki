@@ -63,13 +63,11 @@
 
 9.4 [Interfaces de Comunicação](#9.4-interfaces-de-comunicação)
 
-10. [Requisitos de Licenciamento](#10-requisitos-de-licenciamento)
+10. [Observações Legais, de Copyright e Outras](#10-observações-legais-de-copyright-e-outras)
 
-11. [Observações Legais, de Copyright e Outras](#11-observações-legais-de-copyright-e-outras)
+11. [Padrões Aplicáveis](#11-padrões-aplicáveis)
 
-12. [Padrões Aplicáveis](#12-padrões-aplicáveis)
-
-13. [Referências](#13-referências)
+12. [Referências](#12-referências)
 
 ## 1. Introdução
 Este documento de Especificação Suplementar é um complemento para os Casos de Uso  e outas técnicas de elicitação aplicadas ou caso do aplicativo [Moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki#sobre-o-moovit), para documentar os requisitos não funcionais do sistema. Esses requisitos englobam o conjunto de: requisitos de usabilidade, confiabilidade, requisitos não funcionais, suportabilidade, desempenho entre outros.
@@ -207,20 +205,14 @@ A interface deve ser intuitiva e interativa de modo que diferentes tipos de usu�
 
 ### 9.4 Interfaces de Comunicação
 
+## 10. Observações Legais, de Copyright e Outras
 
 
-## 10. Requisitos de Licenciamento
-
-Software com licença exclusiva do proprietário.
-
-## 11. Observações Legais, de Copyright e Outras
-
-
-## 12. Padrões Aplicáveis
+## 11. Padrões Aplicáveis
 
 Os padrões utilizados pelo Moovit serão baseados em todas documentações em que os alunos da disciplina de Requisitos de Software irão realizar em torno do semestre. Desde de elicitação de documentos, rastreabilidade, modelagem entre outros.
 
-## 13. Referências
+## 12. Referências
 
 * POLITICA DE PRIVACIDADE, Moovit. Disponível em: https://moovitapp.com/en-us/legal/privacy-policy-pt-pt/​ . Acesso em: 28 de Abr. 2019
 
