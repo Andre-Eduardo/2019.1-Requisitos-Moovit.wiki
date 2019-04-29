@@ -4,6 +4,7 @@
 |29/04/2019|1.2|Adição de conteúdo|Fabiana Ribas|
 |29/04/2019|1.3|Adição de conteúdo|Ingrid Galvão|
 |29/04/2019|1.4|Adição de conteúdo|Matheus Toscano|
+|29/04/2019|1.5|Revisão da página|Fabiana Ribas|
 ***
 ##  Sumário
 
