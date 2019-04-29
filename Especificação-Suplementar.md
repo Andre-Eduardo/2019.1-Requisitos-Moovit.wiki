@@ -129,17 +129,13 @@ desejados.
 
 ### 3.1 Requisito de Confiabilidade
 
-As informações apresentadas pelo sistema ao usuário devem condizer inequivocadamente com a
-realidade do que foi registrado no banco de dados, pois o PHP Software Company trabalhará com
-dados que refletem a situação financeira do usuário e que servirão para a tomada de decisões.
-
 ### 3.1.1 RC01
 
 ***Versão***: 1.0
 
 ***Importância***: ​ Essencial.
 
-**Disponibilidade do sistema**: O sistema estará disponível de acordo com os horários das frotas de ônibus e metrô. Devido ao mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real. Nessa infraestrutura não é possível ter garantia de 100% de disponibilidade do serviço sem internet. Com o sistema off-line todas as informações das linhas também estão off-line. Caso a internet esteja disponível novamente, informações serão sincronizadas, e atualizações de locais de cada usuário, linhas e estações também serão atualizadas.
+**Disponibilidade do sistema**: As informações de transporte estarão disponíveis de acordo com os horários das frotas de ônibus e metrô. Devido ao mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real.<br> Nessa infraestrutura não é possível ter garantia de 100% de disponibilidade do serviço sem internet. Com o sistema off-line todas as informações das linhas também estão off-line. Caso a internet esteja disponível novamente, informações serão sincronizadas, e atualizações de locais de cada usuário, linhas e estações também serão atualizadas.O sistema utiliza o plug-and-play que oferece cronogramas confiáveis ​​em tempo real aos passageiros, ao mesmo tempo em que fornece um painel de controle de operações em tempo real para os administradores.
 
 ### 3.1.2 RC02
 
