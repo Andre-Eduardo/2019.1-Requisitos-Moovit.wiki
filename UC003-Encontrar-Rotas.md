@@ -7,7 +7,7 @@
 
 ### UC003 - Encontrar Rotas
 
-|Versão|0.1
+|Versão|1.3
 |:-|:-|
 |**Descrição**| Este caso de uso tem como funcionalidade procurar as rotas para o destino final.<br> Funcionalidades: <br> - Encontrar uma rota <br> - Trocar partida e destino <br> - Listar rotas sugeridas <br> - Filtrar tipo de rota e tipos de transporte <br> - Escolher horários |
 |**Pré-Condições**| - O usuário deve ter o aplicativo baixado <br> - O usuário deve ter acesso a internet <br> - O usuário deve estar com o gps ligado |
