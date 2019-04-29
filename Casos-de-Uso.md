@@ -60,7 +60,7 @@ Os casos de uso são compostos por:
 ### [UC012- Escolher No Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Escolher-No-Mapa)
 ### [UC013- Planejar Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC013-Planejar-Viagem)
 ### [UC014- Reportar Condições Da Linha](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC014)
-### [UC016- Report### [UC015- Consultar grade Horaria de trasporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Consultar-grade-horaria)
+### [UC015- Consultar grade Horaria de trasporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Consultar-grade-horaria)
 ### [UC016- Reportar Dados Incorretos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC016)
 ### [UC017- Visualizar perfil](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Visualizar-perfil)
 ### [UC018- Visualizar Notificações](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Visualizar-Notifica%C3%A7%C3%B5es)
