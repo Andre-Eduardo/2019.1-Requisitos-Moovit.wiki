@@ -8,7 +8,7 @@
 |:-|:-|
 |**Descrição**| Este caso de uso tem como funcionalidade pesquisar pelas linhas de transporte público diretamente.<br> Funcionalidades: <br> - Pesquisar uma linha <br> - Listar Todas As Linhas <br> |
 |**Pré-Condições**| - O usuário deve ter o acesso a internet <br> |
-|**Linha de Eventos**| Evento 1:  Linhas -> Pesquisar Linhas -> Pesquisar Em Todas As Linhas <br> Evento 2: Linhas -> Pesquisar Linhas -> Pesquisar Linhas de Ônibus ou Metrô <br> Evento 3: Linhas -> Linhas favoritas <br> Evento 4: Linhas -> Listar todas as Linhas <br> Evento 5: Linhas -> Listar Ônibus ou Metrô |
+|**Linha de Eventos**| Evento 1: Linhas -> Listar todas as Linhas <br> Evento 1:  Linhas -> Pesquisar Linhas -> Pesquisar Em Todas As Linhas  |
 |**Fluxo Principal:**| **FP01 - Pesquisar em Todas as Linhas :** <br> Este fluxo tem como finalidade permitir a pesquisa de qualquer tipo de linha:<br> 1. O Ator clica em linhas <br> 2. O Ator clica em Pesquise uma linha <br> 3. O Ator digita a linha <br> 4. O Ator seleciona a linha|
 |**Fluxos Alternativos:**|  1. O Ator clica em linhas <br> 2. O Ator clica em Pesquise uma linha<br> 3. O Ator clica em ônibus ou metrô <br> 4.O Ator procura na tela a linha desejada <br> 5. O Ator seleciona a linha<br> <br> |
 |**Fluxos De Exceção:**|-|
