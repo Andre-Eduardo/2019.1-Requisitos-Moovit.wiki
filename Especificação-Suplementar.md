@@ -117,7 +117,7 @@ desejados.
 
 ## 4. Suportabilidade
 
-### 4.1 Requisito de Suportabilidade
+O website é suportado para navegadores em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. Já o aplicativo para as versões mobile, é oferecido suporte para Android (Google Play e Windows Phone) e Apple Store.
 
 ## 5. Restrições de Design
 
