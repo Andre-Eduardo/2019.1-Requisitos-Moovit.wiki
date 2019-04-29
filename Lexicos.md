@@ -49,7 +49,7 @@ diferentemente.
 - #### [L02 - Alerta Dos Operadores](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)
 - #### [L03 - Aplicação Mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplicaçao-mobile)
 - #### [L04 - Aplicação Web](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)
-- #### [L05 - avaliaçao de usuarios](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario)
+- #### [L05 - Avaliação do Usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario)
 - #### [L06 - avaliar motorista](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L06---avaliar-motorista)
 - #### [L07 - avaliar viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L07---avaliar-viagem)
 - #### [L08 - bicicletario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L08---bicicletario)
