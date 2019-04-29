@@ -9,6 +9,7 @@
 |29/04/2019|1.6|Adição de conteúdo|Mikhaelle bueno|
 |29/04/2019|1.7|Adição de conteúdo|Matheus Toscano|
 |29/04/2019|1.7.1|Correção de número de UC |Gustavo Duarte Moreira|
+|29/04/2019|1.8|Revisão da página |Fabiana Ribas|
 ***
 
 ##  Sumário
