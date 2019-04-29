@@ -9,7 +9,7 @@
 
 |Versão|2.0
 |:-|:-|
-|**Sinonimos**|
+|**Sinonimos**| Roteiro, trajetória
 |**Classificação**| Objeto |
 |**Noção**|Um caminho a ser percorrido pelo transporte ou usuario.|
 |**Impacto**|O usuário pode escolher entre rotas distintas se assim o houver. A rota e definida apos a marcação de uma origem e destino. Está no plano de viagem.|
