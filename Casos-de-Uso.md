@@ -52,7 +52,7 @@ Os casos de uso são compostos por:
 ### [UC006- Pesquisar Todas As Linhas]()
 ### [UC007- Pesquisar Ônibus ou Metrô]()
 ### [UC008- Pesquisar Linhas Favoritas]()
-### [UC009- Pesquisar Estações Ao Redor]()
+### [UC009- Pesquisar Estações Ao Redor](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009)
 ### [UC010- Mover Mapa Ao Redor]()
 ### [UC011- Acompanhar Viagem]()
 ### [UC012- Escolher No Mapa]()
