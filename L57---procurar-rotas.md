@@ -7,10 +7,11 @@
 
 ### Léxico 51 - procurar rotas
 
-|Versão|1.0
+|Versão|2.0
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
 |**Noção**|Ato de colocar local de partida e local de chegada para procurar uma determinada rota|
 |**Impacto**|Selecionar a rota no planejador de viagens|
+|**Rastreabilidade**|[RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-web-n%C3%A3o-cadastrado)
 
