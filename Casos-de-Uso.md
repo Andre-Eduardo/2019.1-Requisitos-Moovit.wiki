@@ -7,6 +7,7 @@
 |29/04/2019|1.4|Adição de conteúdo|Marcos Vinicius Rodrigues|
 |29/04/2019|1.5|Adição de conteúdo|Ingrid Galvão|
 |29/04/2019|1.6|Adição de conteúdo|Mikhaelle bueno|
+|29/04/2019|1.7|Adição de conteúdo|Matheus Toscano|
 ***
 
 ##  Sumário
