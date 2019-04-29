@@ -27,9 +27,9 @@
 
 3.1 [Requisito de Confiabilidade](#3.1-requisito-de-confiabilidade)
 
-3.1.1 [RU04](#311-rc01)
+3.1.1 [RC01](#311-rc01)
 
-3.1.2 [RU04](#312-rc02)
+3.1.2 [RC02](#312-rc02)
 
 4. [Suportabilidade](#4-suportabilidade)
 
