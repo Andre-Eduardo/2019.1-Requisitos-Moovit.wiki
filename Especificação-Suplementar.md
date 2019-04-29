@@ -103,7 +103,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Rastreabilidade***:[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
-**Aprendizado rápido do sistema**: O aplicativo deve exibir ícones(ônibus,metrô,casa,localização),termos próximos a linguagem do usuário além das cores das linhas e estações de transporte, para aumentar a agilidade do mesmo ao utilizar a aplicação.
+**Aprendizado rápido do sistema**: O aplicativo exibe ícones(ônibus,metrô,casa,localização),termos próximos a linguagem do usuário além das cores das linhas e estações de transporte, para aumentar a agilidade do mesmo ao utilizar a aplicação.
 
 ### 2.1.2 RU02
 
@@ -113,7 +113,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Rastreabilidade***:[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
-**Consistência e Padronização visual**: O aplicativo deve dar ao usuário formas de reconhecer padrões e informações na medida que ele navega pela aplicação. Fazer os design das paginas o mais próximo possível entre elas.
+**Consistência e Padronização visual**: O aplicativo fornece ao usuário formas de reconhecer padrões e informações na medida que ele navega pela aplicação. Fazer os design das paginas o mais próximo possível entre elas.
 
 ### 2.1.3 RU03
 
@@ -123,7 +123,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Rastreabilidade***:[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
-**Estética e design minimalista**: Para o usuário, manter apenas as informações que são realmente necessárias(favoritos,viagens recentes e barra de pesquisa), as informações secundárias devem ser deixadas em segundo plano (menus, linhas e estações) assim a aplicação se torna eficiente ao transmitir informação aos usuários.
+**Estética e design minimalista**: Para o usuário, manter apenas as informações que são realmente necessárias(favoritos,viagens recentes e barra de pesquisa), as informações secundárias são deixadas em segundo plano (menus, linhas e estações) assim a aplicação se torna eficiente ao transmitir informação aos usuários.
 
 ### 2.1.4 RU04
 
@@ -145,7 +145,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Rastreabilidade***:[INT01-ID1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
-**Disponibilidade do sistema**: As informações de transporte estarão disponíveis de acordo com os horários das frotas de ônibus e metrô. Devido ao mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real.<br> Nessa infraestrutura não é possível ter garantia de 100% de disponibilidade do serviço sem internet. Com o sistema off-line todas as informações das linhas também estão off-line. Caso a internet esteja disponível novamente, informações serão sincronizadas, e atualizações de locais de cada usuário, linhas e estações também serão atualizadas.O sistema utiliza o plug-and-play que oferece cronogramas confiáveis ​​em tempo real aos passageiros, ao mesmo tempo em que fornece um painel de controle de operações em tempo real para os administradores.
+**Disponibilidade do sistema**: As informações de transporte estão disponíveis de acordo com os horários das frotas de ônibus e metrô. Devido ao mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real.<br> Nessa infraestrutura não é possível ter garantia de 100% de disponibilidade do serviço sem internet. Com o sistema off-line todas as informações das linhas também estão off-line. Caso a internet esteja disponível novamente, informações serão sincronizadas, e atualizações de locais de cada usuário, linhas e estações também serão atualizadas.O sistema utiliza o plug-and-play que oferece cronogramas confiáveis ​​em tempo real aos passageiros, ao mesmo tempo em que fornece um painel de controle de operações em tempo real para os administradores.
 
 ### 3.1.2 RC02
 
@@ -193,7 +193,7 @@ O website é suportado para navegadores em qualquer sistema operacional (Windows
 
 ### 6.1 Restrição de Design
 
-A definição da paleta de cores na aplicação foi feita para ser compatível com as cores das linhas de transporte público tais como metrô e ônibus, facilitando o reconhecimento para o usurário.A exposição dos dados na telas do aplicativo foram feitas em forma de lista para que o usuário entenda de forma clara as informações dispostas.  Além disso as telas da aplicação mobile e web devem ser responsivas de modo a se ajustar a tela do dispositivo de cada usuário. No menu principal e no conjunto de telas do Moovit, a funcionalidade principal do sistema, "planejar uma viagem" deve estar em destaque, para agilizar o uso do aplicativo. Todas as funcionalidades devem estar á uma distância de no máximo 3(três) clicks para ser realizadas, já que o aplicativo envolve horário/tempo das rotas e transportes.
+A definição da paleta de cores na aplicação foi feita para ser compatível com as cores das linhas de transporte público tais como metrô e ônibus, facilitando o reconhecimento para o usurário.A exposição dos dados na telas do aplicativo foram feitas em forma de lista para que o usuário entenda de forma clara as informações dispostas.  Além disso as telas da aplicação mobile e web devem ser responsivas de modo a se ajustar a tela do dispositivo de cada usuário. No menu principal e no conjunto de telas do Moovit, a funcionalidade principal do sistema, "planejar uma viagem" estão em destaque, para agilizar o uso do aplicativo. Todas as funcionalidades estão á uma distância de no máximo 3(três) clicks de serem realizadas, já que o aplicativo envolve horário/tempo das rotas e transportes.
 
 ## 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
