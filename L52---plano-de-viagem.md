@@ -12,5 +12,5 @@
 |**Sinonimos**|
 |**Classificação**| Objeto |
 |**Noção**|Indicação dos caminhos, ruas, distâncias, horários, linhas, paradas etc., da ida de um ponto a outro|
-|**Impacto**|Plano de viagem informa linha; Plano de viagem informa estações, Plano de viagem informa horarios;|
+|**Impacto**|Plano de viagem informa linha; Plano de viagem informa estações, Plano de viagem informa horarios|
 
