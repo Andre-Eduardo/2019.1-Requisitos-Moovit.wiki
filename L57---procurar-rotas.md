@@ -9,7 +9,7 @@
 
 |Versão|2.0
 |:-|:-|
-|**Sinonimos**|
+|**Sinonimos**| Pesquisar direção
 |**Classificação**| Objeto |
 |**Noção**|Ato de colocar local de partida e local de chegada para procurar uma determinada rota|
 |**Impacto**|Selecionar a rota no planejador de viagens|
