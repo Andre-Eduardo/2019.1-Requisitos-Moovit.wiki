@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
 
-### UC004- Gerenciar Viagens Recentes
+### UC004 - Gerenciar Viagens Recentes
 
 |Versão|0.1
 |:-|:-|
