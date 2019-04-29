@@ -6,10 +6,10 @@
 |28/04/2019|1.3|Adição ao github|Ingrid Galvão|
 
 ### Léxico 51 - rotas alternativas
-|Versão|1.0
+|Versão|2.0
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
 |**Noção**|Caminho a seguir para ir de um lugar a outro; itinerário, trajeto no qual o usuario pode escolher uma ou mais possibilidades pelas quais se pode optar.|
 |**Impacto**|O usuario pode escolha a melhor rota de acordo com o horario, transporte e linha.|
-
+|**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---moovit-como-servi%C3%A7o)
