@@ -47,7 +47,7 @@ Os casos de uso são compostos por:
 ### [UC001- Pesquisar Linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)
 ### [UC002- Pesquisar Estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação)
 ### [UC003- Procurar Rotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC003-Procurar-Rotas)
-### [UC004- Gerenciar Viagens Recentes]()
+### [UC004- Gerenciar Viagens Recentes](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)
 ### [UC005- Gerenciar Viagens Favoritas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005)
 ### [UC006- Pesquisar Todas As Linhas]()
 ### [UC007- Pesquisar Ônibus ou Metrô]()
