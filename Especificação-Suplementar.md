@@ -185,6 +185,12 @@ O sistema conta com uma central de ajuda tanto na versão mobile quanto no site
 
 ## 8. Componentes Utilizados
 
+O sistema Moovit utiliza serviços como:
+
+* ***MOBILITY ANALYTICS***: Sistema abrangente de coleta de dados que fornece aos administradores de cidades e de trânsito as ferramentas necessárias para analisar e criar decisões ideais de planejamento de transporte.
+
+* ***MOOVIT TIMEPRO***: Forneçe dados de trânsito em tempo real para os passageiros da cidade, com facilidade. Sistema baseado em nuvem leve e fácil de integrar que monitora, exibe e analisa a localização em tempo real dos ônibus urbanos. O TimePro facilita a distribuição de informações de chegada de ônibus em tempo real por meio de qualquer site, aplicativo móvel ou placas de partida de estação conectadas à API do Moovit.
+
 ## 9. Interfaces
 
 ### 9.1 Interfaces do Usuário
