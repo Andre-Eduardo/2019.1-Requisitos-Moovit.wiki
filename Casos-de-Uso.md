@@ -51,9 +51,6 @@ Os casos de uso são compostos por:
 
 ### 4. <a name="Casos-de-uso">Casos de Uso</a>
 
-|Quantidade de cenários| 28|
-|Quantidade de casos de uso| 25|
-
 ### [UC001- Pesquisar Linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)
 ### [UC002- Pesquisar Estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação)
 ### [UC003- Procurar Rotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC003-Encontrar-Rotas)
