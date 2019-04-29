@@ -174,11 +174,10 @@ O website é suportado para navegadores em qualquer sistema operacional (Windows
 
 ### 6.1 Restrição de Design
 
-A definição da paleta de cores na aplicação deve ser compatível com as cores das linhas de transporte público tais como metrô e ônibus. Além disso a disposição das informações na telas do aplicativo devem ser feitas em forma de lista para que o usuário entenda de forma clara as informações dispostas. No menu principal e no conjunto de telas do Moovit a funcionalidade principal do sistema, "planejar uma viagem", deve estar em destaque, para agilizar o uso do aplicativo. Todas as funcionalidades devem estar á uma distância de no máximo 3(três) clicks para ser realizadas, já que o aplicativo envolve horário/tempo das rotas e transportes.
+A definição da paleta de cores na aplicação foi feita para ser compatível com as cores das linhas de transporte público tais como metrô e ônibus, facilitando o reconhecimento para o usurário.A exposição dos dados na telas do aplicativo foram feitas em forma de lista para que o usuário entenda de forma clara as informações dispostas.  Além disso as telas da aplicação mobile e web devem ser responsivas de modo a se ajustar a tela do dispositivo de cada usuário. No menu principal e no conjunto de telas do Moovit, a funcionalidade principal do sistema, "planejar uma viagem" deve estar em destaque, para agilizar o uso do aplicativo. Todas as funcionalidades devem estar á uma distância de no máximo 3(três) clicks para ser realizadas, já que o aplicativo envolve horário/tempo das rotas e transportes.
 
 ## 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
-O sistema conta com uma [central de ajuda](https://moovitapp.zendesk.com/hc/pt) para auxiliar o usuário no manejo do aplicativo e solução de dúvidas em processos presentes no sistema, e conta tambem com suporte on-line ao usuário no aplicativo web por meio de chat no [editor](editor.moovitapp.com) do Moovit (página web de usuário cadastrado).
 
 ## 8. Componentes Utilizados
 
@@ -198,7 +197,7 @@ A interface deve ser intuitiva e interativa de modo que diferentes tipos de usu�
 
 ### 9.4 Interfaces de Comunicação
 
-A comunicação será feita por meio de chats dentro da aplicação e notificações.
+
 
 ## 10. Requisitos de Licenciamento
 
