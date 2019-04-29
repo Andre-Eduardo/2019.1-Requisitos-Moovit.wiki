@@ -10,6 +10,6 @@
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Estado |
-|**Noção**|Conjunto de dados (nome de rua, número de casa, prédio ou terreno etc.)<br> - O conjunto de dados possível a localização de um imóvel e/ou lugar|
+|**Noção**|Representa o lugar de onde o usuário irá começar a sua viagem, podendo ser utilizado a localização atual, caixa de pesquisa ou marcando no mapa|
 |**Impacto**|Permite uma escolhe direta de ponto de partida em vez de procurar Navegação a partir de uma estação|
 
