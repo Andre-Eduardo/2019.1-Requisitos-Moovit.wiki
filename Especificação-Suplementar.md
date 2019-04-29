@@ -198,7 +198,7 @@ A interface deve ser intuitiva e interativa de modo que diferentes tipos de usu�
 
 ### 9.4 Interfaces de Comunicação
 
-
+A comunicação será feita por meio de chats dentro da aplicação e notificações.
 
 ## 10. Requisitos de Licenciamento
 
