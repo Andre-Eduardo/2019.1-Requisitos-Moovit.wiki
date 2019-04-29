@@ -37,7 +37,7 @@
 
 4.1.1 [RD01](#411-rd01)
 
-4.1.1 [RD01](#412-rd02)
+4.1.2 [RD02](#412-rd02)
 
 5. [Suportabilidade](#4-suportabilidade)
 
@@ -152,6 +152,12 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 ### 4.1 Requisito de Desempenho
 
 ### 4.1.1 RD01
+
+***Versão***: 1.0
+
+***Importância***: ​ Essencial.
+
+### 4.1.2 RD02
 
 ***Versão***: 1.0
 
