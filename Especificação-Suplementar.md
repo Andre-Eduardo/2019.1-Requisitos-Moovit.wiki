@@ -130,7 +130,7 @@ dados que refletem a situação financeira do usuário e que servirão para a to
 ***Versão***: 1.0
 ***Importância***: ​ Essencial.
 
-**Disponibilidade do sistema**: O sistema estará disponível de acordo com os horários das frotas de ônibus e metrô. Devido a um robusto mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real.
+**Disponibilidade do sistema**: O sistema estará disponível de acordo com os horários das frotas de ônibus e metrô. Devido a um robusto mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real. Nessa infraestrutura não é possível ter garantia de 100% de disponibilidade do serviço sem internet. Com o sistema off-line todas as informações das linhas também estão off-line. Caso a internet esteja disponível novamente, informações serão sincronizadas, e atualizações de locais de cada usuário, linhas e estações também serão atualizadas.
 
 ### 3.1.2 RC02
 
