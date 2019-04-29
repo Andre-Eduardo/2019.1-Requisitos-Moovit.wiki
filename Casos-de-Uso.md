@@ -53,7 +53,6 @@ Os casos de uso são compostos por:
 
 |Quantidade de cenários| 28|
 |Quantidade de casos de uso| 25|
-|-|-|
 
 ### [UC001- Pesquisar Linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)
 ### [UC002- Pesquisar Estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação)
