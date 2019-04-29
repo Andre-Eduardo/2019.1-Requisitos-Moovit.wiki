@@ -91,24 +91,28 @@ desejados.
 
 ### 2.1.1 RU01
 
+***Versão***: 1.0
 ***Importância***: ​ Essencial.
 
 **Aprendizado rápido do sistema**: O aplicativo deve exibir ícones(ônibus,metrô,casa,localização),termos próximos a linguagem do usuário além das cores das linhas e estações de transporte, para aumentar a agilidade do mesmo ao utilizar a aplicação.
 
 ### 2.1.2 RU02
 
+***Versão***: 1.0
 ***Importância***: ​ Essencial.
 
 **Consistência e Padronização visual**: O aplicativo deve dar ao usuário formas de reconhecer padrões e informações na medida que ele navega pela aplicação. Fazer os design das paginas o mais próximo possível entre elas.Pois reconhecer padrões fornece muito mais dicas do que tentar acessar memórias.
 
 ### 2.1.3 RU03
 
+***Versão***: 1.0
 ***Importância***: ​ Essencial.
 
 **Estética e design minimalista**: Para o usuário, manter apenas as informações que são realmente necessárias(favoritos,viagens recentes e barra de pesquisa), as informações secundárias devem ser deixadas em segundo plano (menus, linhas e estações) assim a aplicação se torna eficiente ao transmitir informação aos usuários.
 
 ### 2.1.4 RU04
 
+***Versão***: 1.0
 ***Importância***: ​ Essencial.
 
 **Facilidade de Uso**: O usuário executa ações principais em no máximo 3 clicks. Além disso o sistema permite que o usuário tenha a opção de definir um endereço pelo mapa, facilitando o uso da aplicação, e proporciona o usuário executar a mesma função de duas formas. Tudo é disposto de maneira clara, e de fácil visualização.
@@ -123,20 +127,23 @@ dados que refletem a situação financeira do usuário e que servirão para a to
 
 ### 3.1.1 RC01
 
+***Versão***: 1.0
 ***Importância***: ​ Essencial.
 
 **Disponibilidade do sistema**: O sistema estará disponível de acordo com os horários das frotas de ônibus e metrô. Devido a um robusto mecanismo de chegadas em tempo real que oferece conectividade com qualquer tipo e tamanho de frota para garantir que os usuários obtenham tempos de chegada precisos em tempo real.
 
 ### 3.1.2 RC02
 
+***Versão***: 1.0
 ***Importância***: ​ Essencial.
 
 ***Avisos e informações em tempo real***: A aplicação porta um mecanismo de alertas de serviço que sempre mantém seus usuários cientes das alterações e interrupções de última hora.
 
 ### 3.1.3 RC03
 
+***Versão***: 1.0
 ***Importância***: ​ Essencial.
-******:
+*** ***:
 
 ## 4. Suportabilidade
 
