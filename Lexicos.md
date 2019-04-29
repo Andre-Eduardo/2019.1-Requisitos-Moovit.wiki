@@ -5,7 +5,7 @@
 |26/04/2019|1.2|Adição de conteúdo| Todo o grupo|
 |26/04/2019|1.3|Adição de conteúdo|Arthur Rodrigues|
 |26/04/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
-
+|29/04/2019|1.4|Adição de conteúdo|Ingrid Galvão|
 
 ##  Sumário
 
@@ -63,6 +63,15 @@ diferentemente.
 - #### [L16 - endereço](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L16---endereço)
 - #### [L17 - endereços](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L17---endereços)
 - #### [L18 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---estação)
+- #### [L51 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---estação)
+- #### [L52 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L52---estação)
+- #### [L53 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L53---estação)
+- #### [L54 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L54---estação)
+- #### [L55 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L55---estação)
+- #### [L56 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L56---estação)
+- #### [L57 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L57---estação)
+- #### [L58 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---estação)
+- #### [L59 - estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L59---estação)
 
 
 
