@@ -12,4 +12,4 @@
 |**Fluxo Principal:**| **FP01 - Pesquisar em Todas as Linhas :** <br> Este fluxo tem como finalidade permitir a pesquisa de qualquer tipo de linha:<br> 1. O Ator clica em linhas <br> 2. O Ator clica em Pesquise uma linha <br> 3. O Ator digita a linha <br> 4. O Ator seleciona a linha|
 |**Fluxos Alternativos:**|  1. O Ator clica em linhas <br> 2. O Ator clica em Pesquise uma linha <br> 3. O Ator procura na tela a linha desejada <br> 4. O Ator seleciona a linha<br> |
 |**Fluxos De Exceção:**|-|
-|**Pós-Condições:**| O cliente irá visualizar as linhas pesquisadas e poder selecionar uma delas|
+|**Pós-Condições:**| O cliente irá visualizar as linhas pesquisadas e poder selecionar uma delas visualizando todas as paradas e com uma projeção de tempo de espera caso o veículo tenha GPS ou seguindo o itinerário oficial fornecido pelos orgãos públicos responsáveis de acordo com a parada ou estação.|
