@@ -57,7 +57,7 @@ Os casos de uso são compostos por:
 ### [UC011- Acompanhar Viagem]()
 ### [UC012- Escolher No Mapa]()
 ### [UC013- Planejar Viagem]()
-### [UC014- Reportar Condições Da Linha]()
+### [UC014- Reportar Condições Da Linha](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC014)
 ### [UC015- Pesquisar Estações Favoritas]()
 ### [UC016- Reportar Dados Incorretos]()
 ### [UC017- Visualizar perfil]()
