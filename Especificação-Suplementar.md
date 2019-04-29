@@ -44,7 +44,7 @@
 
 5.1 [Requisito de Suportabilidade](#4.1-requisito-de-suportabilidade)
 
-6. [Restrições de Design](#6-restrições-de-design)
+6. [Design](#6-design)
 
 6.1 [Restrição de Design](#6.1-restrição-de-design)
 
@@ -71,10 +71,10 @@
 13. [Referências](#13-referências)
 
 ## 1. Introdução
-Este documento de Especificação Suplementar é um complemento para os Casos de Uso  e outas técnicas de elicitação aplicadas ou caso do aplicativo [Moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki#sobre-o-moovit), para documentar os requisitos do sistema. Esses requisitos englobam o conjunto de: requisitos de usabilidade, confiabilidade, requisitos não funcionais, suportabilidade, desempenho entre outros.
+Este documento de Especificação Suplementar é um complemento para os Casos de Uso  e outas técnicas de elicitação aplicadas ou caso do aplicativo [Moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki#sobre-o-moovit), para documentar os requisitos não funcionais do sistema. Esses requisitos englobam o conjunto de: requisitos de usabilidade, confiabilidade, requisitos não funcionais, suportabilidade, desempenho entre outros.
 
 ### 1.1 Finalidade
-A finalidade deste documento é definir e complementar os requisitos do aplicativo Moovit levantados por Caso de Uso e [outras técnicas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki#sobre-o-moovit). O conjunto dessas técnicas capturam um conjunto completo de requisitos do sistema.
+A finalidade deste documento é definir e complementar os requisitos não funcionais do aplicativo Moovit levantados por Caso de Uso e [outras técnicas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki#sobre-o-moovit). O conjunto dessas técnicas capturam um conjunto completo de requisitos do sistema.
 
 ### 1.2 Definições, Acrônimos e Abreviações
 Consulte o documento de [Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos) e [Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios).
@@ -170,9 +170,11 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 O website é suportado para navegadores em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. Já o aplicativo para as versões mobile, é oferecido suporte para Android (Google Play), Windows Phone e iOS (Apple Store).
 
-## 6. Restrições de Design
+## 6. Design
 
 ### 6.1 Restrição de Design
+
+A definição da paleta de cores na aplicação deve ser compatível com as cores das linhas de transporte público tais como metrô e ônibus. Além disso a disposição das informações na telas do aplicativo devem ser feitas em forma de lista para que o usuário entenda de forma clara as informações dispostas. No menu principal e no conjunto de telas do Moovit a funcionalidade principal do sistema, "planejar uma viagem", deve estar em destaque, para agilizar o uso do aplicativo. Todas as funcionalidades devem estar á uma distância de no máximo 3(três) clicks para ser realizadas, já que o aplicativo envolve horário/tempo das rotas e transportes.
 
 ## 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
