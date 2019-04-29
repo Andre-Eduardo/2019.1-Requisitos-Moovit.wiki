@@ -175,7 +175,11 @@ O website é suportado para navegadores em qualquer sistema operacional (Windows
 
 ### 6.1 Restrição de Design
 
-A definição da paleta de cores na aplicação foi feita para ser compatível com as cores das linhas de transporte público tais como metrô e ônibus, facilitando o reconhecimento para o usurário.A exposição dos dados na telas do aplicativo foram feitas em forma de lista para que o usuário entenda de forma clara as informações dispostas.  Além disso as telas da aplicação mobile e web devem ser responsivas de modo a se ajustar a tela do dispositivo de cada usuário. No menu principal e no conjunto de telas do Moovit, a funcionalidade principal do sistema, "planejar uma viagem" deve estar em destaque, para agilizar o uso do aplicativo. Todas as funcionalidades devem estar á uma distância de no máximo 3(três) clicks para ser realizadas, já que o aplicativo envolve horário/tempo das rotas e transportes.
+* A definição da paleta de cores na aplicação foi feita para ser compatível com as cores das linhas de transporte público tais como metrô e ônibus, facilitando o reconhecimento para o usurário.
+* A exposição dos dados na telas do aplicativo foram feitas em forma de lista para que o usuário, entenda de forma clara, as informações dispostas.
+* As telas da aplicação mobile e web devem ser responsivas de modo a se ajustar a tela do dispositivo de cada usuário.
+* No menu principal e no conjunto de telas do Moovit, a funcionalidade principal do sistema, "planejar uma viagem" deve estar em destaque, para agilizar o uso do aplicativo.
+* Todas as funcionalidades devem estar á uma distância de no máximo 3(três) clicks para ser realizadas, já que o aplicativo envolve horário/tempo das rotas e transportes.
 
 ## 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
