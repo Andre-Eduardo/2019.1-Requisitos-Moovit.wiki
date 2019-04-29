@@ -165,6 +165,7 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
+***Conexão com GPS***:  O aparelho deve possuir um sistema de localização (GPS), para que o aplicativo possa localizar o usuário, encontrar endereços e traçar rotas.
 
 
 ## 5. Suportabilidade
