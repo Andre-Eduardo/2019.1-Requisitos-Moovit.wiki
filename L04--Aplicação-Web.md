@@ -12,6 +12,6 @@
 |:-|:-|
 |**Sinonimos**|web<br> pagina web
 |**Classificação**| Objeto |
-|**Noção**|- Aplicaçao desenvolvida com foco na usabilidade em desktop. <br>- Aplicação Otimizada para dispositivos que possua um navegador web. <br> - Aplicaçao acessada pelo computador ou pagina web pelos dispositivos portateis.|
-|**Impacto**|- Otimiza a aplicaçao para desktop/computadores/notebooks. <br>- Melhora a usabilidade e interaçao humano computador do [usuario](). <br>- Proporciona assim um maior aproveitamento dos recursos da aplicaçao|
-|**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-web-n%C3%A3o-cadastrado)|
+|**Noção**|- Avaliação sobre as condições de transporte de determinada linha como limpeza, lotação, temperatura. <br> -Reporta incidente com o meio de transporte <br> - Reportar condiçoes de transporte.|
+|**Impacto**|- Informar a transportadora alguma condição específica no meio de transporte <br>- Informar outros usuários sobre as condições no meio de tranporte.|
+|**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
