@@ -31,9 +31,12 @@
 
 3.1.2 [RC02](#312-rc02)
 
-4. [Suportabilidade](#4-suportabilidade)
+4. [Desempenho](#4-desempenho)
+4.1 [Requisito de Desempenho](#4.1-requisito-de-desempenho)
 
-4.1 [Requisito de Suportabilidade](#4.1-requisito-de-suportabilidade)
+5. [Suportabilidade](#4-suportabilidade)
+
+5.1 [Requisito de Suportabilidade](#4.1-requisito-de-suportabilidade)
 
 5. [Restrições de Design](#5-restrições-de-design)
 
@@ -84,12 +87,6 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 * observações legais de Copyright e outras e padrões aplicáveis.
 
 ## 2. Usabilidade
-
-Facilidade de uso.
- O usuário executa ações críticas em no máximo 5 clicks.
- A interface gráfica deve possuir cores que para que ajude na identificação dos itens
-desejados.
- O sistema terá ícones intuitivos que direcionem o uso do sistema pelo usuário.
 
 ### 2.1 Requisito de Usabilidade
 
@@ -145,34 +142,38 @@ desejados.
 
 ***Avisos e informações em tempo real***: A aplicação porta um mecanismo de alertas de serviço que sempre mantém seus usuários cientes das alterações e interrupções, de transportes e rotas, de última hora.
 
-## 4. Suportabilidade
+## 4. Desempenho
+
+### 4.1 Requisito de Desempenho
+
+## 5. Suportabilidade
 
 O website é suportado para navegadores em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. Já o aplicativo para as versões mobile, é oferecido suporte para Android (Google Play), Windows Phone e iOS (Apple Store).
 
-## 5. Restrições de Design
+## 6. Restrições de Design
 
-### 5.1 Restrição de Design
+### 6.1 Restrição de Design
 
-## 6. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+## 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
-## 7. Componentes Utilizados
+## 8. Componentes Utilizados
 
-## 8. Interfaces
+## 9. Interfaces
 
-### 8.1 Interfaces do Usuário
-### 8.2 Interfaces de Hardware
-### 8.3 Interfaces de Software
-### 8.4 Interfaces de Comunicação
+### 9.1 Interfaces do Usuário
+### 9.2 Interfaces de Hardware
+### 9.3 Interfaces de Software
+### 9.4 Interfaces de Comunicação
 
-## 9. Requisitos de Licenciamento
-
-
-## 10. Observações Legais, de Copyright e Outras
-
-##11. Padrões Aplicáveis
+## 10. Requisitos de Licenciamento
 
 
-## 12. Referências
+## 11. Observações Legais, de Copyright e Outras
+
+## 12. Padrões Aplicáveis
+
+
+## 13. Referências
 
 * POLITICA DE PRIVACIDADE, Moovit. Disponível em: https://moovitapp.com/en-us/legal/privacy-policy-pt-pt/​ . Acesso em: 28 de Abr. 2019
 
