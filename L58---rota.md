@@ -7,10 +7,10 @@
 
 ### Léxico 51 - rota
 
-|Versão|1.0
+|Versão|2.0
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
 |**Noção**|Um caminho a ser percorrido pelo transporte ou usuario.|
 |**Impacto**|O usuário pode escolher entre rotas distintas se assim o houver. A rota e definida apos a marcação de uma origem e destino. Está no plano de viagem.|
-
+|**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-web-n%C3%A3o-cadastrado)
