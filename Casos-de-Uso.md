@@ -44,7 +44,7 @@ Os casos de uso são compostos por:
 ### 3. <a name="Diagrama-de-Casos-de-uso">Diagrama de Casos de Uso</a>
 ### [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/rascunho_casos_de_uso)
 ### [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Versão-1.1---Casos-de-Uso)
-### [Versão 1.2)(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Versão-1.2---Casos-de-Uso)
+### [Versão 1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Versão-1.2---Casos-de-Uso)
 
 ### 4. <a name="Casos-de-uso">Casos de Uso</a>
 
