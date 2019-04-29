@@ -6,10 +6,10 @@
 |28/04/2019|1.3|Adição ao github|Ingrid Galvão|
 
 ### Léxico 51 - ponto de partida
-|Versão|1.0
+|Versão|2.0
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Estado |
 |**Noção**|Representa o lugar de onde o usuário irá começar a sua viagem, podendo ser utilizado a localização atual, caixa de pesquisa ou marcando no mapa|
 |**Impacto**|Permite uma escolhe direta de ponto de partida em vez de procurar Navegação a partir de uma estação|
-
+|**Rastreabilidade**|[RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Versão-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)
