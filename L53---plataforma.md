@@ -11,7 +11,7 @@
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
-|**Noção**|- Conjunto de dados (nome de rua, número de casa, prédio ou terreno etc.)<br> - O conjunto de dados possível a localização de um imóvel e/ou lugar|
-|**Impacto**|- O [usuário]() pode definir um endereço para a origem e/ou para o [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino)<br> - Endereço é necessário pra o [plano de viagem]()|
-|**Rastreabilidade**| [RichPicture RP01.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Versão-1.2#rp012---planejador-de-viagens)|
+|**Noção**| Ambiente de desenvolvimento do [aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplicaçao-mobile) no qual uma linguagem de programação é interpretada ou compilada.|
+|**Impacto**| O [usuário]() pode utilizar o aplicativo nas [plataformas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L53---plataforma) disponíveis|
+|**Rastreabilidade**| []()|
 
