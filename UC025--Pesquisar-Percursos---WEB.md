@@ -6,7 +6,7 @@
 
 |Versão|1.0
 |:-|:-|
-|**Descrição**| Este caso de uso tem como funcionalidade pesquisar na aplicação WEB pelos percursos de acordo com os dados de local de partida e chegada fornecidos pelo usuário e visualizá-los no mapa. d.<br> Funcionalidades: <br> - Setar local de partida diretamente no mapa ou via texto <br> - Local de chegada diretamente no mapa ou via texto <br> - Listar todos os percursos que respeitem as entradas <br> - Selecionar percurso <br> - Visualizar |
+|**Descrição**| Este caso de uso tem como funcionalidade pesquisar na aplicação WEB pelos percursos de acordo com os dados de local de partida e chegada fornecidos pelo usuário e visualizá-los no mapa.<br> Funcionalidades: <br> - Setar local de partida diretamente no mapa ou via texto <br> - Setar local de chegada diretamente no mapa ou via texto <br> - Listar todos os percursos que respeitem as entradas <br> - Mostrar o percurso mais rápido por padrão. <br> -  |
 |**Pré-Condições**| - <br> O usuário deve ter acesso a internet <br> |
 |**Linha de Eventos**| Evento 1:  Linhas -> Pesquisar Linhas -> Pesquisar Em Todas As Linhas <br> Evento 2: Linhas -> Pesquisar Linhas -> Pesquisar Linhas de Ônibus ou Metrô <br> Evento 3: Linhas -> Linhas favoritas <br> Evento 4: Linhas -> Listar todas as Linhas <br> Evento 5: Linhas -> Listar Ônibus ou Metrô |
 |**Fluxo Principal:**| **FP01 - Pesquisar em Todas as Linhas :** <br> Este fluxo tem como finalidade permitir a pesquisa de qualquer tipo de linha:<br> 1. O Ator clica em linhas <br> 2. O Ator clica em Pesquise uma linha <br> 3. O Ator digita a linha <br> 4. O Ator seleciona a linha|
