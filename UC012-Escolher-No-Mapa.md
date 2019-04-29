@@ -9,7 +9,6 @@
 |:-|:-|
 |**Descrição**|Este caso de uso consiste em representar uma pessoa escolhendo uma localidade no mapa |
 |**Pré-Condições**| 1. Ter o aplicativo instalado<br>2. Ter acesso a internet<br>3. Escolher um local para ir|
-|**Linha de Eventos**| Evento 1: ... |
 |**Fluxo Principal:**| **FP01 - Escolher no mapa :**<br>1. O usuário clica em 'para onde você quer ir'<br>2. O usuário clica em marcar no mapa<br>3. O usuário escolhe o local   |
 |**Fluxos Alternativos:**||
 |**Fluxos De Exceção:**|**FE01 - Local fora da cobertura**<br> O local selecionado no mapa não esta na cobertura do moovit.
