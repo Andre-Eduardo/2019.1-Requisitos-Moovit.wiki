@@ -8,7 +8,7 @@
 ### Léxico 51 - planejador de viagem
 |Versão|2.0
 |:-|:-|
-|**Sinonimos**|
+|**Sinonimos**| Programação de locomoção, preparação de movimento
 |**Classificação**| Objeto |
 |**Noção**|Página em que o usuário coloca a origem e o destino e escolhe o meio de transporte e a rota.|
 |**Impacto**|Define meio de transporte, rota, horário de chegada, horário de saída, quanto tempo até a parada e quanto tempo o transporte está longe da parada.O usuário pode adicionar a viagem aos favoritos|
