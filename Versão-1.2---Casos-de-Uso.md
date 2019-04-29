@@ -1,3 +1,7 @@
+|Data|Versão|Descrição|Autor|
+|:---|:---|:---|:---|
+|29/04/2019|1.0|Criação e adição de conteúdo|Mikhaelle Bueno|
+
 ### Usuário app - parte 1 - Telas
 ![RP00.1.](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/Casos_de_uso%20(2).png "Telas")
 
