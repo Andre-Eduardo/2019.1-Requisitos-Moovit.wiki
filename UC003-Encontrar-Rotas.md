@@ -1,6 +1,9 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
+|29/04/2019|1.0|Criação da página|Gustavo Duarte Moreira|
+|29/04/2019|1.1|Adição de descrição, fluxo principal|Gustavo Duarte Moreira|
+|29/04/2019|1.2|Adição de fluxos alternativos|Gustavo Duarte Moreira|
+|29/04/2019|1.3|formatação troca de nome para Encontrar rotas|Gustavo Duarte Moreira|
 
 ### UC003 - Encontrar Rotas
 
