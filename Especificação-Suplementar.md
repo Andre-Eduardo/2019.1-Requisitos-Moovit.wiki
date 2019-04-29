@@ -181,6 +181,7 @@ A definição da paleta de cores na aplicação foi feita para ser compatível c
 
 O sistema conta com uma central de ajuda tanto na versão mobile quanto no site 
 [Central de ajuda](https://moovitapp.zendesk.com/hc/pt "Central de Ajuda") para auxiliar o usuário nas mais diversas questões de uso do aplicativo. Possui categorias e listas de questões mais procuradas e também uma opção de digitar sua duvida personalizadamente.
+Em versões mais antigas a empresa disponibilizava para download um arquivo de [guia do usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/moovit_android_user_guide_portuguese_3_7.pdf) mostrando as principais funcionalidades e seignificados dentro do aplicativo.
 
 
 ## 8. Componentes Utilizados
