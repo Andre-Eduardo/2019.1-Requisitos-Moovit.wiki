@@ -1,0 +1,17 @@
+|Data|Versão|Descrição|Autor|
+|:---|:---|:---|:---|
+|29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
+|29/04/2019|0.2|adição de conteúdo|Gustavo Duarte Moreira|
+
+### UC017 - Visualizar perfil
+
+|Versão|0.1
+|:-|:-|
+|**Descrição**| Este caso de uso consiste em representar o processo de consultar a grade horaria de um trasporte |
+|**Pré-Condições**| 1. ter acesso a aplicação web ou mobile<br>  2. Ter acesso a internet |
+|**Linha de Eventos**| Evento 1: Linhas -> pesquisar linhas -> escolher linha ->  grade horaria completa <br> Evento 2: Estações-> selecionar estação -> escolher linha ->  grade horaria completa|
+|**Fluxo Principal:**| **FP01 - Consultar grade horaria de uma linha de trasporte especifica  :** <br>1. o usuário acessa a pagina principal da aplicação <br> 2. o usuário escolhe um a opção linhas <br> 3. o usuário pesquisa uma linha de seu interesse <br> 4. o usuário seleciona a opção de mostrar grade horaria completa  |
+|**Fluxos Alternativos:**|**FA01 - Consultar grade horaria dos trasportes de uma estação  :** <br> 1. o usuário acessa a pagina principal da aplicação <br>  2. o usuário escolhe um a opçao linhas  <br>3. o usuário pesquisa uma estação de seu interesse <br> 4. o usuário seleciona uma estação apresentada no mapa <br> 5. o usuário escolhe uma linha de trasporte.  <br>6. o usuário seleciona a opção de grade horaria completa; <br> **FA02 - Consultar grade horaria dos de uma linha pre selecionando ônibus  :**  <br> 1. o usuário acessa a pagina principal da aplicação  <br>2. o usuário escolhe um a opção linhas  <br> 3. o usuário pre seleciona a opção ônibus <br>4. o usuário pesquisa uma linha de seu interesse <br> 5. o usuário seleciona a opção de mostrar grade horaria completa <br> **FA03 - Consultar grade horaria dos de uma linha pre selecionando metro:**  <br> 1. o usuário acessa a pagina principal da aplicação  <br>2. o usuário escolhe um a opção linhas  <br> 3. o usuário pre seleciona a opção Metrô <br>4. o usuário pesquisa uma linha de seu interesse <br> 5. o usuário seleciona a opção de mostrar grade horaria completa <br> **FA04 - Consultar grade horaria dos de uma linha pre selecionando os Favoritos:**  <br> 1. o usuário acessa a pagina principal da aplicação  <br>2. o usuário escolhe um a opção linhas  <br> 3. o usuário pre seleciona a figura em forma de "estrela"<br>4. o usuário pesquisa uma linha de seu interesse <br> 5. o usuário seleciona a opção de mostrar grade horaria completa <br>|
+|**Fluxos De Exceção:**| **FE04 - Consultar grade horaria dos de uma linha favorita:**  <br> 1. o usuário acessa a pagina principal da aplicação  <br>2. o usuário escolhe um a opção linhas  <br> 3. o usuário pre seleciona a figura em forma de "estrela"<br>4. o usuário seleciona linha de seu interesse <br> 5. o usuário seleciona a opção de mostrar grade horaria completa <br>||
+|**Pós-Condições:**| o usuário tem acesso a grade horaria do trasporte escolhido|
+|**Rastreabilidade**| [C05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#consultar-grade-horaria-de-um-trasporte)-Consultar grade horaria de um trasporte <br> [C06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#consultar-grade-horaria-de-uma-linha-de-trasporte-especifica)-Consultar grade horaria de uma linha de trasporte especifica<br>[C07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#consultar-grade-horaria-dos-trasportes-de-uma-esta%C3%A7ao)-Consultar grade horaria dos trasportes de uma estação|
