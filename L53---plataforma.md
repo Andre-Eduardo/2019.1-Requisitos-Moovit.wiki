@@ -11,7 +11,7 @@
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
-|**Noção**| Ambiente de desenvolvimento do [aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplicaçao-mobile) no qual uma linguagem de programação é interpretada ou compilada.|
-|**Impacto**| O [usuário]() pode utilizar o aplicativo nas [plataformas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L53---plataforma) disponíveis|
+|**Noção**| Local onde o passageiro pode embarcar no onibus ou metro/trem.|
+|**Impacto**| A plataforma esta em estaçoes e contem linhas de metro e onibus. Podem ser avaliadas pelos usuarios|
 |**Rastreabilidade**| []()|
 
