@@ -13,3 +13,4 @@
 |**Fluxos Alternativos:**||
 |**Fluxos De Exceção:**|**FE01 - Local fora da cobertura**<br> O local selecionado no mapa não esta na cobertura do moovit.
 |**Pós-Condições:**| A localização de destino ter sido definida pelo mapa|
+|**Rastreabilidade**| [Cenário - Definir uma Rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#definir-uma-rota-rota)
