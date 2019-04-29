@@ -13,5 +13,5 @@
 |**Classificação**| Objeto |
 |**Noção**| Local de parada/paradas dos ônibus onde os passageiros/passageiro podem embarcar e desembarcar. |
 |**Impacto**| Facilitar o embarque e o desembarque dos passageiros. |
-|**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming-Vers%C3%A3o-2.0#bs003---processo-de-escolha-de-transporterotas)|
+|**Rastreabilidade**| [Brainstorming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming-Vers%C3%A3o-2.0#bs003---processo-de-escolha-de-transporterotas)|
 
