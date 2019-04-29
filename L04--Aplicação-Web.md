@@ -1,0 +1,17 @@
+|Data|Versão|Descrição|Autor|
+|:---|:---|:---|:---|
+|20/04/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
+|22/04/2019|1.1|Atualização noção e impacto. Adição ao C&L|Mikhaelle Bueno|
+|28/04/2019|1.2|Adicionando link da rastreabilidade|Fabiana Ribas|
+|28/04/2019|1.3|Adição ao github|Arthur Rodrigues, Mikhaelle Bueno|
+|28/04/2019|1.4|Atualização de conteúdo|Mikhaelle Bueno|
+
+### Léxico 04 - Aplicação Web
+
+|Versão|1.4|
+|:-|:-|
+|**Sinonimos**|web<br> pagina web
+|**Classificação**| Objeto |
+|**Noção**|- Aplicaçao desenvolvida com foco na usabilidade em desktop. <br>- Aplicação Otimizada para dispositivos que possua um navegador web. <br> - Aplicaçao acessada pelo computador ou pagina web pelos dispositivos portateis.|
+|**Impacto**|- Otimiza a aplicaçao para desktop/computadores/notebooks. <br>- Melhora a usabilidade e interaçao humano computador do usuario. <br>- Proporciona assim um maior aproveitamento dos recursos da aplicaçao|
+|**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-web-n%C3%A3o-cadastrado)|
