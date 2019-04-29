@@ -8,7 +8,7 @@
 ### Léxico 51 - ponto de partida
 |Versão|2.0
 |:-|:-|
-|**Sinonimos**|
+|**Sinonimos**| Plano de largada, ponto de início
 |**Classificação**| Estado |
 |**Noção**|Representa o lugar de onde o usuário irá começar a sua viagem, podendo ser utilizado a localização atual, caixa de pesquisa ou marcando no mapa|
 |**Impacto**|Permite uma escolhe direta de ponto de partida em vez de procurar Navegação a partir de uma estação|
