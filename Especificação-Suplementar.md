@@ -178,7 +178,7 @@ A definição da paleta de cores na aplicação deve ser compatível com as core
 
 ## 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
-O sistema conta com uma [central de ajuda](https://moovitapp.zendesk.com/hc/pt) para auxiliar o usuário no manejo do aplicativo e solução de dúvidas em processos presentes no sistema, e conta tambem com suporte on-line ao usuário no aplicativo web por meio de chat no editor do Moovit (página web de usuário cadastrado).
+O sistema conta com uma [central de ajuda](https://moovitapp.zendesk.com/hc/pt) para auxiliar o usuário no manejo do aplicativo e solução de dúvidas em processos presentes no sistema, e conta tambem com suporte on-line ao usuário no aplicativo web por meio de chat no [editor](editor.moovitapp.com) do Moovit (página web de usuário cadastrado).
 
 ## 8. Componentes Utilizados
 
