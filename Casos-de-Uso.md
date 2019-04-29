@@ -8,6 +8,7 @@
 |29/04/2019|1.5|Adição de conteúdo|Ingrid Galvão|
 |29/04/2019|1.6|Adição de conteúdo|Mikhaelle bueno|
 |29/04/2019|1.7|Adição de conteúdo|Matheus Toscano|
+|29/04/2019|1.7.1|Correção de número de UC |Gustavo Duarte Moreira|
 ***
 
 ##  Sumário
@@ -61,7 +62,7 @@ Os casos de uso são compostos por:
 ### [UC010- Escolher No Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Escolher-No-Mapa)
 ### [UC011- Planejar Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC013-Planejar-Viagem)
 ### [UC012- Reportar Condições Da Linha](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha)
-### [UC013- Consultar grade Horaria de trasporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Consultar-grade-horaria)
+### [UC013- Consultar grade Horaria de trasporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC013-Consultar-grade-horaria)
 ### [UC014- Reportar Dados Incorretos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC014-Reportar-dados-incorretos)
 ### [UC015- Visualizar perfil](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Visualizar-perfil)
 ### [UC016- Visualizar Notificações](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Visualizar-Notifica%C3%A7%C3%B5es)
