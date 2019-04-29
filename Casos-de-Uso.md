@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação da page|Fabiana Ribas|
 |29/04/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
+|30/04/2019|1.2|Adição de conteúdo|Mikhaelle Bueno|
 
 ***
 
@@ -21,8 +22,21 @@
 
 
 ### 1. Introdução
+Casos de uso são funcionalidades do sistema que interagem com os atores que o utilizam. A Especificação de caso de uso é um texto corrido que descreve a unidade funcional com fluxo principal, fluxo alternativo e fluxo de exceção entre a aplicação e o autor normalmente utilizado para descrever requisitos funcionais. O Diagrama de caso de uso é uma representação gráfica que tem como objetivo dar um panorama sobre todas as funcionalidades e as interações entre elas na aplicação.
 
 ### 2. Metodologia
+Os casos de uso são compostos por:
+
+- Nome: Identificador do caso de uso. Formato com verbo no infinitivo.
+- Autor e data:
+- Descrição: Descrição do estado atual do caso de uso.
+- Pré-condições: Condições que se devem verificar quando o utilizador inicia este caso de uso.
+- Linha de Eventos: Esta secção descreve o curso de eventos ou cenário que se realiza. Usualmente é descrito através de uma sequência de eventos numerados.
+- Fluxo Principal: Descrição do fluxo que o ator segue normalmente.
+- Fluxos Alternativos: Descrição de fluxos alternativos ao fluxo principal.
+- Fluxos de Exceção: Descrição do fluxo que gera um erro na aplicação. 
+- Pós-condições: Descrição do estado do sistema após a execução do caso de uso
+- Notas: Informação adicional .
 
 ### 3. <a name="Diagrama-de-Casos-de-uso">Diagrama de Casos de Uso</a>
 ### [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/rascunho_casos_de_uso)
