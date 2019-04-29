@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação da page|Fabiana Ribas|
 |29/04/2019|1.2|Adição de conteúdo|Fabiana Ribas|
+|29/04/2019|1.2|Adição de conteúdo|Ingrid Galvão|
 ***
 ##  Sumário
 
@@ -36,6 +37,8 @@
 4.1 [Requisito de Desempenho](#4.1-requisito-de-desempenho)
 
 4.1.1 [RD01](#411-rd01)
+
+4.1.2 [RD02](#412-rd02)
 
 5. [Suportabilidade](#4-suportabilidade)
 
@@ -155,7 +158,13 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
-***Conectividade com internet***: O aplicativo Moovit deve ter acesso constante à internet caso o usuário queira consultar dados de linhas ou estação ou transportes.
+### 4.1.2 RD02
+
+***Versão***: 1.0
+
+***Importância***: ​ Essencial.
+
+
 
 ## 5. Suportabilidade
 
@@ -177,7 +186,7 @@ As interfaces apresentadas pela aplicação serão visualizadas através de disp
 
 ### 9.2 Interfaces de Hardware
 
-O hardware deverá ser capaz de se conectar à internet/3G e possuir um sistema de localização (GPS).
+O hardware deverá estar atualizado para comportar versões estáveis do aplicativo (5.0+) e ser capaz de se conectar à internet/3G. Também deverá possuir um sistema de localização (GPS).
 
 ### 9.3 Interfaces de Software
 
@@ -189,6 +198,7 @@ A interface deve ser intuitiva e interativa de modo que diferentes tipos de usu�
 
 ## 10. Requisitos de Licenciamento
 
+Software com licença exclusiva do proprietário.
 
 ## 11. Observações Legais, de Copyright e Outras
 
