@@ -16,6 +16,9 @@
 2. [Usabilidade](#2-usabilidade)
 
 2.1 [Requisito de Usabilidade](#2.1-requisitos-de-usabilidade)
+2.1.4 RU04
+2.1.4 RU04
+2.1.4 RU04
 
 3. [Confiabilidade](#3-confiabilidade)
 
@@ -75,7 +78,37 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ## 2. Usabilidade
 
+Facilidade de uso.
+ O usuário executa ações críticas em no máximo 5 clicks.
+ A interface gráfica deve possuir cores que para que ajude na identificação dos itens
+desejados.
+ O sistema terá ícones intuitivos que direcionem o uso do sistema pelo usuário.
+
 ### 2.1 Requisito de Usabilidade
+
+###2.1.1 RU01
+
+***Importância***: ​ Essencial.
+
+**Aprendizado rápido do sistema**: O aplicativo deve exibir ícones(ônibus,metrô,casa,localização),termos próximos a linguagem do usuário além das cores das linhas e estações de transporte, para aumentar a agilidade do mesmo ao utilizar a aplicação.
+
+###2.1.2 RU02
+
+***Importância***: ​ Essencial.
+
+**Consistência e Padronização visual**: O aplicativo deve dar ao usuário formas de reconhecer padrões e informações na medida que ele navega pela aplicação. Fazer os design das paginas o mais próximo possível entre elas.Pois reconhecer padrões fornece muito mais dicas do que tentar acessar memórias.
+
+###2.1.3 RU03
+
+***Importância***: ​ Essencial.
+
+**Estética e design minimalista**: Para o usuário, manter apenas as informações que são realmente necessárias(favoritos,viagens recentes e barra de pesquisa), as informações secundárias devem ser deixadas em segundo plano (menus, linhas e estações) assim a aplicação se torna eficiente ao transmitir informação aos usuários.
+
+###2.1.4 RU04
+
+***Importância***: ​ Essencial.
+
+**Facilidade de Uso**: O usuário executa ações principais em no máximo 3 clicks. Além disso o sistema permite que o usuário tenha a opção de definir um endereço pelo mapa, facilitando o uso da aplicação, e proporciona o usuário executar a mesma função de duas formas. Tudo é disposto de maneira clara, e de fácil visualização.
 
 ## 3. Confiabilidade
 
