@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação e adição de conteúdo|Matheus Toscano|
 
-# UC014 - Reportar condições do Transporte
+# UC012 - Reportar condições do Transporte
 
 ## Descrição:
 Este caso de uso é referente ao feedback dado pelo usuario sobre as condições que se encontram uma determinada linha durante uma viagem.
