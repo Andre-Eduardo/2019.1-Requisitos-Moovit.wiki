@@ -74,26 +74,6 @@ diferentemente.
 - #### [L59 - rotas alternativas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L59---rotas-alternativas)
 
 
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Lugar próprio para estacionar ou guardar bicicletas.|
-|**Impacto**|O [plano de viagem](#plano-de-viagem) deve disponibilizar informaçoes sobre bicicletários para usuarios; O usuário pode procurar locais de bicicletarios no [aplicativo](#aplicação-mobile) ; |
-|**Classificação**| Objeto
-### ***<a name="chegada">Chegada</a>***
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Ocorre quando um [usuario](#usuario) chega a um lugar/ [destino](#destino) / [endereço](#endereco) / [parada](#parada) |
-|**Impacto**|Usuário define [horario de chegada](#horario-de-chegada) . [plano de viagem](#plano-de-viagem) informa [horario de chegada](#horario-de-chegada) a um lugar/ [destino](#destino) / [endereço](#endereco) / [parada](#parada) . |
-|**Classificação**| Objeto
-### ***<a name="ciclovia">Ciclovia</a>***
-
-
 |Versão|1.0
 |-|:-|
 |**Sinonimos**|
