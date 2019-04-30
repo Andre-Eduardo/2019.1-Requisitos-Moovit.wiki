@@ -46,9 +46,9 @@ O processo de construção de cenários está relacionado à existência dos Lex
 |Quantidade de cenários| 28|
 |-|-|
 
-- ### [C01- Adicionar Locais Favoritos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav)
-- ### [C02 - Alterar Configurações Sobre A Cidade, Região]()
-- ### [C03 - Avaliar O Aplicativo]()
+- ### [C01 - Adicionar Locais Favoritos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav)
+- ### [C02 - Alterar Configurações Sobre A Cidade, Região](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config)
+- ### [C03 - Avaliar O Aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app)
 - ### [C04 - canal de acesso direto ao moovit]()
 - ### [C15 - reportar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C15---reportar)
 - ### [C16 - reportar condições de limpeza do transporte ou linha]()
