@@ -6,7 +6,7 @@
 |28/04/2019|1.3|Adição ao github|Arthur Rodrigues, Mikhaelle Bueno|
 |28/04/2019|1.4|Atualização de conteúdo|Mikhaelle Bueno|
 
-### Léxico 04 - Avaliar Motorista
+### Léxico 06 - Avaliar Motorista
 
 |Versão|1.4|
 |:-|:-|
