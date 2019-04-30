@@ -7,7 +7,7 @@
 |28/04/2019|1.5|Adição ao github|Arthur Rodrigues, Mikhaelle Bueno|
 |28/04/2019|1.6|Atualização de conteúdo|Mikhaelle Bueno|
 
-### Léxico 01 - Alerta Dos Operadores
+### Léxico 02 - Alerta Dos Operadores
 
 |Versão|3.0
 |:-|:-|
