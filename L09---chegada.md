@@ -14,4 +14,4 @@
 |**Classificação**| Estado |
 |**Noção**|- Ato de chegar ao destino. <br> - Ocorre quando um usuario chega a um lugar/destino/endereço/parada.|
 |**Impacto**|- Usuario pre-define horario de chegada ao destino.  <br>- Plano de viagem informa horario de chegada a um lugar/destino/endereço/parada.
-|**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
+|**Rastreabilidade**| [Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|
