@@ -10,7 +10,7 @@
 
 |Versão|1.4|
 |:-|:-|
-|**Sinonimos**|- Dar nota a viagem<br> - Feedback|
+|**Sinonimos**|- chegar|
 |**Classificação**| Estado |
 |**Noção**|- Ato de chegar ao destino. <br> - Ocorre quando um usuario chega a um lugar/destino/endereço/parada.|
 |**Impacto**|- Usuario pre-define horario de chegada ao destino.  <br>- Plano de viagem informa horario de chegada a um lugar/destino/endereço/parada.
