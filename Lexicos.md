@@ -75,44 +75,6 @@ diferentemente.
 
 
 
-### ***<a name="aplicacao web">Aplicação web</a>***
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|aplicação para notebook, aplicação para computador, aplicação desktop, web.
-|**Noção**|Aplicação Otimizada para dispositivos que possua um navegador web, que são utilizados em um desktop.|
-|**Impacto**|Uma experiência otimizada para computadores, oferecendo assim um maior aproveitamento dos recursos proporcionados pela aplicação, melhorando a experiência do usuário especificamente em um Desktop ou notebook.|
-|**Classificação**| Objeto
-### ***<a name="avaliar motorista">Avaliar motorista</a>***
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Realizado pelo [usuario](#usuario) . O [usuario](#usuario) avalia as habilidades de quem conduzir o [transporte](#transporte) publico durante ou após a [viagem](#viagem) . |
-|**Impacto**|O [usuario](#usuario) é capaz de avaliar o motorista. O motorista é avaliado pela suas habilidades na conduçao do [veiculo](#veiculo) . |
-|**Classificação**| Verbo
-### ***<a name="avaliar viagem">Avaliar viagem</a>***
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Realizado pelo usuário. Acontece pós o [passageiro](#passageiro) chegar ao seu [destino](#destino) . [passageiro](#passageiro) estima a qualidade do [trajeto](#trajeto) . |
-|**Impacto**|Ao chegar ao [destino](#destino) , o [usuario](#usuario) é capaz de avaliar a qualidade da [viagem](#viagem) . |
-|**Classificação**| Verbo
-### ***<a name="avaliacao de usuarios">Avaliação de usuários</a>***
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Feedback sobre as condições de [transporte](#transporte) de determinada [linha](#linha) (reportar limpeza, lotaçao, reportar incidente, reportar temperatura...). |
-|**Impacto**|Informar a transportadora alguma condição específica no [meio de transporte](#meio-de-transporte) |
-|**Classificação**| Verbo
-### ***<a name="bicicletario">Bicicletário</a>***
-
 
 |Versão|1.0
 |-|:-|
