@@ -6,7 +6,7 @@
 |28/04/2019|1.3|Adição ao github|Arthur Rodrigues, Mikhaelle Bueno|
 |28/04/2019|1.4|Atualização de conteúdo|Mikhaelle Bueno|
 
-### Léxico 04 - Avaliação do Usuário
+### Léxico 05 - Avaliação do Usuário
 
 |Versão|1.4|
 |:-|:-|
