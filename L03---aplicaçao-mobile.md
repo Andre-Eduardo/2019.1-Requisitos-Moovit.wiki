@@ -6,7 +6,7 @@
 |28/04/2019|2.1|Adição ao github|Arthur Rodrigues, Mikhaelle Bueno|
 |28/04/2019|3.0|Atualização de conteúdo|Mikhaelle Bueno|
 
-### Léxico 01 - Aplicação Mobile
+### Léxico 03 - Aplicação Mobile
 
 |Versão|3.0
 |:-|:-|
