@@ -6,7 +6,7 @@
 |28/04/2019|1.3|Adição ao github|Fabiana Ribas|
 
 ### Cenário 03 - Avaliar o Aplicativo.
-|Versão|1.0
+|Versão|1.3
 |:-|:-|
 |***Titulo***|avaliar o aplicativo|
 |**Objetivo***|O [usuario]() deseja avaliar o aplicativo na loja de aplicativos|
