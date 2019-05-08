@@ -4,6 +4,7 @@
 |09/05/2019|1.0|Adição de Conteúdo|Ingrid Galvão|
 |09/05/2019|1.2|Adição de Conteúdo|Arthur Rodrigues|
 |09/05/2019|1.3|Adição de Conteúdo|Matheus Toscano|
+|09/05/2019|1.4|Adição de Conteúdo|Andre Eduardo|
 
 ***
 ##  Sumário
@@ -49,11 +50,15 @@ Identificar os pontos de paradas que uma determinada linha percorre em suas viag
 ### EP03 - Horário
 Gerar grade horária das linhas de ônibus em relação a cada parada em sua rota.
 ### EP04 - Avisos
+Referente ao desenvolvimento das funcionalidades responsáveis por gerar notificações
 ### EP05 - Mapa
 Gerar no mapa da cidade todas as paradas de ônibus, estações do metrô e estações de bicicleta.
 ### EP06 - Usabilidade
+Refere-se ao ao planejamento e desenvolvimento das questões relacionadas a usabilidade da aplicação
 ### EP07 - Perfil
+
 ### EP08 - Estação
+Refere-se a funcionalidades relacionas ao desenvolvimento da busca por estações.
 ### EP09 - Conta
 ### EP10 - Documentação
 Refere-se a documentação necessária do projeto como: Documento de visão, arquitetura e etc.
