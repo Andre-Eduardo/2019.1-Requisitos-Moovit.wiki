@@ -17,4 +17,4 @@
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
-|5|Must|[]()|
+|5|Must|[Rich Picture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.0#rp002---usu%C3%A1ria-mobile-n%C3%A3o-cadastrada)|
