@@ -27,7 +27,7 @@
 
 |Critérios de Aceitação|
 |:---|
-|1- A funcionalidade deve permitir que o usuário avalie o clima do transporte <\n>
+|1- A funcionalidade deve permitir que o usuário avalie o clima do transporte </n>
 2- O usuário deve ser capaz de enviar o feedback||||
 
 |Pontos|Prioridade|Rastreabilidade|
@@ -42,8 +42,40 @@
 
 |Critérios de Aceitação|
 |:---|
-|1- A funcionalidade deve permitir que o usuário avalie o motorista atravez de comentários <\n>
+|1- A funcionalidade deve permitir que o usuário avalie o motorista atravez de comentários </n>
 2-O usuário deve ser capaz de enviar o feedback||||
+
+|Pontos|Prioridade|Rastreabilidade|
+|:---|:---|:---|
+|5|Should|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha#uc012---reportar-condi%C3%A7%C3%B5es-da-linha)|
+
+
+### ID - US0010
+|Tema|Epico|Eu como|Desejo|Para que eu possa|
+|:---|:---|:---|:---|:---|
+|Avaliação|Avisos|Usuário|Reportar incidente|Alertar outros usuários sobre incidente ocorrido na viagem|
+
+|Critérios de Aceitação|
+|:---|
+|1- A funcionalidade deve permitir que o usuário informe aspectos do incidente </n> 
+2- Reportar informações do incidente: segurança/médico/ incêndio/outros </n>
+3- O usuário deve ser capaz de enviar o feedback||||
+
+|Pontos|Prioridade|Rastreabilidade|
+|:---|:---|:---|
+|5|Should|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha#uc012---reportar-condi%C3%A7%C3%B5es-da-linha)|
+
+
+### ID - US0012
+|Tema|Epico|Eu como|Desejo|Para que eu possa|
+|:---|:---|:---|:---|:---|
+|Avaliação|Avisos|Usuário|Reportar lotação|Alertar outros usuários sobre as condições do transporte coletivo|
+
+|Critérios de Aceitação|
+|:---|
+|1- A funcionalidade deve permitir que o usuário avalie a lotação em forma de escala </n>
+2- Reportar informações da lotação entre:vazio/parcial/ cheio/lotado </n>
+3- O usuário deve ser capaz de enviar o feedback||||
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
