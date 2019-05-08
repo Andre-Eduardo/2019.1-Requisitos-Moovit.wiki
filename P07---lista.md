@@ -40,34 +40,29 @@
 ### ID - US023
 |Epico|Eu como|Desejo|Para que eu possa|
 |:---|:---|:---|:---|
-|Linha|Usuário|Mapear uma linha de ônibus|Registrar ou alterar a rota de uma linha|
+|Estação|Usuário|Visualizar estações favoritas|Acessar mais rapidamento estações que normalmente utilizo|
 
 |Critérios de Aceitação|
 |:---|
-|1- Mostrar o mapa</n>
-2- Marcar o ponto onde o veículo passa</n>
-3- Escolher uma linha</n>
-4- Enviar os dados da rota| 
+|1-Exibir as estações favoritas na tela de linhas</n>
+2- Exibir as estações favoritas apenas se existir alguma favoritada| 
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
-|3|Should|[Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#mapear-uma-linha-de-%C3%B4nibus-dentro-do-ve%C3%ADculo)|
+|5|Could|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação)|
 
 ### ID - US024
 |Epico|Eu como|Desejo|Para que eu possa|
 |:---|:---|:---|:---|
-|Linha|Usuário|Mapear uma linha de ônibus|Registrar ou alterar a rota de uma linha|
+|Estação|Usuário|Salvar estações favoritas|Favoritar as estações que mais utilizo para ter acesso mais rapido|
 
 |Critérios de Aceitação|
 |:---|
-|1- Mostrar o mapa</n>
-2- Marcar o ponto onde o veículo passa</n>
-3- Escolher uma linha</n>
-4- Enviar os dados da rota| 
+|1- 1- Exibir uma estrela em uma estações escolhida que possa ser clicada para favoritar a estação| 
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
-|3|Should|[Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#mapear-uma-linha-de-%C3%B4nibus-dentro-do-ve%C3%ADculo)|
+|5|Could|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação)|
 
 ### ID - US029
 |Epico|Eu como|Desejo|Para que eu possa|
@@ -76,10 +71,7 @@
 
 |Critérios de Aceitação|
 |:---|
-|1- Mostrar o mapa</n>
-2- Marcar o ponto onde o veículo passa</n>
-3- Escolher uma linha</n>
-4- Enviar os dados da rota| 
+|| 
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
@@ -92,10 +84,7 @@
 
 |Critérios de Aceitação|
 |:---|
-|1- Mostrar o mapa</n>
-2- Marcar o ponto onde o veículo passa</n>
-3- Escolher uma linha</n>
-4- Enviar os dados da rota| 
+|| 
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
