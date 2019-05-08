@@ -1,18 +1,20 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:----|
-|08/05/2019|1.0|Criação da page|(quem ta colocando)|
-|08/05/2019|1.1|Adição de conteúdo |(responsável na tabela)|
+|08/05/2019|1.0|Criação da page|Arthur Rodrigues|
+|08/05/2019|1.1|Adição de conteúdo |Arthur Rodrigues|
 <br>
 
-### ID - US??
+### ID - US003
 |Épico|Eu como|Desejo|Para que eu possa|
 |:---|:---|:---|:---|
-|||
+|Rota|Usuário|Definir uma rota|Ter informações sobre o passo a passo do trajeto|
 
 |Critérios de Aceitação|
 |:---|
-||
+|1 - Deve-se sugerir o máximo de rotas possíveis para aquela viagem;
+2 - Informações precisas sobre os horários do transporte público;
+3 - O mapa deve traçar o caminho|
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
-|||[]()|
+|8|Must|[Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#definir-uma-rota)|
