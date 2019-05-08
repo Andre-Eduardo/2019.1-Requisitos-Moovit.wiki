@@ -19,6 +19,7 @@ Este documento tem como objetivo apresentar o product backlog da modelagem de re
 
 ## 2. Objetivo
 
+Ordenar com clareza tudo que será necessário durante o desenvolvimento para que se viabilize chegar em um produto final ao término do desenvolvimento. Mudanças de requisitos e ou no desenvolvimento do projeto impactam diretamente no product backlog, que está em constante mudança e evolução. Cada tarefa presente neste documento possuí uma estimativa de trabalho baseada exclusivamente no time de desenvolvimento, que se feito de forma correta ajuda o time a planejar as tarefas de cada sprint.
 
 ## 3. Metodologia
 
