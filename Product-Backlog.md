@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |09/05/2019|1.0|Criação da page|Ingrid Galvão|
 |09/05/2019|1.1|Adição de Conteúdo|Ingrid Galvão|
+|09/05/2019|1.2|Adição de Conteúdo|Matheus Toscano|
 
 ***
 ##  Sumário
