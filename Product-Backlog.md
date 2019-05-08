@@ -25,6 +25,9 @@ Este documento tem como objetivo apresentar o product backlog da modelagem de re
 
 
 ## 4. Product Backlog
+|ID|Tema|Epico|Eu como|Desejo|Para que eu possa|Critérios de Aceitação|Pontos|Prioridade|Rastreabilidade
+|:---|:---|:---|:---|:---|:---|:---|
+|US00||||
 
 
 ## 5. Conclusão
