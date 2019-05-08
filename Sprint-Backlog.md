@@ -6,7 +6,7 @@
 ##  Sumário
 
 1. [Introdução](#1-introdução)
-
+## Introdução
 
 ## Sprint Backlog
 
@@ -23,7 +23,7 @@
 |Sprint 09||||
 |Sprint 10||||
 
-##  Epicos
+##  Épicos
 ### EP01
 ### EP02
 ### EP03
