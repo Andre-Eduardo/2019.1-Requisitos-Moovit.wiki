@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |08/05/2019|1.0|Criação da page|André Eduardo|
 |09/05/2019|1.0|Adição de Conteúdo|Ingrid Galvão|
+|09/05/2019|1.2|Adição de Conteúdo|Arthur Rodrigues|
 
 ***
 ##  Sumário
@@ -40,12 +41,16 @@ Este documento tem como objetivo apresentar a sprint backlog da modelagem de req
 |Sprint 10||||
 
 ##  Épicos
-### EP01
-### EP02
-### EP03
-### EP04
-### EP05
-### EP06
+### EP01 - Linha
+### EP02 - Rota
+### EP03 - Horário
+### EP04 - Avisos
+### EP05 - Mapa
+### EP06 - Usabilidade
+### EP07 - Perfil
+### EP08 - Estação
+### EP09 - Conta
+### EP10 - Documentação
 
 ## 5. Conclusão
 
