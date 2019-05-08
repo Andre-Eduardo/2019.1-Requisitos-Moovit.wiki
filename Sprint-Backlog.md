@@ -7,7 +7,6 @@
 
 1. [Introdução](#1-introdução)
 
-***
 
 ## Sprint Backlog
 
