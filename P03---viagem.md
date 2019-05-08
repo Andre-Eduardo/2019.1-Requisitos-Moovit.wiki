@@ -30,7 +30,7 @@
 |1- Exibir o mapa da cidade atual</n>
 2- Indicar a posição atual do usuário</n>
 3- Indicar ao usuário o caminho a ser seguido</n> 
-4- Mostrar o tempo previsto para a chegada.
+4- Mostrar o tempo previsto para a chegada
 |
 
 |Pontos|Prioridade|Rastreabilidade|
