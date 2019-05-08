@@ -42,3 +42,42 @@
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
 |5|Should|[Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling)|
+
+### ID - US017
+|Epico|Eu como|Desejo|Para que eu possa|
+|:---|:---|:---|:---|
+|Perfil|Usuário|Fazer login|Acessar meus pontos, favoritos e contribuir a partir de outro dispositivo|
+
+|Critérios de Aceitação|
+|:---|
+|"1. Ser possível fazer login; <br>2. Pontos associados àquele login;<br>3. Nível associado ao login;<br>4. Integrar o usuário logado à comunidade;<br>5. O usuário poder contribuir."||||
+
+|Pontos|Prioridade|Rastreabilidade|
+|:---|:---|:---|
+|5|Could|[Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1.0#ar004---login-usu%C3%A1rio)|
+
+### ID - US019
+|Epico|Eu como|Desejo|Para que eu possa|
+|:---|:---|:---|:---|
+|Linha|Usuário|Visualizar linhas favoritas|Acessar mais rapidamento linhas que normalmente utilizo|
+
+|Critérios de Aceitação|
+|:---|
+|"1- Exibir as linhas favoritas na tela de linhas;<br>2- Exibir as linhas favoritas apenas se existir alguma favoritada."||||
+
+|Pontos|Prioridade|Rastreabilidade|
+|:---|:---|:---|
+|5|Should|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)|
+
+### ID - US019
+|Epico|Eu como|Desejo|Para que eu possa|
+|:---|:---|:---|:---|
+|Linha|Usuário|Salvar linhas favoritas|Favoritar as linhas que mais utilizo para ter acesso mais rapido|
+
+|Critérios de Aceitação|
+|:---|
+|1- Exibir uma estrela em uma linha escolhida que possa ser clicada para favoritar a linha||||
+
+|Pontos|Prioridade|Rastreabilidade|
+|:---|:---|:---|
+|5|Should|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)|
