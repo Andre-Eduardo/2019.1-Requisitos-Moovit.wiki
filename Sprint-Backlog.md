@@ -47,7 +47,7 @@ Criar mecanismos para visualizar todas as linhas de ônibus da cidade, gerenciar
 ### EP03 - Horário
 ### EP04 - Avisos
 ### EP05 - Mapa
-Mostrar no mapa da cidade todas as paradas de ônibus, estações do metrô e estações de bicicleta.
+Gerar no mapa da cidade todas as paradas de ônibus, estações do metrô e estações de bicicleta.
 ### EP06 - Usabilidade
 ### EP07 - Perfil
 ### EP08 - Estação
