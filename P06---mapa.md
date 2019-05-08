@@ -11,7 +11,9 @@
 
 |Critérios de Aceitação|
 |:---|
-|1-Editar local de partida; 2- Editar local de chegada; 3- Atualizar rotas||||
+|1- Editar local de partida</n>
+2- Editar local de chegada</n>
+3- Atualizar rotas|
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
@@ -24,7 +26,7 @@
 
 |Critérios de Aceitação|
 |:---|
-|"1- Salvar mapa offline"||||
+|1- Salvar mapa offline|
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
@@ -37,7 +39,10 @@
 
 |Critérios de Aceitação|
 |:---|
-|"1 - Mostrar o mapa;<br>2 - Marcar o ponto onde o veículo passa;<br>3 - Escolher uma linha;<br>4 - Enviar os dados da rota. "||||
+|1- Mostrar o mapa</n>
+2- Marcar o ponto onde o veículo passa</n>
+3- Escolher uma linha</n>
+4. Enviar os dados da rota| 
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
