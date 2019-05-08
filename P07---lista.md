@@ -71,21 +71,21 @@
 
 |Critérios de Aceitação|
 |:---|
-|| 
+|1- Listar rotas recentes pesquisadas| 
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
-|3|Should|[Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#mapear-uma-linha-de-%C3%B4nibus-dentro-do-ve%C3%ADculo)|
+|5|Should|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC003-Encontrar-Rotas)|
 
 ### ID - US030
 |Epico|Eu como|Desejo|Para que eu possa|
 |:---|:---|:---|:---|
-|Linha|Usuário|Mapear uma linha de ônibus|Registrar ou alterar a rota de uma linha|
+|Rota|Usuário|Deletar rotas recentes|Deletar ou limpar rotas recentes|
 
 |Critérios de Aceitação|
 |:---|
-|| 
+|1- Botão para deletar ou limpar rotas recentes| 
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
-|3|Should|[Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cen%C3%A1rios#mapear-uma-linha-de-%C3%B4nibus-dentro-do-ve%C3%ADculo)|
+|5|Would|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Mover-Mapa-Ao-Redor)|
