@@ -7,13 +7,14 @@
 ### ID - US033
 |Épico|Eu como|Desejo|Para que eu possa|
 |:---|:---|:---|:---|
-|Documentaçao|Desenvolvedor|Elaborar um Protótipo de Baixa Fidelidade|Apresentar aos clientes e possíveis usuários |
+|Documentação|Desenvolvedor|Elaborar um Protótipo de Baixa Fidelidade|Apresentar aos clientes e possíveis usuários |
 
 |Critérios de Aceitação|
 |:---|
-|1- Deve apresentar a ideia inical das pricipais telas do aplicativo(direçoes, estaçoes,linhas)
-2 - Um detalhamento básico da aplicação
-3 - Conter o essencial para o início do projeto até aquele momento|
+|1- Deve apresentar a ideia inicial da tela de relacionada a funcionalidade direções.
+2-Deve apresentar a ideia inicial da tela de relacionada a funcionalidade estacoes.
+3- Deve apresentar a ideia inicial da tela de relacionada a funcionalidade linhas.
+4 - Conter o essencial para o início do projeto até aquele momento|
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
