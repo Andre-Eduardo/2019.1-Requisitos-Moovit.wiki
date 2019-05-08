@@ -42,7 +42,7 @@
 |1- Mostrar o mapa</n>
 2- Marcar o ponto onde o veículo passa</n>
 3- Escolher uma linha</n>
-4. Enviar os dados da rota| 
+4- Enviar os dados da rota| 
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
