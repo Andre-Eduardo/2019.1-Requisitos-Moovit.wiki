@@ -38,7 +38,7 @@ Este documento tem como objetivo apresentar a sprint backlog da modelagem de req
 |EP07||||
 |EP08||||
 |EP09||||
-|EP10|US33<br> US34<br> US35|||
+|EP10|[US33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/US033---prototipo_baixa)<br> US34<br> US35|||
 
 ##  Épicos
 ### EP01 - Linha
