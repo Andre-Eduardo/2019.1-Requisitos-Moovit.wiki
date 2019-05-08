@@ -69,7 +69,7 @@
 |:---|:---|:---|
 |5|Should|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)|
 
-### ID - US019
+### ID - US020
 |Epico|Eu como|Desejo|Para que eu possa|
 |:---|:---|:---|:---|
 |Linha|Usuário|Salvar linhas favoritas|Favoritar as linhas que mais utilizo para ter acesso mais rapido|
