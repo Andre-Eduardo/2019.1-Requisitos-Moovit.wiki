@@ -3,6 +3,7 @@
 |08/05/2019|1.0|Criação da page|André Eduardo|
 |09/05/2019|1.0|Adição de Conteúdo|Ingrid Galvão|
 |09/05/2019|1.2|Adição de Conteúdo|Arthur Rodrigues|
+|09/05/2019|1.3|Adição de Conteúdo|Matheus Toscano|
 
 ***
 ##  Sumário
@@ -44,7 +45,9 @@ Este documento tem como objetivo apresentar a sprint backlog da modelagem de req
 ### EP01 - Linha
 Criar mecanismos para visualizar todas as linhas de ônibus da cidade, gerenciar linhas.
 ### EP02 - Rota
+Identificar os pontos de paradas que uma determinada linha percorre em suas viagens mapeando o trajeto das linhas.
 ### EP03 - Horário
+Gerar grade horária das linhas de ônibus em relação a cada parada em sua rota.
 ### EP04 - Avisos
 ### EP05 - Mapa
 Gerar no mapa da cidade todas as paradas de ônibus, estações do metrô e estações de bicicleta.
