@@ -67,7 +67,7 @@
 ### ID - US029
 |Epico|Eu como|Desejo|Para que eu possa|
 |:---|:---|:---|:---|
-|Linha|Usuário|Mapear uma linha de ônibus|Registrar ou alterar a rota de uma linha|
+|Rota|Usuário|Visualizar rotas recentes|Visualizar rotas recentes que pesquisei apesar de não favoritadas|
 
 |Critérios de Aceitação|
 |:---|
