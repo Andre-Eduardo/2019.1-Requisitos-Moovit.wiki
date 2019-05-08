@@ -51,6 +51,7 @@ Este documento tem como objetivo apresentar a sprint backlog da modelagem de req
 ### EP08 - Estação
 ### EP09 - Conta
 ### EP10 - Documentação
+Refere-se a documentação necessária do projeto como: Documento de visão, arquitetura. protótipos e etc.
 
 ## 5. Conclusão
 
