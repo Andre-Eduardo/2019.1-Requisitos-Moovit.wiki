@@ -35,7 +35,7 @@ Este documento tem como objetivo apresentar o product backlog da modelagem de re
 - #### [P06- Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)
 - #### [P07- Lista](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista)
 - #### [P08- Protótipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P08---prototipo)
-- #### [P33- Protótipo Baixa Fidelidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P08---prototipo_baixa)
+- #### [US033- Protótipo Baixa Fidelidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/US033---prototipo_baixa)
 
 
 
