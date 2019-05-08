@@ -19,7 +19,6 @@ Este documento tem como objetivo apresentar a sprint backlog da modelagem de req
 
 ## 2. Objetivo
 
-Aplicar a modelagem de requisitos para o levantamento de funcionalidade desejadas para o Moovit com base nas histórias do usuário.
 
 ## 3. Metodologia
 
