@@ -52,7 +52,7 @@ Criar mecanismos para visualizar todas as linhas de ônibus da cidade, gerenciar
 ### EP08 - Estação
 ### EP09 - Conta
 ### EP10 - Documentação
-Refere-se a documentação necessária do projeto como: Documento de visão, arquitetura. protótipos e etc.
+Refere-se a documentação necessária do projeto como: Documento de visão, arquitetura e etc.
 
 ## 5. Conclusão
 
