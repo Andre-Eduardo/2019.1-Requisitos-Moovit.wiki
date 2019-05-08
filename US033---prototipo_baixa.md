@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:----|
-|16/04/2019|1.0|Criação da page|Arthur Rodrigues|
-|17/04/2019|1.1|Adição de conteúdo |André Eduardo|
+|08/05/2019|1.0|Criação da page|Arthur Rodrigues|
+|08/05/2019|1.1|Adição de conteúdo |André Eduardo|
 <br>
 
 
