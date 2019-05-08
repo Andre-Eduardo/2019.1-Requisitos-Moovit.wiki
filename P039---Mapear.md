@@ -12,7 +12,7 @@
 |Critérios de Aceitação|
 |:---|
 |1 - Mostrar o mapa;
-2 - Marcar o ponto onde o veículo passa;
+2 - Botão para marcar o ponto por onde o veículo passa;
 3 - Escolher uma linha;
 4 - Enviar os dados da rota.|
 
