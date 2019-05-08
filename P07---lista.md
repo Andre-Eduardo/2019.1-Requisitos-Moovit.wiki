@@ -35,7 +35,7 @@
 
 |Pontos|Prioridade|Rastreabilidade|
 |:---|:---|:---|
-|21|Must|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação)|
+|13|Must|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação)|
 
 ### ID - US023
 |Epico|Eu como|Desejo|Para que eu possa|
