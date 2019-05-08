@@ -42,6 +42,7 @@ Este documento tem como objetivo apresentar a sprint backlog da modelagem de req
 
 ##  Épicos
 ### EP01 - Linha
+Criar mecanismos para visualizar todas as linhas de ônibus da cidade, gerenciar linhas.
 ### EP02 - Rota
 ### EP03 - Horário
 ### EP04 - Avisos
