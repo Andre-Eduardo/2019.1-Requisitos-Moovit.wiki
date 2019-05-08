@@ -139,7 +139,7 @@ O processo de construção de cenários está relacionado à existência dos Lex
 |**Episódios**|O [usuario](./Lexicos#usuario) clica em Melhore sua cidade;<br>O [usuario](./Lexicos#usuario) cria uma conta e confirma o seu e-mail, caso não for cadastrado;<br>O [usuario](./Lexicos#usuario) clica em Atualize o seu primeiro [ponto](./Lexicos#parada) , e clica em ‘+’ para adicionar uma [parada](./Lexicos#parada) de ônibus |
 |**Exceções**|Sistema fora do ar<br>Não carregar o [mapa](./Lexicos#mapa) para ativar o botão de adicionar [parada de onibus](./Lexicos#parada-de-onibus) O [usuario](./Lexicos#usuario) precisa de autenticação se não for cadastrado |
 <br><br>
-### ***<a name="Definir Uma Rota Rota">Definir uma rota rota</a>***
+### ***<a name="Definir Uma Rota">Definir uma rota</a>***
 
 |**Objetivo**|Descrever o processo realizado por um [usuario](./Lexicos#usuario) do [moovit](./Lexicos#moovit) , que deseja definir uma [rota](./Lexicos#rota) . |
 |--|:--|
