@@ -6,12 +6,12 @@
 ### Cenário 08 - Contribuir com a comunidade adicionando paradas de ônibus
 |**Versão**| 1.1
 |--|:--|
-|**Objetivo**|Mostrar o processo de como o usuário pode melhorar a cobertura de pontos de ônibus e linhas da cidade dele. |
-|**Contexto**|O usuário deseja adicionar uma parada de ônibus que não está cadastrada no moovit.
-|**Ator(es)**|usuário;<br> moovit;<br> comunidade. |
-|**Recursos**|Cadastro no moovit;<br> Acesso à internet. |
-|**Episódios**|O usuário clica em Melhore sua cidade;<br>O usuário cria uma conta e confirma o seu e-mail, caso não for cadastrado;<br>O usuário clica em Atualize o seu primeiro ponto , e clica em ‘+’ para adicionar uma parada de ônibus |
-|**Exceções**|Sistema fora do ar;<br>Não carregar o mapa para ativar o botão de adicionar parada de ônibus;<br> O usuário precisa de autenticação e não é cadastrado no moovit. |
+|**Objetivo**|Mostrar o processo de como o [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#usuario) pode melhorar a cobertura de pontos de ônibus e [linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#linhas) da cidade dele. |
+|**Contexto**|O [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#usuario) deseja adicionar uma [parada de ônibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#parada-de-onibus) que não está cadastrada no [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#moovit).
+|**Ator(es)**|[usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#usuario);<br> [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#moovit);<br> [comunidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#comunidade). |
+|**Recursos**|Cadastro no [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#moovit);<br> Acesso à internet. |
+|**Episódios**|O [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#usuario) clica em Melhore sua cidade;<br>O [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#usuario) cria uma conta e confirma o seu e-mail, caso não for cadastrado;<br>O [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#usuario) clica em Atualize o seu primeiro ponto , e clica em ‘+’ para adicionar uma [parada de ônibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#parada-de-onibus) |
+|**Exceções**|Sistema fora do ar;<br>Não carregar o [mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#mapa) para ativar o botão de adicionar [parada de ônibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#parada-de-onibus);<br> O [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#usuario) precisa de autenticação e não é cadastrado no [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos#moovit). |
 |**Rastreabilidade**| [StoryTelling 2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#storytelling-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)
 
 
