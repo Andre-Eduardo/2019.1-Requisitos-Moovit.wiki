@@ -7,6 +7,7 @@
 |28/04/2019|1.4|Adição de conteúdo| Mikhaelle Bueno|
 |28/04/2019|1.4|Adição de conteúdo| Fabiana Ribas|
 |29/04/2019|1.4|Adição de conteúdo| Ingrid Galvão|
+|09/04/2019|1.5|Revisão de conteúdo|Arthur Rodrigues|
 
 
 ##  Sumário
@@ -50,6 +51,9 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C02 - Alterar Configurações Sobre A Cidade, Região](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config)
 - ### [C03 - Avaliar O Aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app)
 - ### [C04 - canal de acesso direto ao moovit]()
+- ### [C08 - Contribuir com a comunidade adicionando paradas de ônibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C08---contribuir_comunidade)
+- ### [C12 - Mapear uma linha de ônibus de dentro do veículo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C12---mapear_linha)
+- ### [C14 - Receber notificações sobre informações de transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C14---notificacoes_transporte)
 - ### [C15 - reportar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C15---reportar)
 - ### [C16 - reportar condições de limpeza do transporte ou linha]()
 - ### [C17 - reportar condicoes do onibus]()
