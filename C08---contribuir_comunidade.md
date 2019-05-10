@@ -1,6 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|09/05/2019|1.0|Criação e adição de conteúdo|Arthur Rodrigues|
+|09/05/2019|1.1|Criação e adição de conteúdo|Arthur Rodrigues|
 
 
 ### Cenário 08 - Contribuir com a comunidade adicionando paradas de ônibus
