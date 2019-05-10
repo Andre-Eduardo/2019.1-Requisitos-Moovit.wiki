@@ -8,7 +8,7 @@
 |28/04/2019|1.4|Adição de conteúdo| Fabiana Ribas|
 |29/04/2019|1.4|Adição de conteúdo| Ingrid Galvão|
 |09/04/2019|1.5|Revisão de conteúdo|Arthur Rodrigues|
-
+|09/05/2019|1.6|Adição de conteúdo| Matheus Toscano|
 
 ##  Sumário
 
@@ -55,9 +55,9 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C12 - Mapear uma linha de ônibus de dentro do veículo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C12---mapear_linha)
 - ### [C14 - Receber notificações sobre informações de transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C14---notificacoes_transporte)
 - ### [C15 - reportar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C15---reportar)
-- ### [C16 - reportar condições de limpeza do transporte ou linha]()
-- ### [C17 - reportar condicoes do onibus]()
-- ### [C18 - reportar incidente na estação ou linha ou transporte]()
+- ### [C16 - reportar condições de limpeza do transporte ou linha](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C16---reportar-condi%C3%A7%C3%B5es-de-limpeza-do-transporte-ou-linha/_edit)
+- ### [C17 - reportar condicoes do onibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C17---reportar-condicoes-do-onibus)
+- ### [C18 - reportar incidente na estação ou linha ou transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C18---reportar-incidente-na-esta%C3%A7%C3%A3o-ou-linha-ou-transporte)
 - ### [C19 - reportar lotação do transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C19---reportar-lota%C3%A7%C3%A3o-do-transporte)
 - ### [C20 - voltar para casa de metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20---voltar-para-casa-de-metro)
 - ### [C21 - ir para o parque de bicicleta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21---ir-para-o-parque)
