@@ -6,6 +6,7 @@
 |26/04/2019|1.3|Adição de conteúdo|Arthur Rodrigues|
 |26/04/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
 |29/04/2019|1.5|Adição de conteúdo|Ingrid Galvão|
+|10/05/2019|1.5|atualização de conteúdo|André Eduardo|
 
 ##  Sumário
 
@@ -71,6 +72,14 @@ diferentemente.
 - #### [L24 - Horario de operação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L24---horario-de-operacao)
 - #### [L25 - Horario de partida](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L25---horario-de-partida)
 - #### [L26 - Horários de pico](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L26---horarios-de-pico)
+- #### [L27 - lotacao](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---lotacao)
+- #### [L28 - mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---mapa)
+- #### [L29 - notificacao](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---notificacao)
+- #### [L30 - origem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---origem)
+- #### [L31 - parada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---parada)
+- #### [L32 - parada de onibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---parada de onibus)
+- #### [L33 - partida](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---partida)
+- #### [L34 - passageiro](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---passageiro)
 - #### [L51 - planejador de viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---planejador-de-viagem)
 - #### [L52 - plano de viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L52---plano-de-viagem)
 - #### [L53 - plataforma](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L53---plataforma)
