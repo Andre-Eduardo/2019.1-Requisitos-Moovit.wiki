@@ -4,9 +4,10 @@
 |10/05/2019|1.1|Revisão de conteúdo|Matheus Toscano|
 
 ### Cenário 16 - Reportar Condições De Limpeza Do Transporte Ou Linha
-
+|Versão|1.0
+|:-|:-|
+|***Titulo***| reportar condições de limpeza do transporte ou linha |
 |**Objetivo**|Repassar um feedback para a [comunidade](./Lexicos#comunidade) sobre as condições de limpeza de uma determinada [linha](./Lexicos#linha) ou [transporte](./Lexicos#transporte) . |
-|--|:--|
 |**Contexto**|Local= [dentro](./Lexicos#a-bordo) do [veiculo](./Lexicos#veiculo) / [transporte](./Lexicos#transporte) / [linha](./Lexicos#linha) <br> Tempo= enquanto o [transporte](./Lexicos#transporte) estiver rodando e a [linha](./Lexicos#linha) <br> Pré-condição= Usuário [mobile](./Lexicos#aplicação-mobile) |
 |**Ator(es)**|[usuario](./Lexicos#usuario) <br> [transporte](./Lexicos#transporte) <br> [moovit](./Lexicos#moovit) <br> [veiculo](./Lexicos#veiculo) <br> [linha](./Lexicos#linha) |
 |**Recursos**|internet <br> [aplicativo](./Lexicos#aplicação-mobile) <br> [mobile](./Lexicos#aplicação-mobile) <br> limpeza |
