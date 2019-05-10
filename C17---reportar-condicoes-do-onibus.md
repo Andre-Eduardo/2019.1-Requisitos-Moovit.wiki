@@ -2,10 +2,12 @@
 |:---|:---|:---|:---|
 |09/05/2019|1.0|Criação e adição de conteúdo|Matheus Toscano|
 
-### Cenário 16 - Reportar Condições De Limpeza Do Transporte Ou Linha
+### Cenário 17 - reportar condicoes do onibus
 
+|Versão|1.0
+|:-|:-|
+|**Titulo**|reportar condicoes do onibus|
 |**Objetivo**|Repassar um feedback para a [comunidade](./Lexicos#comunidade) sobre características inerentes a determinada [linha](./Lexicos#linha) ou [estação](./Lexicos#estacao) de [transporte](./Lexicos#transporte) . |
-|--|:--|
 |**Contexto**|Local= [dentro](./Lexicos#a-bordo) do [veiculo](./Lexicos#veiculo) / [transporte](./Lexicos#transporte) Tempo= enquanto o [transporte](./Lexicos#transporte) estiver ativo<br>Pré-condição= Usuário [mobile](./Lexicos#aplicação-mobile) |
 |**Ator(es)**|Usuário <br> [transporte](./Lexicos#transporte) <br> [moovit](./Lexicos#moovit) <br> [veiculo](./Lexicos#veiculo) |
 |**Recursos**|Internet [aplicativo](./Lexicos#aplicação-mobile) <br> [mobile](./Lexicos#aplicação-mobile) <br> clima <br> limpeza <br> [trajeto](./Lexicos#trajeto) <br> [lotação](./Lexicos#lotacao) <br> incidente<br>habilidade do motorista |
