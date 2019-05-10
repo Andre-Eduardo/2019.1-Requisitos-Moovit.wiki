@@ -1,12 +1,15 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |09/05/2019|1.0|Criação e adição de conteúdo|Matheus Toscano|
+|10/05/2019|1.1|Revisão de conteúdo|Matheus Toscano|
 
 ### Cenário 18 - reportar incidente na estação ou linha ou transporte
 
+|Versão|1.0
+|:-|:-|
+|**Titulo**|reportar incidente na estação ou linha ou transporte|
 |**Objetivo**|Repassar um feedback para a [comunidade](./Lexicos#comunidade) sobre algum incidente em determinada [linha](./Lexicos#linha) ou [transporte](./Lexicos#transporte) . |
-|--|:--|
-|**Contexto**|Local= [dentro](./Lexicos#a-bordo) ou fora do [veiculo](./Lexicos#veiculo) / [transporte](./Lexicos#transporte) / [linha](./Lexicos#linha) Tempo= enquanto o [transporte](./Lexicos#transporte) e a [linha](./Lexicos#linha) estiver ativa<br>Pré-condição= Usuário [mobile](./Lexicos#aplicação-mobile) |
+|**Contexto**|Local= [dentro](./Lexicos#a-bordo) ou fora do [veiculo](./Lexicos#veiculo) / [transporte](./Lexicos#transporte) / [linha](./Lexicos#linha) <br> Tempo= enquanto o [transporte](./Lexicos#transporte) e a [linha](./Lexicos#linha) estiver ativa<br>Pré-condição= Usuário [mobile](./Lexicos#aplicação-mobile) |
 |**Ator(es)**|[usuario](./Lexicos#usuario) <br> [transporte](./Lexicos#transporte) <br> [moovit](./Lexicos#moovit) <br> [veiculo](./Lexicos#veiculo) <br> [linha](./Lexicos#linha) <br> [estação](./Lexicos#estacao) |
 |**Recursos**|internet <br> [aplicativo](./Lexicos#aplicação-mobile) <br> [mobile](./Lexicos#aplicação-mobile) |
 |**Exceções**|Exceção: [usuario](./Lexicos#usuario) [web](./Lexicos#aplicação-web) Sistema fora do ar [usuario](./Lexicos#usuario) sem internet |
