@@ -1,7 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |09/05/2019|1.0|Criação e adição de conteúdo|Matheus Toscano|
-|10/04/2019|1.3|Adição ao github|Matheus Toscano|
 
 ### Cenário 16 - Reportar Condições De Limpeza Do Transporte Ou Linha
 
