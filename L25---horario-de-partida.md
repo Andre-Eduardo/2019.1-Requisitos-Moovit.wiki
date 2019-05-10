@@ -5,7 +5,7 @@
 ### ***<a name="horario de partida">Horario de partida</a>***
 
 
-|Versão|1.0
+|Versão|1.1
 |-|:-|
 |**Sinonimos**| Ida, embarcar.
 |**Noção**|Horário previsto para sair do ponto inicial ao destino. Pode ser utilizado o horário atual ou agendar um horário. |
