@@ -184,7 +184,7 @@ O processo de construção de cenários está relacionado à existência dos Lex
 |**Episódios**|O [usuario](./Lexicos#usuario) clica em mapeie sua [linha](./Lexicos#linha) Quanto passar por uma [parada de onibus](./Lexicos#parada-de-onibus) clique no botão indicado<br>Quando terminar o [percurso](./Lexicos#percurso) , selecione a [linha](./Lexicos#linha) depois depois a [direção](./Lexicos#direcao) Envie os dados |
 |**Exceções**|O onibus quebrar<br>O onibus ser obrigado a desviar a [rota](./Lexicos#rota) , devido a acidentes ou obras na pista |
 <br><br>
-### ***<a name="Realizar Uma Viagem">Realizar uma viagem</a>***
+### ***<a name="Realizar_Uma_Viagem">Realizar uma viagem</a>***
 
 |**Objetivo**|Chegar ao [destino](./Lexicos#destino) selecionado no [moovit](./Lexicos#moovit) . |
 |--|:--|
