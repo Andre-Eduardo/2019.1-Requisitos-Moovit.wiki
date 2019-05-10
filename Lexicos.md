@@ -77,7 +77,7 @@ diferentemente.
 - #### [L29 - notificacao](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---notificacao)
 - #### [L30 - origem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---origem)
 - #### [L31 - parada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---parada)
-- #### [L32 - parada de onibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---parada de onibus)
+- #### [L32 - parada de onibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---parada_de_onibus)
 - #### [L33 - partida](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---partida)
 - #### [L34 - passageiro](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---passageiro)
 - #### [L51 - planejador de viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---planejador-de-viagem)
