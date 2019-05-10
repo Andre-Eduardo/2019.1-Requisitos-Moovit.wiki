@@ -9,6 +9,6 @@
 |--|:--|
 |**Contexto**|Local= [dentro](./Lexicos#a-bordo) do [veiculo](./Lexicos#veiculo) / [transporte](./Lexicos#transporte) / [linha](./Lexicos#linha) <br> Tempo= enquanto o [transporte](./Lexicos#transporte) estiver rodando e a [linha](./Lexicos#linha) <br> Pré-condição= Usuário [mobile](./Lexicos#aplicação-mobile) |
 |**Ator(es)**|[usuario](./Lexicos#usuario) <br> [transporte](./Lexicos#transporte) <br> [moovit](./Lexicos#moovit) <br> [veiculo](./Lexicos#veiculo) <br> [linha](./Lexicos#linha) |
-|**Recursos**|internet [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) limpeza |
+|**Recursos**|internet [aplicativo](./Lexicos#aplicação-mobile) <br> [mobile](./Lexicos#aplicação-mobile) <br> limpeza |
 |**Exceções**|[usuario](./Lexicos#usuario) [web](./Lexicos#aplicação-web) Sistema fora do ar [usuario](./Lexicos#usuario) sem internet |
 |**Episódios**|O [usuario](./Lexicos#usuario) clica para [visualizar](#visualizar) informações da [linha](./Lexicos#linha) , escolhe uma opção de adicionar reporte , escolhe a opção de [reportar](#reportar) limpeza e classifica a limpeza entre(impecavel, limpo, sujo, imundo)<br>O [usuario](./Lexicos#usuario) envia e repassa seu feedback |
