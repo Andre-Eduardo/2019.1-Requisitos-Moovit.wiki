@@ -53,7 +53,7 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C04 - canal de acesso direto ao moovit]()
 - ### [C08 - Contribuir com a comunidade adicionando paradas de ônibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C08---contribuir_comunidade)
 - ### [C12 - Mapear uma linha de ônibus de dentro do veículo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C12---mapear_linha)
-- ### [C13 - Realizar Uma Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C12---Realizar_Uma_Viagem)
+- ### [C13 - Realizar Uma Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C13---Realizar_Uma_Viagem)
 - ### [C14 - Receber notificações sobre informações de transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C14---notificacoes_transporte)
 - ### [C15 - reportar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C15---reportar)
 - ### [C16 - reportar condições de limpeza do transporte ou linha](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C16---reportar-condi%C3%A7%C3%B5es-de-limpeza-do-transporte-ou-linha)
