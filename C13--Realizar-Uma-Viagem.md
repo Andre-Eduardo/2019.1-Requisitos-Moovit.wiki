@@ -1,3 +1,13 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |10/05/2019|1.0|Criação e adição de conteúdo|André Eduardo|
+### ***<a name="Realizar_Uma_Viagem">Realizar uma viagem</a>***
+
+|**Objetivo**|Chegar ao [destino](./Lexicos#destino) selecionado no [moovit](./Lexicos#moovit) . |
+|--|:--|
+|**Contexto**|Realizar um deslocamento de um local de [partida](./Lexicos#partida) para um [destino](./Lexicos#destino) com a ajuda do [moovit](./Lexicos#moovit) . |
+|**Ator(es)**|[usuario](./Lexicos#usuario) , [moovit](./Lexicos#moovit) . |
+|**Recursos**|Internet, [transporte](./Lexicos#transporte) , dinheiro, cartão facil |
+|**Episódios**|[usuario](./Lexicos#usuario) verifica no [moovit](./Lexicos#moovit) o horário e as rotas para fazer a [viagem](./Lexicos#viagem) , vai para a [parada](./Lexicos#parada) ou [estação](./Lexicos#estacao) embarca no [transporte](./Lexicos#transporte) realiza o pagamento, pode avaliar [viagem](./Lexicos#viagem) e as condições do [transporte](./Lexicos#transporte) , solicitar o lembrete no [moovit](./Lexicos#moovit) para [saber quando descer](#saber-quando-descer) .Pode ser necessário trocar de [veiculo](./Lexicos#veiculo) para que ele chegue ao seu [destino](./Lexicos#destino) . |
+|**Exceções**|Greve dos rodoviários/metroviários, assalto na [parada](./Lexicos#parada) , [transporte](./Lexicos#transporte) quebrar/inoperente, acesso a internet; [transporte](./Lexicos#transporte) passar no horário correto |
+<br><br>
