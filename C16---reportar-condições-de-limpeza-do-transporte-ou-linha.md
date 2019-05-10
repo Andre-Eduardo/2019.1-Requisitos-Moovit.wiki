@@ -1,0 +1,14 @@
+|Data|Versão|Descrição|Autor|
+|:---|:---|:---|:---|
+|09/05/2019|1.0|Criação e adição de conteúdo|Matheus Toscano|
+|10/04/2019|1.3|Adição ao github|Matheus Toscano|
+
+### Cenário 16 - Reportar Condições De Limpeza Do Transporte Ou Linha
+
+|**Objetivo**|Repassar um feedback para a [comunidade](./Lexicos#comunidade) sobre as condições de limpeza de uma determinada [linha](./Lexicos#linha) ou [transporte](./Lexicos#transporte) . |
+|--|:--|
+|**Contexto**|Local= [dentro](./Lexicos#a-bordo) do [veiculo](./Lexicos#veiculo) / [transporte](./Lexicos#transporte) / [linha](./Lexicos#linha) Tempo= enquanto o [transporte](./Lexicos#transporte) estiver rodando e a [linha](./Lexicos#linha) Pré-condição= Usuário [mobile](./Lexicos#aplicação-mobile) |
+|**Ator(es)**|[usuario](./Lexicos#usuario) <br> [transporte](./Lexicos#transporte) <br> [moovit](./Lexicos#moovit) <br> [veiculo](./Lexicos#veiculo) <br> [linha](./Lexicos#linha) |
+|**Recursos**|internet [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) limpeza |
+|**Exceções**|[usuario](./Lexicos#usuario) [web](./Lexicos#aplicação-web) Sistema fora do ar [usuario](./Lexicos#usuario) sem internet |
+|**Episódios**|O [usuario](./Lexicos#usuario) clica para [visualizar](#visualizar) informações da [linha](./Lexicos#linha) , escolhe uma opção de adicionar reporte , escolhe a opção de [reportar](#reportar) limpeza e classifica a limpeza entre(impecavel, limpo, sujo, imundo)<br>O [usuario](./Lexicos#usuario) envia e repassa seu feedback |
