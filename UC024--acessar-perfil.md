@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação e adição de conteúdo|Ingrid Galvão|
 
-### UC002 - Acessar perfil- WEB
+### UC024 - Acessar perfil- WEB
 
 |Versão|1.0
 |:-|:-|
