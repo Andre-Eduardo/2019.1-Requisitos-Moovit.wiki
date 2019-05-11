@@ -3,7 +3,7 @@
 |29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
 |29/04/2019|1.1|Adição de conteúdo|Arthur Rodrigues|
 
-### UC013 - Planejar Viagem
+### UC011 - Planejar Viagem
 
 |Versão|1.0
 |:-|:-|
