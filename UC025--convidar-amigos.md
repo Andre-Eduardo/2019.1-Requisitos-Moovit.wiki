@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação e adição de conteúdo|Ingrid Galvão|
 
-### UC002 - Convidar amigos- WEB
+### UC025 - Convidar amigos- WEB
 
 |Versão|1.0
 |:-|:-|
