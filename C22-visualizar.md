@@ -1,0 +1,17 @@
+|Data|Versão|Descrição|Autor|
+|:---|:---|:---|:---|
+|20/04/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
+|22/04/2019|1.1|Atualização episodio. Adição ao C&L|Fabiana Ribas|
+|28/04/2019|1.2|Adicionando link da rastreabilidade|Fabiana Ribas|
+|11/05/2019|1.3|Adição ao github|Mikhaelle Bueno|
+
+### ***<a name="Visualizar">Visualizar</a>***
+
+|**Objetivo**|Realizar a visualização de: [alerta dos operadores](./Lexicos#alerta-dos-operadores) ;<br>ultimas linas do dia; [mapa](./Lexicos#mapa) off-line;<br>estações do metrô;<br>todas as [linhas](./Lexicos#linhas) de uma [estação](./Lexicos#estacao) ; |
+|--|:--|
+|**Contexto**|Local = em qualquer lugar<br>Templo = a qualquer momento;<br>Pré-condição = [usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) |
+|**Ator(es)**|[usuario](./Lexicos#usuario) ; [linha](./Lexicos#linha) ; [estação](./Lexicos#estacao) ; [transporte](./Lexicos#transporte) ; [moovit](./Lexicos#moovit) ; [alerta dos operadores](./Lexicos#alerta-dos-operadores) ; |
+|**Recursos**|Internet; [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) ; [localização](./Lexicos#localização-atual) ; [grade horária](./Lexicos#grade-horária) |
+|**Episódios**|O [usuario](./Lexicos#usuario) pode visualizar: [visualizar alerta dos operadores](#visualizar-alerta-dos-operadores) [visualizar as ultimas linhas do dia de uma rota](#visualizar-as-ultimas-linhas-do-dia-de-uma-rota) [visualizar mapa offline](#visualizar-mapa-offline) [visualizar todas as estacoes do metro](#visualizar-todas-as-estacoes-do-metro) [visualizar todas as linhas de uma estacao](#visualizar-todas-as-linhas-de-uma-estacao) |
+|**Exceções**|sistema fora do ar; [usuario](./Lexicos#usuario) sem internet; |
+<br><br>
