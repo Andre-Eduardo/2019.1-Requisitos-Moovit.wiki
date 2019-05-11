@@ -3,7 +3,7 @@
 |29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
 |29/04/2019|1.0|Adição de conteúdo|Arthur Rodrigues|
 
-### UC012 - Escolher No Mapa
+### UC010 - Escolher No Mapa
 
 |Versão|1.0
 |:-|:-|
