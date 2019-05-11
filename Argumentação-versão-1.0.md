@@ -2,7 +2,9 @@
 |:---|:---|:---|:---|
 |30/04/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
 |31/04/2019|1.1|Adição de conteúdo|Andre Eduardo |
-|01/04/2019|1.2| Adição de conteúdo|Arthur Rodrigues|
+|31/04/2019|1.2|Adição de conteúdo|Mikhaelle Bueno |
+|01/04/2019|1.3| Adição de conteúdo|Arthur Rodrigues|
+|11/05/2019|1.2|Adição de conteúdo|Mikhaelle Bueno |
 
 ***
 ###  AR001 - Usuário RichPicture
