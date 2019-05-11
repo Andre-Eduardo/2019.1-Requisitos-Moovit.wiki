@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação e adição de conteúdo|Marcos Vinícius Rodrigues|
 
-### UC025 - Pesquisar Percursos WEB
+### UC023 - Pesquisar Percursos WEB
 
 |Versão|1.0
 |:-|:-|
