@@ -9,6 +9,7 @@
 |29/04/2019|1.4|Adição de conteúdo| Ingrid Galvão|
 |09/04/2019|1.5|Revisão de conteúdo|Arthur Rodrigues|
 |09/05/2019|1.6|Adição de conteúdo| Matheus Toscano|
+|11/05/2019|1.7|Adição de conteúdo| Mikhaelle Bueno|
 
 ##  Sumário
 
@@ -50,7 +51,10 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C01 - Adicionar Locais Favoritos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav)
 - ### [C02 - Alterar Configurações Sobre A Cidade, Região](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config)
 - ### [C03 - Avaliar O Aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app)
-- ### [C04 - canal de acesso direto ao moovit]()
+- ### [C04 - Canal de Acesso Direto ao Moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C04---canal-direto)
+- ### [C05 - Consultar Grade Horaria de um Trasporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C05-consultar-grade)
+- ### [C06 - Consultar Grade Horaria de uma Linha de Trasporte Especifica](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C06-consultar-grade-linha)
+- ### [C07 - Consultar Grade Horaria dos Trasportes de uma Estaçao](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C07-consultar-grade-estacao)
 - ### [C08 - Contribuir com a comunidade adicionando paradas de ônibus](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C08---contribuir_comunidade)
 - ### [C12 - Mapear uma linha de ônibus de dentro do veículo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C12---mapear_linha)
 - ### [C13 - Realizar Uma Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C13---Realizar_Uma_Viagem)
