@@ -68,56 +68,8 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C24 - ir para o parque de bicicleta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21---ir-para-o-parque)
 - ### [C25 - viajar de ônibus para casa de parentes em Goiás](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-viajar-de-onibus-para-goias)
 
-### ***<a name="Canal De Acesso Direto Ao Moovit">Canal de acesso direto ao moovit</a>***
 
-|**Objetivo**|Informar a opinião, sugestão, bug, crítica e etc direto ao [moovit](./Lexicos#moovit) . |
-|--|:--|
-|**Contexto**|O [usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) deseja submeter uma opinião, dúvida, sugestão, bug, crítica, à equipe de suporte [moovit](./Lexicos#moovit) . |
-|**Ator(es)**|[moovit](./Lexicos#moovit) [usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) email |
-|**Recursos**|[aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) internet<br>email |
-|**Episódios**|O [usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) abre o [moovit](./Lexicos#moovit) , clica na opção comentários, o sistema (Android ou IOS) pergunta qual [aplicativo](./Lexicos#aplicação-mobile) de emails o usuário deseja utilizar, após selecionado o [moovit](./Lexicos#moovit) gera um email padrão com todas as informações do sistema e do [usuario](./Lexicos#usuario) . O [usuario](./Lexicos#usuario) pode enviar apenas esse log ou adicionar mais informações. |
-|**Exceções**|sistema fora do ar [usuario](./Lexicos#usuario) sem email [usuario](./Lexicos#usuario) [web](./Lexicos#aplicação-web) |
-<br><br>
-### ***<a name="Consultar Grade Horaria De Um Trasporte">Consultar grade horaria de um trasporte</a>***
 
-|**Objetivo**|descrever o processo para consultar a grande horaria de um [transporte público](./Lexicos#transporte-público) |
-|--|:--|
-|**Contexto**|Local = em qualquer lugar; <br>Tempo = a qualquer tempo;<br>Pré-condição = acesso a [aplicação mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) |
-|**Ator(es)**|[usuario](./Lexicos#usuario) , [moovit](./Lexicos#moovit) |
-|**Recursos**|internet|
-|**Episódios**|o [usuario](./Lexicos#usuario) clica em direções em seguida em estações;<br>O [usuario](./Lexicos#usuario) tambémm tem a opção de clicar em " [linhas](./Lexicos#linhas) " |
-|**Exceções**|[transporte](./Lexicos#transporte) não constar no banco de dados ou não existir |
-<br><br>
-### ***<a name="Consultar Grade Horaria De Uma Linha De Trasporte Especifica">Consultar grade horaria de uma linha de trasporte especifica</a>***
-
-|**Objetivo**|descrever o processo para consultar os horários refentes a uma [linha](./Lexicos#linha) de [transporte](./Lexicos#transporte) publico |
-|--|:--|
-|**Contexto**|Local = em qualquer lugar; <br>Tempo = a qualquer tempo;<br>Pré-condição = numero da [linha](./Lexicos#linha) |
-|**Ator(es)**|[usuario](./Lexicos#usuario) , [moovit](./Lexicos#moovit) |
-|**Recursos**|internet, acesso a aplicação [moovit](./Lexicos#moovit) |
-|**Episódios**|O [usuario](./Lexicos#usuario) clica no botão " [linhas](./Lexicos#linhas) " e pesquisa uma [linha](./Lexicos#linha) . Em seguida seleciona uma opção de [linha](./Lexicos#linha) e clica no no link "Grade Horaria Completa" para obter a grade. |
-|**Exceções**|o Usuário não possuir o numero de identificação da [linha](./Lexicos#linha) . |
-<br><br>
-### ***<a name="Consultar Grade Horaria Dos Trasportes De Uma Estaçao">Consultar grade horaria dos trasportes de uma estaçao</a>***
-
-|**Objetivo**|descrever o processo para consultar os horários de um [transporte](./Lexicos#transporte) que passam por uma [estação](./Lexicos#estacao) |
-|--|:--|
-|**Contexto**|Local = em qualquer lugar; <br>Tempo = a qualquer tempo;<br>Pré-condição = acesso a [aplicação web](./Lexicos#aplicação-web) ou [mobile](./Lexicos#aplicação-mobile) |
-|**Ator(es)**|[usuario](./Lexicos#usuario) , [moovit](./Lexicos#moovit) |
-|**Recursos**|internet<br>acesso a aplicação [moovit](./Lexicos#moovit) |
-|**Episódios**|O [usuario](./Lexicos#usuario) clica no botão "estações", localiza a [estação](./Lexicos#estacao) desejada no [mapa](./Lexicos#mapa) e seleciona a [estação](./Lexicos#estacao) .<br>O [usuario](./Lexicos#usuario) seleciona uma das [linhas](./Lexicos#linhas) de [transporte](./Lexicos#transporte) que passam pela [estação](./Lexicos#estacao) e clica no link "Grade Horaria Completa" para obter a grade completa. |
-|**Exceções**|o [usuario](./Lexicos#usuario) nao localizar a [estação](./Lexicos#estacao) desejada |
-<br><br>
-### ***<a name="Contribuir Com A Comunidade Adicionando Paradas De Onibus">Contribuir com a comunidade adicionando paradas de onibus</a>***
-
-|**Objetivo**|Mostrar o processo de como o [usuario](./Lexicos#usuario) pode melhorar a cidade dele. |
-|--|:--|
-|**Contexto**|O [usuario](./Lexicos#usuario) percebe que uma [parada de onibus](./Lexicos#parada-de-onibus) não está cadastrada no [moovit](./Lexicos#moovit) , e decide adicionar ela ao sistema |
-|**Ator(es)**|[usuario](./Lexicos#usuario) [moovit](./Lexicos#moovit) [comunidade](./Lexicos#comunidade) |
-|**Recursos**|Cadastro no [moovit](./Lexicos#moovit) Acesso a internet |
-|**Episódios**|O [usuario](./Lexicos#usuario) clica em Melhore sua cidade;<br>O [usuario](./Lexicos#usuario) cria uma conta e confirma o seu e-mail, caso não for cadastrado;<br>O [usuario](./Lexicos#usuario) clica em Atualize o seu primeiro [ponto](./Lexicos#parada) , e clica em ‘+’ para adicionar uma [parada](./Lexicos#parada) de ônibus |
-|**Exceções**|Sistema fora do ar<br>Não carregar o [mapa](./Lexicos#mapa) para ativar o botão de adicionar [parada de onibus](./Lexicos#parada-de-onibus) O [usuario](./Lexicos#usuario) precisa de autenticação se não for cadastrado |
-<br><br>
 ### ***<a name="Definir Uma Rota">Definir uma rota</a>***
 
 |**Objetivo**|Descrever o processo realizado por um [usuario](./Lexicos#usuario) do [moovit](./Lexicos#moovit) , que deseja definir uma [rota](./Lexicos#rota) . |
