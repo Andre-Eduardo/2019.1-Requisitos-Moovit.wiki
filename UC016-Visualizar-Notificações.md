@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
 
-### UC018 - Visualizar Notificações
+### UC016 - Visualizar Notificações
 
 |Versão|0.1
 |:-|:-|
