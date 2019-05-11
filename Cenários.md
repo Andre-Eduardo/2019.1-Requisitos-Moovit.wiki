@@ -68,36 +68,6 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C24 - ir para o parque de bicicleta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21---ir-para-o-parque)
 - ### [C25 - viajar de ônibus para casa de parentes em Goiás](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-viajar-de-onibus-para-goias)
 
-### ***<a name="Adicionar Locais Favoritos">Adicionar locais favoritos</a>***
-
-|**Objetivo**|descrever o processo para adicionar um local aos [favoritos](./Lexicos#favoritos) |
-|--|:--|
-|**Contexto**|Local= em qualquer lugar<br>Tempo= a qualquer momento<br>Pré-condição= definir uma [localização](./Lexicos#localização-atual) como sendo favorita |
-|**Ator(es)**|[moovit](./Lexicos#moovit) [usuario](./Lexicos#usuario) |
-|**Recursos**|[gps](./Lexicos#gps) internet<br>acesso a [aplicação web](./Lexicos#aplicação-web) ou [mobile](./Lexicos#aplicação-mobile) |
-|**Episódios**|clicar em "Adicionar" no campo favorito;<br>Digitar o local na barra de pesquisa ou,<br>escolher a [localização atual](./Lexicos#localização-atual) ou,<br>escolher no [mapa](./Lexicos#mapa) ;<br>clicar em "Salvar" |
-|**Exceções**|[usuario](./Lexicos#usuario) sem internet. [usuario](./Lexicos#usuario) não encontrar [localização](./Lexicos#localização-atual) desejada |
-<br><br>
-### ***<a name="Alterar Configurações Sobre A Cidade, Região">Alterar configurações sobre a cidade, região</a>***
-
-|**Objetivo**|Mostrar o processo de alterar a localidade em que o [usuario](./Lexicos#usuario) está |
-|--|:--|
-|**Contexto**|O [usuario](./Lexicos#usuario) de uma cidade x viajou para uma cidade y e precisa alterar a sua [localização](./Lexicos#localização-atual) para aparecer dados sobre a cidade atual |
-|**Ator(es)**|[usuario](./Lexicos#usuario) [veiculo](./Lexicos#veiculo) [moovit](./Lexicos#moovit) |
-|**Recursos**|Internet [aplicação mobile](./Lexicos#aplicação-mobile) ou [aplicação web](./Lexicos#aplicação-web) |
-|**Episódios**|O [usuario](./Lexicos#usuario) clica em configurações<br>Depois clica em cidade / região<br>Escolhe a cidade desejada |
-|**Exceções**|Cidade atual não estar cadastrada|
-<br><br>
-### ***<a name="Avaliar O Aplicativo">Avaliar o aplicativo</a>***
-
-|**Objetivo**|O [usuario](./Lexicos#usuario) deseja avaliar o [aplicativo](./Lexicos#aplicação-mobile) na loja de aplicativos. |
-|--|:--|
-|**Contexto**|O [usuario](./Lexicos#usuario) deseja realizar um elogio, crítica ou melhoria ao [aplicativo](./Lexicos#aplicação-mobile) na loja virtual de aplicativos (Google Play ou [app](./Lexicos#aplicação-mobile) Store) |
-|**Ator(es)**|[usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) [moovit](./Lexicos#moovit) nota<br>loja de aplicativos |
-|**Recursos**|[aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) internet<br>cadastro na loja virtual |
-|**Episódios**|O [usuario](./Lexicos#usuario) abre o [moovit](./Lexicos#moovit) e clica na opção avalie na loja virtual, ao clicar a loja referente ao sistema nativo abre e são dadas as opções de avaliação: nota e comentários, após preenchimento o usuário confirma. |
-|**Exceções**|sistema fora do ar [usuario](./Lexicos#usuario) sem internet [usuario](./Lexicos#usuario) [web](./Lexicos#aplicação-web) [usuario](./Lexicos#usuario) sem cadastro na loja virtual |
-<br><br>
 ### ***<a name="Canal De Acesso Direto Ao Moovit">Canal de acesso direto ao moovit</a>***
 
 |**Objetivo**|Informar a opinião, sugestão, bug, crítica e etc direto ao [moovit](./Lexicos#moovit) . |
