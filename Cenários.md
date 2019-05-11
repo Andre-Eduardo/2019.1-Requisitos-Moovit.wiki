@@ -70,11 +70,12 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C20 - Saber Quando Descer](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20-saber-descer)
 - ### [C21 - Viajar de Ônibus para Casa de Parentes em Goiás](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-viajar-de-onibus-para-goias)
 - ### [C22 - Visualizar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar)
-- ### [C23 -Visualizar as Ultimas Linhas do dia de uma Rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C23-visualizar-linhas)
-- ### [C24 - visualizar Mapa Offline](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C24-visualizar-mapa)
-- ### [C25 - Visualizar Todas as Estações do Metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C25-visualizar-estacoes)
-- ### [C26 - Visualizar Todas as Linhas de uma Estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C26-visualizar-estacao)
-- ### [C27 - voltar para casa de metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20---voltar-para-casa-de-metro)
+- ### [C23 - Visualizar Alerta de Operadores](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar-operadores)
+- ### [C24 -Visualizar as Ultimas Linhas do dia de uma Rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C23-visualizar-linhas)
+- ### [C25 - visualizar Mapa Offline](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C24-visualizar-mapa)
+- ### [C26 - Visualizar Todas as Estações do Metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C25-visualizar-estacoes)
+- ### [C27 - Visualizar Todas as Linhas de uma Estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C26-visualizar-estacao)
+- ### [C28 - voltar para casa de metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20---voltar-para-casa-de-metro)
 
 ### ***<a name="Definir Uma Rota">Definir uma rota</a>***
 
