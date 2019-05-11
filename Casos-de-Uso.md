@@ -10,6 +10,7 @@
 |29/04/2019|1.7|Adição de conteúdo|Matheus Toscano|
 |29/04/2019|1.7.1|Correção de número de UC |Gustavo Duarte Moreira|
 |29/04/2019|1.8|Revisão da página |Fabiana Ribas|
+|11/05/2019|1.9|Adição de conteúdo|Mikhaelle Bueno|
 ***
 
 ##  Sumário
@@ -78,7 +79,7 @@ Os casos de uso são compostos por:
 ### [UC025- Convidar amigos - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC027--convidar-amigos)
 
 ### 5. <a name="Conclusão">Conclusão</a>
-
+Casos de uso é uma ótima técnica para o rastreio de requisitos funcionais detalhando exatamente o fluxo que o usuário irá seguir. Além disso ele também fica evidente alguns requisitos não funcionais como a quantidade de vezes que o usuário clica e demora para realizar uma determinada ação no aplicativo.
 
 ### 6. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 013 e Aula 014. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
