@@ -3,7 +3,7 @@
 |29/04/2019|0.1|Criação da página|Gustavo Duarte Moreira|
 |29/04/2019|0.2|Adição de conteúdo|Mikhaelle Bueno|
 
-### UC010 - Mover Mapa Ao Redor
+### UC008 - Mover Mapa Ao Redor
 
 |Versão|0.2
 |:-|:-|
