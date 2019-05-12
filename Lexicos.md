@@ -94,6 +94,10 @@ diferentemente.
 - #### [L61 - Serviço de alerta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L61-Servi%C3%A7o-de-alerta)
 - #### [L62 - Traçar a rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L62-Tra%C3%A7ar-a-rota)
 - #### [L63 - Trajeto](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63-Trajeto)
+- #### [L64 - Transporte público](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L64-Transporte-P%C3%BAblico)
+- #### [L65 - Usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio)
+- #### [L66 - Veiculo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L66-Veiculo)
+- #### [L67 - Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L67-Viagem)
 
 |Versão|1.0
 |-|:-|
