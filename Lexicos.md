@@ -91,7 +91,9 @@ diferentemente.
 - #### [L58 - rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota)
 - #### [L59 - rotas alternativas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L59---rotas-alternativas)
 - #### [L60 - Selecionar um ponto](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L60-Selecionar-um-ponto)
-
+- #### [L61 - Serviço de alerta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L61-Servi%C3%A7o-de-alerta)
+- #### [L62 - Traçar a rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L62-Tra%C3%A7ar-a-rota)
+- #### [L63 - Trajeto](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63-Trajeto)
 
 |Versão|1.0
 |-|:-|
