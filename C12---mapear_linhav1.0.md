@@ -1,0 +1,15 @@
+|Data|Versão|Descrição|Autor|
+|:---|:---|:---|:----|
+|27/04/2019|1.0|Criação do conteúdo |Arthur Rodrigues|
+
+
+***<a name="Mapear Uma Linha De ônibus Dentro Do Veículo">Mapear uma linha de ônibus dentro do veículo</a>***
+
+|Versão|1.0|
+|--|:--|
+|**Objetivo**|Mostrar o processo de como o usuário pode registrar informações geográficas para atualizar o [trajeto](./Lexicos#trajeto) de uma [linha](./Lexicos#linha) |
+|**Contexto**|Local = Todo o [trajeto](./Lexicos#trajeto) daquela [linha](./Lexicos#linha) Tempo = Quando o [veiculo](./Lexicos#veiculo) sair da primeira [parada de onibus](./Lexicos#parada-de-onibus) até chegar a ultima<br>Pré-condição = Estar [a bordo](./Lexicos#a-bordo) , acesso a internet |
+|**Ator(es)**|[usuario](./Lexicos#usuario) [moovit](./Lexicos#moovit) [veiculo](./Lexicos#veiculo) |
+|**Recursos**|[aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) [gps](./Lexicos#gps) funcionando [mapa](./Lexicos#mapa) |
+|**Episódios**|O [usuario](./Lexicos#usuario) clica em mapeie sua [linha](./Lexicos#linha) Quanto passar por uma [parada de onibus](./Lexicos#parada-de-onibus) clique no botão indicado<br>Quando terminar o [percurso](./Lexicos#percurso) , selecione a [linha](./Lexicos#linha) depois depois a [direção](./Lexicos#direcao) Envie os dados |
+|**Exceções**|O onibus quebrar<br>O onibus ser obrigado a desviar a [rota](./Lexicos#rota) , devido a acidentes ou obras na pista |
