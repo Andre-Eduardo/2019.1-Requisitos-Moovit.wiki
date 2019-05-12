@@ -60,8 +60,7 @@ Refere-se ao ao planejamento e desenvolvimento das questões relacionadas a usab
 ### EP08 - Estação
 Refere-se a funcionalidades relacionas ao desenvolvimento da busca por estações.
 ### EP09 - Conta
-### EP10 - Documentação
-Refere-se a documentação necessária do projeto como: Documento de visão, arquitetura e etc.
+
 
 ## 5. Conclusão
 
