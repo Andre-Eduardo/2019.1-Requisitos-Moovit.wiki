@@ -61,6 +61,8 @@ Refere-se ao ao planejamento e desenvolvimento das questões relacionadas a usab
 Refere-se a funcionalidades relacionas ao desenvolvimento da busca por estações.
 ### EP09 - Conta
 
+### EP010 - Documentação
+
 
 ## 5. Conclusão
 
