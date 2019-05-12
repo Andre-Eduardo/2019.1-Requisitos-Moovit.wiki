@@ -7,6 +7,7 @@
 |26/04/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
 |29/04/2019|1.5|Adição de conteúdo|Ingrid Galvão|
 |10/05/2019|1.5|atualização de conteúdo|André Eduardo|
+|11/05/2019|1.6|atualização de conteúdo|Gustavo Moreira|
 
 ##  Sumário
 
@@ -89,6 +90,7 @@ diferentemente.
 - #### [L57 - procurar rotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L57---procurar-rotas)
 - #### [L58 - rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota)
 - #### [L59 - rotas alternativas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L59---rotas-alternativas)
+- #### [L60 - Selecionar um ponto](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L60-Selecionar-um-ponto)
 
 
 |Versão|1.0
