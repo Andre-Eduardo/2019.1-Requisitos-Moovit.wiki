@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|10/05/2019|1.0|Criação e adição de conteúdo|André Eduardo|
+|10/05/2019|1.0|Criação da página| André Eduardo|
+|10/05/2019|1.1|Adição de conteúdo|Arthur Rodrigues|
 ### ***<a name="Receber Notificações Sobre Informações De Transporte">Receber notificações sobre informações de transporte</a>***
 
 |Versão|1.0|
