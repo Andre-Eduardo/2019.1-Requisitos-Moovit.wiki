@@ -8,6 +8,7 @@
 |29/04/2019|1.5|Adição de conteúdo|Ingrid Galvão|
 |10/05/2019|1.5|atualização de conteúdo|André Eduardo|
 |11/05/2019|1.6|atualização de conteúdo|Gustavo Moreira|
+|14/05/2019|1.7|atualização de conteúdo|Matheus Toscano|
 
 ##  Sumário
 
