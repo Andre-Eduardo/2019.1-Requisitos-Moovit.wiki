@@ -12,6 +12,6 @@
 |:-|:-|
 |**Sinonimos**|- Satisfaçao do usuario <br>- Dar nota <br> - Feedback|
 |**Classificação**| Verbo |
-|**Noção**|- Avaliação sobre as condições de transporte de determinada linha como limpeza, lotação, temperatura. <br> -Reporta incidente com o meio de transporte <br> - Reportar condiçoes de transporte.|
-|**Impacto**|- Informar a transportadora alguma condição específica no meio de transporte <br>- Informar outros usuários sobre as condições no meio de tranporte.|
+|**Noção**|- Avaliação sobre as condições de [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) de determinada [linha](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L27---linha) como limpeza, [lotação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---lotacao), temperatura. <br> -Reporta incidente com o [meio de transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L36---meio-trans) <br> - Reportar condiçoes de [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte).|
+|**Impacto**|- Informar a transportadora alguma condição específica no [meio de transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L36---meio-trans) <br>- Informar outros usuários sobre as condições no [meio de tranporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L36---meio-trans).|
 |**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
