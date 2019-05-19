@@ -12,6 +12,6 @@
 |:-|:-|
 |**Sinonimos**|- Dar nota ao motorista<br> - Feedback|
 |**Classificação**| Verbo |
-|**Noção**|- Avaliaçao realizada pelo usuario.<br>- O usuario avalia as habilidades de quem conduzir o transporte publico durante ou após a viagem.|
-|**Impacto**|- Informar a transportadora a habilidade de condução do motorista. <br> - Informa irregularidades na direção do motorista.|
+|**Noção**|- Avaliaçao realizada pelo [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário).<br>- O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) avalia as habilidades de quem conduzir o [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) publico durante ou após a [viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L67-Viagem).|
+|**Impacto**|- Informar a transportadora a habilidade de condução do motorista. <br> - Informa irregularidades na [direção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L15---direção) do motorista.|
 |**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
