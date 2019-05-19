@@ -117,69 +117,11 @@ diferentemente.
 - #### [L66 - Veiculo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L66-Veiculo)
 - #### [L67 - Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L67-Viagem)
 
-### ***<a name="gps">Gps</a>***
 
 
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|O GPS é um sistema de navegação por satélite a partir de um dispositivo móvel, que envia informações sobre a posição do [transporte](#transporte) / [passageiro](#passageiro) ou usuário em qualquer horário |
-|**Impacto**|Fornece informações refentes a [localização em tempo real](#localizacao-em-tempo-real) do usuário, que permite acesso a diversas funcionalidades no [moovit](#moovit) . |
-|**Classificação**| Objeto
-### ***<a name="grade horaria">Grade horária</a>***
 
 
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Lista todos os horários de [partida](#partida) e horários de [chegada](#chegada) do [transporte](#transporte) . Estimados por [gps](#gps) |
-|**Impacto**|Encontrada no [plano de viagem](#plano-de-viagem) . Presente no menu de [linhas](#linhas) de metro/trem e [linhas](#linhas) de ônibus. |
-|**Classificação**| Objeto
-### ***<a name="horario de chegada">Horario de chegada</a>***
 
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Horário previsto para a [chegada](#chegada) ao [destino](#destino) |
-|**Impacto**|Definida pelo usuário/ [passageiro](#passageiro) o horario de [chegada](#chegada) ao [destino](#destino) escolhido. <br>Dado como estimativa nas rotas. |
-|**Classificação**| Objeto
-### ***<a name="horario de operacao">Horario de operação</a>***
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Horário que uma [linha](#linha) está ativa em determinada [rota](#rota) . |
-|**Impacto**|Disponibilidade da [linha](#linha) . Calculo de [horario de partida](#horario-de-partida) e [horario de chegada](#horario-de-chegada) . |
-|**Classificação**| Objeto
-### ***<a name="horario de partida">Horario de partida</a>***
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Horário previsto para sair do [ponto](#parada) inicial ao [destino](#destino) ; |
-|**Impacto**|Utilizado pelo [gps](#gps) para calcular o [horario de chegada](#horario-de-chegada) e tempo que falta para a [chegada](#chegada) do [meio de transporte](#meio-de-transporte) a [parada](#parada) inicial |
-|**Classificação**| Objeto
-### ***<a name="horarios de pico">Horários de pico</a>***
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Horário do dia em cidades com tráfego cheio e congestionado nas ruas e estradas, além do [transporte público](#transporte-público) , que geralmente lota nestes momentos. |
-|**Impacto**|[usuario](#usuario) pode saber os horário de pico no [transporte](#transporte) e nas rotas escolhidas |
-|**Classificação**| Objeto
-### ***<a name="linha">Linha</a>***
-
-
-|Versão|1.0
-|-|:-|
-|**Sinonimos**|
-|**Noção**|Caracterizada ou nao por um serie de numeros onde e possivel identificar as rotas/trajetos que a mesma realiza|
-|**Impacto**|Podem ser [linhas](#linhas) de onibus e [linhas](#linhas) de metro. Podem ser classificada como favorita pelo [usuario](#usuario) . Sugeridas no [plano de viagem](#plano-de-viagem) |
-|**Classificação**| Objeto
 ### ***<a name="linha de metro e ou trem">Linha de metro e ou trem</a>***
 
 
