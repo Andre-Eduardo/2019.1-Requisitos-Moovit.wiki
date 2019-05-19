@@ -12,6 +12,6 @@
 |:-|:-|
 |**Sinonimos**|- Dar nota a viagem<br> - Feedback|
 |**Classificação**| Verbo |
-|**Noção**|- Avaliaçao realizada pelo usuario.<br>- O usuario avalia a viagem ao chegar ao destino. <br> - Passageiro estima a qualidade do trajeto.|
-|**Impacto**|- Ao chegar ao destino, o usuario é capaz de avaliar a qualidade da viagem. <br> - Reporta as operadoras a qualidade da viagem.|
+|**Noção**|- Avaliaçao realizada pelo [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário).<br>- O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) avalia a [viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L67-Viagem) ao chegar ao [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino). <br> - [Passageiro](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---passageiro) estima a qualidade do [trajeto](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63-Trajeto).|
+|**Impacto**|- Ao chegar ao [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino), o [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) é capaz de avaliar a qualidade da [viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L67-Viagem). <br> - Reporta as operadoras a qualidade da [viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L67-Viagem).|
 |**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
