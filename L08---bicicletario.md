@@ -13,5 +13,5 @@
 |**Sinonimos**|- Dar nota a viagem<br> - Feedback|
 |**Classificação**| Verbo |
 |**Noção**|- Local destinado ao estacionamento de bicicletas.<br>- Lugar próprio para estacionar ou guardar bicicletas. |
-|**Impacto**|-O plano de viagem deve disponibilizar informaçoes sobre bicicletários para usuarios; <br>-O usuário pode procurar locais de bicicletarios no aplicativo;<br>-O usuário pode procurar estaçoes de biciletarios|
+|**Impacto**|-O [plano de viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L52---plano-de-viagem) deve disponibilizar informaçoes sobre bicicletários para usuarios; <br>-O usuário pode procurar locais de bicicletarios no aplicativo;<br>-O usuário pode procurar estaçoes de biciletarios|
 |**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
