@@ -10,6 +10,6 @@
 |:-|:-|
 |**Sinonimos**| Placar, escore
 |**Classificação**| Objeto |
-|**Noção**|É somada a partir de tarefas que ao serem realizadas tem valores associados que somam ao resultado total do usuário|
-|**Impacto**|Aumenta o nível de experiência do usuário além de tentar mante-lo engajado.|
+|**Noção**|É somada a partir de tarefas que ao serem realizadas tem valores associados que somam ao resultado total do [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário)|
+|**Impacto**|Aumenta o nível de experiência do [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) além de tentar mante-lo engajado.|
 |**Rastreabilidade**| [StoryTelling 2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#storytelling-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)

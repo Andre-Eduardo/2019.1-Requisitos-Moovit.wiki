@@ -13,5 +13,5 @@
 |-|:-|
 |**Sinonimos**|
 |**Noção**|Uma informação, exclusiva para o [transporte](#transporte) ônibus, que mostra em tempo real onde o veículo se encontra naquele momento |
-|**Impacto**|Essa informação é de grande importância, pois o usuário pode otimizar o seu tempo para sair de casa|
+|**Impacto**|Essa informação é de grande importância, pois o [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) pode otimizar o seu tempo para sair de casa|
 |**Classificação**| Estado

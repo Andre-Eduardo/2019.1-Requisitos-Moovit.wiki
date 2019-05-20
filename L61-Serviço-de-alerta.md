@@ -9,7 +9,7 @@
 |:-|:-|
 |**Sinonimos**| |
 |**Classificação**| Objeto |
-|**Noção**| Comunicados emitidos por orgãos competentes do Estado, com informações sobre mudanças, eventos, desastres que possam afetar a mobilidade dos usuários. |
-|**Impacto**|- Avisar ao usuário sobre paralisações, greves;<br>- Alertar sobre ruas interditadas;<br>- Informar sobre novos serviços, linhas, horários|
+|**Noção**| Comunicados emitidos por orgãos competentes do Estado, com informações sobre mudanças, eventos, desastres que possam afetar a mobilidade dos [usuários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário). |
+|**Impacto**|- Avisar ao [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) sobre paralisações, greves;<br>- Alertar sobre ruas interditadas;<br>- Informar sobre novos serviços, linhas, horários|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Versão-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
 

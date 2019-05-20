@@ -9,7 +9,7 @@
 |-|:-|
 |**Sinonimos**| Inoperante, danificado.
 |**Noção**|Quando um transporte está impossibilitado de rodar.<br>É avisado através do alerta dos operadores. 
-|**Impacto**|1. Afeta o usuário que necessita daquela linha.<br>2. Pode superlotar outras linhas, assim podendo ter mais reportes negativos.|
+|**Impacto**|1. Afeta o [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) que necessita daquela linha.<br>2. Pode superlotar outras linhas, assim podendo ter mais reportes negativos.|
 |**Classificação**| Estado
 |**Rastreabilidade**|
 

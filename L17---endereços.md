@@ -11,5 +11,5 @@
 |**Sinonimos**|[endereço](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L16---endere%C3%A7o)
 |**Classificação**| Objeto |
 |**Noção**|Plural de [endereço](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L16---endere%C3%A7o)|
-|**Impacto**|- O usuário pode definir um endereço para a origem e/ou para o [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino)<br> - Endereço é necessário pra o [plano de viagem]().|
+|**Impacto**|- O [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) pode definir um endereço para a origem e/ou para o [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino)<br> - Endereço é necessário pra o [plano de viagem]().|
 |**Rastreabilidade**| [Introspecção INT01-2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|

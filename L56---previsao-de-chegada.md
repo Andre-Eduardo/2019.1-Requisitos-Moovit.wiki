@@ -10,6 +10,6 @@
 |:-|:-|
 |**Sinonimos**| Estimação de acesso
 |**Classificação**| Estado |
-|**Noção**|Baseado em informações da linha, coletadas via gps, usuários ou orgãos de transporte o sistema entrega uma possível hora de chegada.|
+|**Noção**|Baseado em informações da linha, coletadas via gps, [usuários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) ou orgãos de transporte o sistema entrega uma possível hora de chegada.|
 |**Impacto**|Impacta no tempo de trajeto e horario de chegada.|
 |**Rastreabilidade**|[RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Versão-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)

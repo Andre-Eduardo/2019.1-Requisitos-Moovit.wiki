@@ -11,5 +11,5 @@
 |**Sinonimos**|
 |**Classificação**| Verbo |
 |**Noção**|Sair de um [meio de transporte]()|
-|**Impacto**|Instrução dada ao [usuário]() para ele completar a [rota]() ou alternar entre veículos durante a [viagem]().|
+|**Impacto**|Instrução dada ao [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) para ele completar a [rota]() ou alternar entre veículos durante a [viagem]().|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|

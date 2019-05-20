@@ -13,5 +13,5 @@
 |-|:-|
 |**Sinonimos**|
 |**Noção**|É a condição criada para as pessoas poderem se locomover entre as diferentes zonas de uma cidade|
-|**Impacto**|O meio em que a aplicação utiliza para levar o usuário de um [ponto](#parada) ao outro. |
+|**Impacto**|O meio em que a aplicação utiliza para levar o [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) de um [ponto](#parada) ao outro. |
 |**Classificação**| Objeto

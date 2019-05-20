@@ -8,6 +8,6 @@
 |Versão|1.0
 |-|:-|
 |**Sinonimos**|
-|**Noção**|Mudança no sentido da [direção](#direcao) que o usuário deseja ir. |
+|**Noção**|Mudança no sentido da [direção](#direcao) que o [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) deseja ir. |
 |**Impacto**|Muda o sentido do [plano de viagem](#plano-de-viagem) definido. |
 |**Classificação**| Estado

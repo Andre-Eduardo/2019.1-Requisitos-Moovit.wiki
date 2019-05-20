@@ -10,6 +10,6 @@
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
-|**Noção**|Sentido que o [usuário]() deseja ir. Sentido em que o percurso/[trajeto]() vai ser seguido|
-|**Impacto**|- Direção é definida pelo [usuário]() ao [planejar uma viagem](). Encontrada no [plano de viagem]()<br> - Deixa o [usuário]() ciente para onde o transporte está indo|
+|**Noção**|Sentido que o [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) deseja ir. Sentido em que o percurso/[trajeto]() vai ser seguido|
+|**Impacto**|- Direção é definida pelo [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) ao [planejar uma viagem](). Encontrada no [plano de viagem]()<br> - Deixa o [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) ciente para onde o transporte está indo|
 |**Rastreabilidade**| [Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#storytelling-1---definindo-rotas)|

@@ -10,6 +10,6 @@
 |Versão|1.0
 |-|:-|
 |**Sinonimos**|
-|**Noção**|Local de onde o usuário deseja começar a [viagem](#viagem) . |
+|**Noção**|Local de onde o [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) deseja começar a [viagem](#viagem) . |
 |**Impacto**|Calculo de horário de [chegada](#chegada) , horário de saída. Definição de rotas. |
 |**Classificação**| Verbo

@@ -11,5 +11,5 @@
 |**Sinonimos**|
 |**Classificação**| Objeto |
 |**Noção**|[localização]() escolhida pelo passageiro na qual ele tem o objetivo de chegar.|
-|**Impacto**|- Ao sair do local de partida e completar a [rota]() traçada, o [usuário]() chega ou [destino]() final.<br> - O [usuário]() define o [destino]() antes do começo da [viagem]().|
+|**Impacto**|- Ao sair do local de partida e completar a [rota]() traçada, o [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) chega ou [destino]() final.<br> - O [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) define o [destino]() antes do começo da [viagem]().|
 |**Rastreabilidade**| [Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#storytelling-1---definindo-rotas)|
