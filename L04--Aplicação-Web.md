@@ -5,6 +5,7 @@
 |28/04/2019|1.2|Adicionando link da rastreabilidade|Fabiana Ribas|
 |28/04/2019|1.3|Adição ao github|Arthur Rodrigues, Mikhaelle Bueno|
 |28/04/2019|1.4|Atualização de conteúdo|Mikhaelle Bueno|
+|20/05/2019|1.5|Atualização de conteúdo|Marcos Vinícius Rodrigues|
 
 ### Léxico 04 - Aplicação Web
 
@@ -12,6 +13,6 @@
 |:-|:-|
 |**Sinonimos**|web<br> pagina web
 |**Classificação**| Objeto |
-|**Noção**|- Aplicaçao desenvolvida com foco na usabilidade em desktop. <br>- Aplicação Otimizada para dispositivos que possua um navegador web. <br> - Aplicaçao acessada pelo computador ou pagina web pelos dispositivos portateis.|
-|**Impacto**|- Otimiza a aplicaçao para desktop/computadores/notebooks. <br>- Melhora a usabilidade e interaçao humano computador do [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário). <br>- Proporciona assim um maior aproveitamento dos recursos da aplicaçao|
+|**Noção**|- Aplicação desenvolvida com foco na usabilidade em desktop. <br>- Aplicação Otimizada para dispositivos que possua um navegador web. <br> - Aplicação acessada pelo computador ou pagina web pelos dispositivos portateis.|
+|**Impacto**|- Otimiza a aplicação para desktop/computadores/notebooks. <br>- Melhora a usabilidade e interação humano computador do [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário). <br>- Proporciona assim um maior aproveitamento dos recursos da aplicação|
 |**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
