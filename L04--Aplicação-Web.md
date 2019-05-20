@@ -13,6 +13,6 @@
 |:-|:-|
 |**Sinonimos**|web<br> pagina web
 |**Classificação**| Objeto |
-|**Noção**|- Aplicação desenvolvida com foco na usabilidade em desktop. <br>- Aplicação Otimizada para dispositivos que possua um navegador web. <br> - Aplicação acessada pelo computador ou pagina web pelos dispositivos portateis.|
-|**Impacto**|- Otimiza a aplicação para desktop/computadores/notebooks. <br>- Melhora a usabilidade e interação humano computador do [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário). <br>- Proporciona assim um maior aproveitamento dos recursos da aplicação|
+|**Noção**|- Aplicação desenvolvida com foco na usabilidade em desktop. <br>- Aplicação otimizada para dispositivos que possua um navegador web. <br> - Aplicação acessada pelo computador ou pagina web pelos dispositivos portateis.|
+|**Impacto**|- Otimiza a aplicação para desktop/computadores/notebooks. <br>- Melhora a usabilidade e interação humano computador do [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário). <br>- Proporciona assim um maior aproveitamento dos recursos da aplicação.|
 |**Rastreabilidade**| [RickPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|

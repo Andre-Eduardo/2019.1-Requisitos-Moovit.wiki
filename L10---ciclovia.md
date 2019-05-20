@@ -7,9 +7,9 @@
 
 ### Léxico 10 - ciclovia
 
-|Versão|1.0
+|Versão|1.3
 |:-|:-|
-|**Sinonimos**|
+|**Sinonimos**| -
 |**Classificação**| Objeto |
 |**Noção**|Pista destinada exclusivamente à circulação de bicicletas|
 |**Impacto**|O [plano de viagem]() disponibiliza rotas em ciclovias para o [usuario]() de bicicletas.|
