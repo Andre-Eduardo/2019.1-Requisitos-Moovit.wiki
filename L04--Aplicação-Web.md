@@ -9,7 +9,7 @@
 
 ### Léxico 04 - Aplicação Web
 
-|Versão|1.4|
+|Versão|1.5|
 |:-|:-|
 |**Sinonimos**|web<br> pagina web
 |**Classificação**| Objeto |
