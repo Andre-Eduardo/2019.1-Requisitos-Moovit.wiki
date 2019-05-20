@@ -10,7 +10,7 @@
 
 ### Léxico 05 - Avaliação do Usuário
 
-|Versão|1.4|
+|Versão|1.5|
 |:-|:-|
 |**Sinonimos**|- Satisfaçao do [usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário) <br>- Dar nota <br> - Feedback|
 |**Classificação**| Verbo |
