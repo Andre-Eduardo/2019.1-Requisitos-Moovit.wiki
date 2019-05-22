@@ -7,11 +7,11 @@
 
 ### ***<a name="Visualizar Todas As Estações Do Metrô">Visualizar todas as estações do metrô</a>***
 
-|**Objetivo**|Fazer com que o [usuario](./Lexicos#usuario) tenha acesso a todas as estações de [parada](./Lexicos#parada) do metrô |
+|**Objetivo**|Fazer com que o [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) tenha acesso a todas as estações de [parada](./Lexicos#parada) do metrô |
 |--|:--|
-|**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer momento<br>Pré-condição = [usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) |
-|**Ator(es)**|[usuario](./Lexicos#usuario) [parada](./Lexicos#parada) [estação](./Lexicos#estacao) |
+|**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer momento<br>Pré-condição = [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](./Lexicos#aplicação-mobile) |
+|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [parada](./Lexicos#parada) [estação](./Lexicos#estacao) |
 |**Recursos**|internet [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) [localização](./Lexicos#localização-atual) |
-|**Episódios**|O [usuario](./Lexicos#usuario) clica no menu de " [linhas](./Lexicos#linhas) " clica na [linha](./Lexicos#linha) desejada e recebe uma lista de todas as estações onde a [linha](./Lexicos#linha) do metrô para. |
-|**Exceções**|sistema fora do ar [usuario](./Lexicos#usuario) sem internet |
+|**Episódios**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) clica no menu de " [linhas](./Lexicos#linhas) " clica na [linha](./Lexicos#linha) desejada e recebe uma lista de todas as estações onde a [linha](./Lexicos#linha) do metrô para. |
+|**Exceções**|sistema fora do ar [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) sem internet |
 <br><br>

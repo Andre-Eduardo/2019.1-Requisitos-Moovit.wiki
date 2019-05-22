@@ -12,5 +12,5 @@
 |**Ator(es)**|Usuário <br> [transporte](./Lexicos#transporte) <br> [moovit](./Lexicos#moovit) <br> [veiculo](./Lexicos#veiculo) |
 |**Recursos**|Internet [aplicativo](./Lexicos#aplicação-mobile) <br> [mobile](./Lexicos#aplicação-mobile) <br> clima <br> limpeza <br> [trajeto](./Lexicos#trajeto) <br> [lotação](./Lexicos#lotacao) <br> incidente<br>habilidade do motorista |
 |**Exceções**|Usuário [web](./Lexicos#aplicação-web) Sistema fora do ar<br>sem internet |
-|**Episódios**|O [usuario](./Lexicos#usuario) clica para [visualizar](#visualizar) informações da [linha](./Lexicos#linha) , escolhe uma opção de adicionar reporte , escolhe entre diversas opções qual tipo de reporte deseja informar<br>O [usuario](./Lexicos#usuario) repassa seu feedback |
+|**Episódios**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) clica para [visualizar](#visualizar) informações da [linha](./Lexicos#linha) , escolhe uma opção de adicionar reporte , escolhe entre diversas opções qual tipo de reporte deseja informar<br>O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) repassa seu feedback |
 

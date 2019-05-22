@@ -9,9 +9,9 @@
 
 |**Objetivo**|Realizar a visualização de: [alerta dos operadores](./Lexicos#alerta-dos-operadores) ;<br>ultimas linas do dia; [mapa](./Lexicos#mapa) off-line;<br>estações do metrô;<br>todas as [linhas](./Lexicos#linhas) de uma [estação](./Lexicos#estacao) ; |
 |--|:--|
-|**Contexto**|Local = em qualquer lugar<br>Templo = a qualquer momento;<br>Pré-condição = [usuario](./Lexicos#usuario) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) |
-|**Ator(es)**|[usuario](./Lexicos#usuario) ; [linha](./Lexicos#linha) ; [estação](./Lexicos#estacao) ; [transporte](./Lexicos#transporte) ; [moovit](./Lexicos#moovit) ; [alerta dos operadores](./Lexicos#alerta-dos-operadores) ; |
+|**Contexto**|Local = em qualquer lugar<br>Templo = a qualquer momento;<br>Pré-condição = [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) |
+|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) ; [linha](./Lexicos#linha) ; [estação](./Lexicos#estacao) ; [transporte](./Lexicos#transporte) ; [moovit](./Lexicos#moovit) ; [alerta dos operadores](./Lexicos#alerta-dos-operadores) ; |
 |**Recursos**|Internet; [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) ou [web](./Lexicos#aplicação-web) ; [localização](./Lexicos#localização-atual) ; [grade horária](./Lexicos#grade-horária) |
-|**Episódios**|O [usuario](./Lexicos#usuario) pode visualizar: [visualizar alerta dos operadores](#visualizar-alerta-dos-operadores) [visualizar as ultimas linhas do dia de uma rota](#visualizar-as-ultimas-linhas-do-dia-de-uma-rota) [visualizar mapa offline](#visualizar-mapa-offline) [visualizar todas as estacoes do metro](#visualizar-todas-as-estacoes-do-metro) [visualizar todas as linhas de uma estacao](#visualizar-todas-as-linhas-de-uma-estacao) |
-|**Exceções**|sistema fora do ar; [usuario](./Lexicos#usuario) sem internet; |
+|**Episódios**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) pode visualizar: [visualizar alerta dos operadores](#visualizar-alerta-dos-operadores) [visualizar as ultimas linhas do dia de uma rota](#visualizar-as-ultimas-linhas-do-dia-de-uma-rota) [visualizar mapa offline](#visualizar-mapa-offline) [visualizar todas as estacoes do metro](#visualizar-todas-as-estacoes-do-metro) [visualizar todas as linhas de uma estacao](#visualizar-todas-as-linhas-de-uma-estacao) |
+|**Exceções**|sistema fora do ar; [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) sem internet; |
 <br><br>
