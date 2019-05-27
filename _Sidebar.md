@@ -26,3 +26,7 @@
 ### Modelagem Ágil
 * [Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)
 * [Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Product-Backlog)
+
+### Modelagem Intencional
+* [NFR Softgoal](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal)
+* [IStar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
