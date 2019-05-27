@@ -31,7 +31,8 @@
 
 ###  NFR01 - Usabilidade
 ![NFR01 - Usabilidade Rascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/UsabilidadeNRF1.jpg)
-
+###  NFR02 - Portabilidade
+![NFR01 - portabilidadeRascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Portabilidade.png)
 ### 5. <a name="Conclusão">Conclusão</a>
 
 ### 6. <a name="referências">Referências</a>
