@@ -3,6 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |26/05/2019|1.0|Criação da Página|Mikhaelle Bueno|
+|26/05/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
 
 ***
 
@@ -28,7 +29,7 @@
 
 ### 4. <a name="NRFs">NRFs</a>
 
-###  NFR01 - Usuabilidade
+###  NFR01 - Usabilidade
 ![NFR01 - Usabilidade Rascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/UsabilidadeNRF1.jpg)
 
 ### 5. <a name="Conclusão">Conclusão</a>
