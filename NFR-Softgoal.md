@@ -28,6 +28,9 @@
 
 ### 4. <a name="NRFs">NRFs</a>
 
+###  NFR01 - Usuabilidade
+![NFR01 - Usabilidade Rascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/UsabilidadeNRF1.jpg)
+
 ### 5. <a name="Conclusão">Conclusão</a>
 
 ### 6. <a name="referências">Referências</a>
