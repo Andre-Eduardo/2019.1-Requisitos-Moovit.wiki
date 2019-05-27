@@ -3,7 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |26/05/2019|1.0|Criação da Página|Mikhaelle Bueno|
-|27/05/2019|1.0|Adição de conteúdo |Andre Eduardo|
+|27/05/2019|1.1|Adição de conteúdo |Andre Eduardo|
 ***
 
 ##  Sumário
