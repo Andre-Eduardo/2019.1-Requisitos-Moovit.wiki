@@ -5,6 +5,7 @@
 |26/05/2019|1.0|Criação da Página|Mikhaelle Bueno|
 |26/05/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
 |26/05/2019|1.2|Adição de NFR02|Andre Eduardo|
+|28/05/2019|1.3|Atualização NFR01|Mikhaelle Bueno|
 ***
 
 ##  Sumário
