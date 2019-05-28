@@ -6,6 +6,7 @@
 |26/05/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
 |26/05/2019|1.2|Adição de NFR02|Andre Eduardo|
 |28/05/2019|1.3|Atualização NFR01|Mikhaelle Bueno|
+|28/05/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
 ***
 
 ##  Sumário
@@ -23,10 +24,14 @@
 6. [Referências](#6-referências)
 
 ### 1. <a name="introdução">Introdução</a>
+ O foco da NFR Framework está nos requisitos não funcionais. Eles são considerados cidadãos de primeira ordem com extensões que apoiam suposições para avaliação da satisfação das metas-flexíveis.
+
 
 ### 2. <a name="Objetivo">Objetivo</a>
+ O objetivo é criar a partir de um requisito não funcional uma rede de extensões com outros requisitos funcionais ou não funcionais que impactam de forma positiva ou negativa o cumprimento do requisito.
 
 ### 3. <a name="Metodologia">Metodologia</a>
+Foi utilizado o software StarUML e o draw.io para a produção dos NFRs. Cada integrante do grupo escolheu um tema baseado nas especificações suplementares e outros requisitos não funcionais que ainda não haviam sido mapeados. Foi levantada algumas primeiras versões que foram modificadas depois do feedback do professor.
 
 ### 4. <a name="NRFs">NRFs</a>
 
