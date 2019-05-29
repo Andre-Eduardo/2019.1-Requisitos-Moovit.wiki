@@ -10,7 +10,7 @@
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
-|**Noção**|- [Ponto]() de [parada]() dos meios de [transporte]() de passageiros ou cargas.|
+|**Noção**|- [Ponto]() de [parada]() dos meios de [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) de passageiros ou cargas.|
 |**Impacto**|- [Usuario]() pode escolher uma estação de onibus ou metro<br> - O [plano de viajem]() pode sugerir uma estação|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
 
@@ -19,6 +19,6 @@
 |:-|:-|
 |**Sinonimos**|
 |**Classificação**| Objeto |
-|**Noção**|- Ponto]() de [parada]() dos meios de [transporte]() de passageiros / [usuários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário).<br> - Ponto de partida de transportes ou passageiros / [usuários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário).|
+|**Noção**|- Ponto]() de [parada]() dos meios de [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) de passageiros / [usuários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário).<br> - Ponto de partida de transportes ou passageiros / [usuários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usuário).|
 |**Impacto**|-Usuário pode escolher uma estação de ônibus ou metro; O [plano de viajem]() pode sugerir uma estaçao como [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino) ou [ponto de partida]()|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|

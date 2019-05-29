@@ -8,8 +8,8 @@
 |Versão|1.0|
 |--|:--|
 |**Objetivo**|Mostrar o processo de como o usuário pode registrar informações geográficas para atualizar o [trajeto](./Lexicos#trajeto) de uma [linha](./Lexicos#linha) |
-|**Contexto**|Local = Todo o [trajeto](./Lexicos#trajeto) daquela [linha](./Lexicos#linha) Tempo = Quando o [veiculo](./Lexicos#veiculo) sair da primeira [parada de onibus](./Lexicos#parada-de-onibus) até chegar a ultima<br>Pré-condição = Estar [a bordo](./Lexicos#a-bordo) , acesso a internet |
-|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [moovit](./Lexicos#moovit) [veiculo](./Lexicos#veiculo) |
-|**Recursos**|[aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) [gps](./Lexicos#gps) funcionando [mapa](./Lexicos#mapa) |
+|**Contexto**|Local = Todo o [trajeto](./Lexicos#trajeto) daquela [linha](./Lexicos#linha) Tempo = Quando o [veiculo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L66-Veiculo) sair da primeira [parada de onibus](./Lexicos#parada-de-onibus) até chegar a ultima<br>Pré-condição = Estar [a bordo](./Lexicos#a-bordo) , acesso a internet |
+|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) [veiculo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L66-Veiculo) |
+|**Recursos**|[aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) [gps](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L21---gps) funcionando [mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---mapa) |
 |**Episódios**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) clica em mapeie sua [linha](./Lexicos#linha) Quanto passar por uma [parada de onibus](./Lexicos#parada-de-onibus) clique no botão indicado<br>Quando terminar o [percurso](./Lexicos#percurso) , selecione a [linha](./Lexicos#linha) depois depois a [direção](./Lexicos#direcao) Envie os dados |
-|**Exceções**|O onibus quebrar<br>O onibus ser obrigado a desviar a [rota](./Lexicos#rota) , devido a acidentes ou obras na pista |
+|**Exceções**|O onibus quebrar<br>O onibus ser obrigado a desviar a [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) , devido a acidentes ou obras na pista |

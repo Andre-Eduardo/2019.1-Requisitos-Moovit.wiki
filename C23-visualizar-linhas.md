@@ -7,11 +7,11 @@
 
 ### ***<a name="Visualizar As Ultimas Linhas Do Dia De Uma Rota">Visualizar as ultimas linhas do dia de uma rota</a>***
 
-|**Objetivo**|consultar as ultimas [linhas](./Lexicos#linhas) e horários disponiveis para a [rota](./Lexicos#rota) solicitada pelo [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) |
+|**Objetivo**|consultar as ultimas [linhas](./Lexicos#linhas) e horários disponiveis para a [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) solicitada pelo [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) |
 |--|:--|
-|**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer horario;<br>Pré-condição =  ter definido uma [rota](./Lexicos#rota) [dentro](./Lexicos#a-bordo) do [moovit](./Lexicos#moovit) |
-|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) , [moovit](./Lexicos#moovit) |
-|**Recursos**|internet<br>ter uma [rota](./Lexicos#rota) definida no [moovit](./Lexicos#moovit) |
-|**Episódios**|Após o usuário de definir uma [rota](./Lexicos#rota) , clicar na seleção "Sair agora";<br>selecionar a opção "ultimas [linhas](./Lexicos#linhas) para hoje" |
+|**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer horario;<br>Pré-condição =  ter definido uma [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) [dentro](./Lexicos#a-bordo) do [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) |
+|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) , [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) |
+|**Recursos**|internet<br>ter uma [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) definida no [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) |
+|**Episódios**|Após o usuário de definir uma [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) , clicar na seleção "Sair agora";<br>selecionar a opção "ultimas [linhas](./Lexicos#linhas) para hoje" |
 |**Exceções**|usuário sem acesso a internet|
 <br><br>

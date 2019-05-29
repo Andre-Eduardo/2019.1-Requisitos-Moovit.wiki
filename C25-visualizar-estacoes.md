@@ -7,11 +7,11 @@
 
 ### ***<a name="Visualizar Todas As Estações Do Metrô">Visualizar todas as estações do metrô</a>***
 
-|**Objetivo**|Fazer com que o [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) tenha acesso a todas as estações de [parada](./Lexicos#parada) do metrô |
+|**Objetivo**|Fazer com que o [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) tenha acesso a todas as estações de [parada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L41---parada) do metrô |
 |--|:--|
-|**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer momento<br>Pré-condição = [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](./Lexicos#aplicação-mobile) |
-|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [parada](./Lexicos#parada) [estação](./Lexicos#estacao) |
-|**Recursos**|internet [aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile) [localização](./Lexicos#localização-atual) |
+|**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer momento<br>Pré-condição = [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) |
+|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [parada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L41---parada) [estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---esta%C3%A7%C3%A3o) |
+|**Recursos**|internet [aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) [localização](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L32---Localiza) |
 |**Episódios**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) clica no menu de " [linhas](./Lexicos#linhas) " clica na [linha](./Lexicos#linha) desejada e recebe uma lista de todas as estações onde a [linha](./Lexicos#linha) do metrô para. |
 |**Exceções**|sistema fora do ar [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) sem internet |
 <br><br>

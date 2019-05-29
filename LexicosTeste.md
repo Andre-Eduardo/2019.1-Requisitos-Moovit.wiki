@@ -4,41 +4,41 @@
 
 |**Objetivo**|Mostrar o processo de como o usuário pode registrar informações geográficas para atualizar o [trajeto](./Lexicos#trajeto) de uma [linha](./Lexicos#linha) |
 |--|:--|
-|**Contexto**|Local = Todo o [trajeto](./Lexicos#trajeto) daquela [linha](./Lexicos#linha)<br> Tempo = Quando o [veiculo](./Lexicos#veiculo) sair da primeira [parada de onibus](./Lexicos#parada-de-onibus) até chegar a ultima<br>Pré-condição = Estar [a bordo](./Lexicos#a-bordo) , acesso a internet |
-|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio)<br> [moovit](./Lexicos#moovit)<br> [veiculo](./Lexicos#veiculo) |
-|**Recursos**|[aplicativo](./Lexicos#aplicação-mobile) [mobile](./Lexicos#aplicação-mobile)<br> [gps](./Lexicos#gps) funcionando|
+|**Contexto**|Local = Todo o [trajeto](./Lexicos#trajeto) daquela [linha](./Lexicos#linha)<br> Tempo = Quando o [veiculo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L66-Veiculo) sair da primeira [parada de onibus](./Lexicos#parada-de-onibus) até chegar a ultima<br>Pré-condição = Estar [a bordo](./Lexicos#a-bordo) , acesso a internet |
+|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio)<br> [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit)<br> [veiculo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L66-Veiculo) |
+|**Recursos**|[aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile)<br> [gps](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L21---gps) funcionando|
 |**Episódios**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) clica em mapeie sua [linha](./Lexicos#linha) Quanto passar por uma [parada de onibus](./Lexicos#parada-de-onibus) clique no botão indicado<br>Quando terminar o [percurso](./Lexicos#percurso) , selecione a [linha](./Lexicos#linha) depois depois a [direção](./Lexicos#direcao) Envie os dados |
-|**Exceções**|O onibus quebrar<br>O onibus ser obrigado a desviar a [rota](./Lexicos#rota) , devido a acidentes ou obras na pista |
+|**Exceções**|O onibus quebrar<br>O onibus ser obrigado a desviar a [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) , devido a acidentes ou obras na pista |
 <br><br>
 ### ***<a name="Realizar Uma Viagem">Realizar uma viagem</a>***
 
-|**Objetivo**|Chegar ao [destino](./Lexicos#destino) selecionado no [moovit](./Lexicos#moovit) . |
+|**Objetivo**|Chegar ao [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino) selecionado no [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) . |
 |--|:--|
-|**Contexto**|Realizar um deslocamento de um local de [partida](./Lexicos#partida) para um [destino](./Lexicos#destino) com a ajuda do [moovit](./Lexicos#moovit) . |
-|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio); <br> [moovit](./Lexicos#moovit); . |
-|**Recursos**|Internet, <br>[transporte](./Lexicos#transporte), <br>dinheiro, <br>cartão facil |
-|**Episódios**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) verifica no [moovit](./Lexicos#moovit) o horário e as rotas para fazer a [viagem](./Lexicos#viagem) , vai para a [parada](./Lexicos#parada) ou [estação](./Lexicos#estacao) embarca no [transporte](./Lexicos#transporte) realiza o pagamento, pode avaliar [viagem](./Lexicos#viagem) e as condições do [transporte](./Lexicos#transporte) , solicitar o lembrete no [moovit](./Lexicos#moovit) para [saber quando descer](#saber-quando-descer) .Pode ser necessário trocar de [veiculo](./Lexicos#veiculo) para que ele chegue ao seu [destino](./Lexicos#destino) . |
-|**Exceções**|Greve dos rodoviários/metroviários, assalto na [parada](./Lexicos#parada) , [transporte](./Lexicos#transporte) quebrar/inoperente, acesso a internet; [transporte](./Lexicos#transporte) passar no horário correto |
+|**Contexto**|Realizar um deslocamento de um local de [partida](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L43---partida) para um [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino) com a ajuda do [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) . |
+|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio); <br> [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit); . |
+|**Recursos**|Internet, <br>[transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte), <br>dinheiro, <br>cartão facil |
+|**Episódios**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) verifica no [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) o horário e as rotas para fazer a [viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L67-Viagem) , vai para a [parada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L41---parada) ou [estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---esta%C3%A7%C3%A3o) embarca no [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) realiza o pagamento, pode avaliar [viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L67-Viagem) e as condições do [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) , solicitar o lembrete no [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) para [saber quando descer](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20-saber-descer) .Pode ser necessário trocar de [veiculo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L66-Veiculo) para que ele chegue ao seu [destino](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino) . |
+|**Exceções**|Greve dos rodoviários/metroviários, assalto na [parada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L41---parada) , [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) quebrar/inoperente, acesso a internet; [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) passar no horário correto |
 <br><br>
 ### ***<a name="Receber Notificações Sobre Informações De Transporte">Receber notificações sobre informações de transporte</a>***
 
 |**Objetivo**|Informar o usuário sobre notícias relevantes relacionadas a rotas, [linhas](./Lexicos#linhas) , trânsito e obras na cidade |
 |--|:--|
 |**Contexto**|O usuário deseja saber os imprevistos que impactam sua locomoção|
-|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio),<br> [moovit](./Lexicos#moovit)<br>  [dftrans](./Lexicos#dftrans) |
+|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio),<br> [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit)<br>  [dftrans](./Lexicos#dftrans) |
 |**Recursos**|Acesso a internet|
 |**Episódios**|Abra a barra de [notificações](./Lexicos#notificacoes) e clique na [notificação](./Lexicos#notificacao) O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) clica em central de [notificações](./Lexicos#notificacoes) se não receber a [notificação](./Lexicos#notificacao) |
 |**Exceções**|O usuário não ativou as [notificações](./Lexicos#notificacoes) |
 <br><br>
 ### ***<a name="Reportar">Reportar</a>***
 
-|**Objetivo**|Reportar incidentes, condições, [lotação](./Lexicos#lotacao) , itinerários do [transporte](./Lexicos#transporte) . |
+|**Objetivo**|Reportar incidentes, condições, [lotação](./Lexicos#lotacao) , itinerários do [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) . |
 |--|:--|
-|**Contexto**|Local = em qualquer local;<br>Tempo = a qualquer tempo;<br>Pré-condição = [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](./Lexicos#aplicação-mobile) |
-|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [moovit](./Lexicos#moovit)  |
+|**Contexto**|Local = em qualquer local;<br>Tempo = a qualquer tempo;<br>Pré-condição = [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) |
+|**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit)  |
 |**Recursos**|Internet, <br> aplicação mobile |
-|**Episódios**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) reporta um incidente do tipo: [reportar condicoes do onibus](#reportar-condicoes-do-onibus) reportar condições de limpeza do [transporte](./Lexicos#transporte) ou linha<br>reportar incidente na estação ou linha ou [transporte](./Lexicos#transporte) reportar [lotação](./Lexicos#lotacao) do [transporte](./Lexicos#transporte) |
-|**Exceções**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [web](./Lexicos#aplicação-web) Sistema fora do ar<br>sem acesso a internet |
+|**Episódios**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) reporta um incidente do tipo: [reportar condicoes do onibus](#reportar-condicoes-do-onibus) reportar condições de limpeza do [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) ou linha<br>reportar incidente na estação ou linha ou [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) reportar [lotação](./Lexicos#lotacao) do [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) |
+|**Exceções**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [web](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web) Sistema fora do ar<br>sem acesso a internet |
 <br><br>
 
 ### **Léxicos**
