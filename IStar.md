@@ -5,6 +5,9 @@
 |26/05/2019|1.0|Criação da Página|Mikhaelle Bueno|
 |27/05/2019|1.1|Adição de conteúdo |Andre Eduardo|
 |29/05/2019|1.2|Adição de conteúdo |Mikhaelle Bueno|
+|29/05/2019|1.3|Adição de conteúdo |Matheus Toscano|
+
+
 ***
 
 ##  Sumário
@@ -33,6 +36,10 @@
 
 **ISR02 - Selecionar estações ao redor**
 ![ISR02 - selecionarestacoes](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/estacaoi_v.png)
+
+
+**ISR03 - Procurar rotas**
+![ISR03 - procurarRotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Untitled%20Diagram.jpg)
 
 ### 5. <a name="Conclusão">Conclusão</a>
 
