@@ -7,7 +7,8 @@
 |26/05/2019|1.2|Adição de NFR02|Andre Eduardo|
 |28/05/2019|1.3|Atualização NFR01|Mikhaelle Bueno|
 |28/05/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
-|28/05/2019|1.5|Adição de conteúdo|Gustavo Duarte Moreira|
+|29/05/2019|1.5|Adição de conteúdo|Gustavo Duarte Moreira|
+|29/05/2019|1.5|Atualização NFR03|Gustavo Duarte Moreira|
 ***
 
 ##  Sumário
@@ -51,7 +52,13 @@ Foi utilizado o software StarUML e o draw.io para a produção dos NFRs. Cada in
 
 ![NFR02 - portabilidadeRascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Portabilidade_pro.png)
 
+###  NFR03 - Ajuda e Suporte ao usuário
+NFR03 - Ajuda e Suporte ao usuário v1.0
 ![NFR03 - ajudarascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/ajuda_v1.png)
+
+![NFR03 - ajudarascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/ajuda_v2.png)
+
 ### 5. <a name="Conclusão">Conclusão</a>
+
 
 ### 6. <a name="referências">Referências</a>
