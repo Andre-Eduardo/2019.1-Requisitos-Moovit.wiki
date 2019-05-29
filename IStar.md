@@ -28,7 +28,7 @@
 
 ### 4. <a name="IStar">IStar</a>
 **ISR01 - Consultar grade horária**
-![ISR01 - portabilidadeRascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Consultar_grade_horaria.png)
+![ISR01 - portabilidadeRascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/grade_horaria.png)
 
 ### 5. <a name="Conclusão">Conclusão</a>
 
