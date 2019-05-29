@@ -46,6 +46,12 @@ Trata-se de uma abordagem que abrange modelagem orientada a ator e meta.
 ![ISR03 - procurarRotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/IstarprocurarRotas.jpg)
 
 **ISR04 - Realizar Viagem**
+
+|Versão| 2.0|
+|--|--|
+|Rastreabilidade| [C13](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C13---Realizar_Uma_Viagem)|
+|Versões Anteriores| [1.0](https://raw.githubusercontent.com/Andre-Eduardo/2019.1-Requisitos-Moovit/master/NRF_Istar/IStar_realizar_v1.0.png)
+
 ![ISR04 - realizarViagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/I_Star_realizar_viagem.png)
 
 ### 5. <a name="Conclusão">Conclusão</a>
