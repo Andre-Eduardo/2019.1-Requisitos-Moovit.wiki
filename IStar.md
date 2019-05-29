@@ -43,7 +43,7 @@ Trata-se de uma abordagem que abrange modelagem orientada a ator e meta.
 
 
 **ISR03 - Procurar rotas**
-![ISR03 - procurarRotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Untitled%20Diagram.jpg)
+![ISR03 - procurarRotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/IstarprocurarRotas.jpg)
 
 **ISR04 - Realizar Viagem**
 ![ISR04 - realizarViagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/I_Star_realizar_viagem.png)
