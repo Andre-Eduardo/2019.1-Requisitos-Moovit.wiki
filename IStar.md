@@ -6,6 +6,7 @@
 |27/05/2019|1.1|Adição de conteúdo |Andre Eduardo|
 |29/05/2019|1.2|Adição de conteúdo |Mikhaelle Bueno|
 |29/05/2019|1.3|Adição de conteúdo |Matheus Toscano|
+|29/05/2019|1.4|Adição de conteúdo |Arthur Rodrigues|
 
 
 ***
@@ -40,6 +41,9 @@
 
 **ISR03 - Procurar rotas**
 ![ISR03 - procurarRotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Untitled%20Diagram.jpg)
+
+**ISR04 - Realizar Viagem**
+![ISR04 - realizarViagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/I_Star_realizar_viagem.png)
 
 ### 5. <a name="Conclusão">Conclusão</a>
 
