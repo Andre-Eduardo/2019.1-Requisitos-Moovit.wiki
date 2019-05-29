@@ -7,6 +7,7 @@
 |29/05/2019|1.2|Adição de conteúdo |Mikhaelle Bueno|
 |29/05/2019|1.3|Adição de conteúdo |Matheus Toscano|
 |29/05/2019|1.4|Adição de conteúdo |Arthur Rodrigues|
+|29/05/2019|1.5|Adição de conteúdo |Fabiana Ribas|
 
 
 ***
@@ -26,8 +27,10 @@
 6. [Referências](#6-referências)
 
 ### 1. <a name="introdução">Introdução</a>
+O IStar framework é um modelo de linguagem que funciona para a fase inicial de modelagem de sistemas com o intuito de entender o domínio do problema. Trata-se de uma abordagem originalmente desenvolvida para modelagem e raciocínio sobre ambientes organizacionais e seus sistemas de informação compostos por atores heterogêneos com objetivos diferentes, muitas vezes concorrentes, que dependem uns dos outros para realizar suas tarefas e atingir esses objetivos.
 
 ### 2. <a name="Objetivo">Objetivo</a>
+Trata-se de uma abordagem que abrange modelagem orientada a ator e meta.
 
 ### 3. <a name="Metodologia">Metodologia</a>
 
