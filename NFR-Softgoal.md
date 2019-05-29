@@ -45,7 +45,10 @@ Foi utilizado o software StarUML e o draw.io para a produção dos NFRs. Cada in
 ![NFR01 - Usabilidade V1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/nrfv3usabilidade.jpeg)
 
 ###  NFR02 - Portabilidade
-![NFR01 - portabilidadeRascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Portabilidade.png)
+* NFR02 Portabilidade V1.0
+![NFR02 - portabilidadeRascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Portabilidade.png)
+
+![NFR02 - portabilidadeRascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Portabilidade_pro.png)
 ### 5. <a name="Conclusão">Conclusão</a>
 
 ### 6. <a name="referências">Referências</a>
