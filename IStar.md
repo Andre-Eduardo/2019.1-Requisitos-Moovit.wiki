@@ -4,6 +4,7 @@
 |:---|:---|:---|:---|
 |26/05/2019|1.0|Criação da Página|Mikhaelle Bueno|
 |27/05/2019|1.1|Adição de conteúdo |Andre Eduardo|
+|29/05/2019|1.2|Adição de conteúdo |Mikhaelle Bueno|
 ***
 
 ##  Sumário
@@ -29,6 +30,9 @@
 ### 4. <a name="IStar">IStar</a>
 **ISR01 - Consultar grade horária**
 ![ISR01 - portabilidadeRascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/grade_horaria.png)
+
+**ISR02 - Selecionar estações ao redor**
+![ISR02 - selecionarestacoes](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/estacaoi_v.png)
 
 ### 5. <a name="Conclusão">Conclusão</a>
 
