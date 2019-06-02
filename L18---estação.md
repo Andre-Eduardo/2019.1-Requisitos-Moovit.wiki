@@ -11,7 +11,7 @@
 |**Sinonimos**|
 |**Classificação**| Objeto |
 |**Noção**|- [Ponto]() de [parada]() dos meios de [transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63---transporte) de passageiros ou cargas.|
-|**Impacto**|- [Usuario]() pode escolher uma estação de onibus ou metro<br> - O [plano de viajem]() pode sugerir uma estação|
+|**Impacto**|- [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) pode escolher uma estação de onibus ou metro<br> - O [plano de viajem]() pode sugerir uma estação|
 |**Rastreabilidade**| [RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2#rp012---usu%C3%A1rio-mobile-cadastrado-e-n%C3%A3o-cadastrado)|
 
 

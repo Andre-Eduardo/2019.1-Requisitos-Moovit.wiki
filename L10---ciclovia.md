@@ -12,5 +12,5 @@
 |**Sinonimos**| -
 |**Classificação**| Objeto |
 |**Noção**|Pista destinada exclusivamente à circulação de bicicletas|
-|**Impacto**|O [plano de viagem]() disponibiliza rotas em ciclovias para o [usuario]() de bicicletas.|
+|**Impacto**|O [plano de viagem]() disponibiliza rotas em ciclovias para o [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) de bicicletas.|
 |**Rastreabilidade**| [BrainStorming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming-Vers%C3%A3o-2.0#bs003---processo-de-escolha-de-transporterotas)|
