@@ -4,7 +4,7 @@
 |29/04/2019|1.3|Adição ao github|Ingrid Galvão|
 |29/05/2019|1.4|Adição e correção de links |Marcos Vinícius Rodrigues|
 
-### Cenário 22 - viajar de ônibus para casa de parentes em Goiás
+### Cenário 23 - viajar de ônibus para casa de parentes em Goiás
 |Versão|1.0
 |:-|:-|
 |***Titulo***|Viajar de ônibus para casa de parentes em Goiás|
