@@ -4,8 +4,13 @@
 |29/04/2019|[1.3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.3)|Adição ao github|Ingrid Galvão|
 |29/05/2019|[1.4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)|Adição e correção de links |Marcos Vinícius Rodrigues|
 
+<<<<<<< HEAD
 ### Cenário 22 - viajar de ônibus para casa de parentes em Goiás
 |Versão|[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.0)
+=======
+### Cenário 23 - viajar de ônibus para casa de parentes em Goiás
+|Versão|1.0
+>>>>>>> 892e48f366f774c36a6472d2d76d1d2f6319a6e8
 |:-|:-|
 |***Titulo***|Viajar de ônibus para casa de parentes em Goiás|
 |**Objetivo***|Planejar viagem que possibilite chegar na casa dos familiares em Goiás|
