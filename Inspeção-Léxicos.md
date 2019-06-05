@@ -14,6 +14,10 @@
 
 4. [Inspeção](#4-Inspeção)
 
+4.1. [Regras gerais](#4.1-Regras-gerais)
+
+4.2. [Regras por tipo](#4.1-Regras-por-tipo)
+
 5. [Correção](#5-Correção)
 
 6. [Acompanhamento](#5-Acompanhamento)
@@ -25,15 +29,94 @@
 ### 1. Planejamento
  Nessa atividade, o grupo visa envolver inspetores com objetivo de identificar defeitos. Assim, as inspeções serão usadas para rever, corrigir e refatorar os documentos de modelagem inicial (léxicos) de requisitos produzidos durante o semestre na disciplina de Requisitos.
 
+***
+
 ### 2. Visão Geral
+Apresentação, o grupo recebe instruções essenciais sobre o material a ser inspecionado, especialmente sobre o que deve ser inspecionado
+Neste trabalho foi feita a inspeção dos léxicos relacionados ao aplicativo moovit, da seguinte forma:
+- Inspeção dos termos;
+- Inspeção das noções;
+- Inspeção dos impactos;
+
+***
 
 ### 3. Preparação
 
+***
+
 ### 4. Inspeção
+Foram realizadas, a partir da verificação e análise feita de acordo com o checklist descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no checklist.
+
+### Checklist de inspeção dos léxicos:
+
+### 4.1.Regras gerais
+
+1. O léxico contem um termo?
+
+2. O léxico contem uma ou mais noções?
+
+3. O léxico contem um ou mais impactos?
+
+4. O lexico possui hyperlinks?
+
+5. A noção possui uma definição similar a de um dicionario?
+
+|Lexicos|1|2|3|4|5|6|7|
+|:---|:---|:---|:---|:---|:---|:---|:---|
+|1||||||||
+|2||||||||
+|||||||||
+|||||||||
+|||||||||
+
+***
+
+### 4.2.Regras por tipo
+
+1. O sujeito, quando classificado como um verbo, tem descrita
+na noção:
+
+* quem realiza;
+
+* quando acontece;
+
+* quais os procedimentos envolvidos;
+
+2. O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto:
+
+* quais os reflexos da ação no ambiente;
+
+3. O sujeito, quando classificado como um objeto, deve possui descrito em sua noção:
+
+* a definição do objeto;
+
+* identificação de outros objetos que o mesmo se relaciona;
+
+4. O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto:
+
+* ações que podem ser aplicados ao seu objeto;
+
+5. O sujeito, quando classificado como estado, deve possui descrioto em sua noção:
+
+* o que significa;
+
+* quando ocorre determinado estado;
+
+6. O sujeito, quando classificado como estado, deve possui descrito em seu impacto:
+
+* identificação de outros estados;
+
+* identificação de outras ações que podem ocorrer a partir do estado que se descreve;
+
+***
 
 ### 5. Correção
 
+***
+
 ### 6. Acompanhamento
+
+***
 
 ### 7. Referencias
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
