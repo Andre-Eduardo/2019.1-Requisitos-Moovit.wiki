@@ -82,6 +82,10 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspeção. A equipe de inspeção é responsável por assegurar que todos os defeitos encontrados estejam corrigidos.
 
+|Responsável pela correção|Versão|Rastreabilidade|
+|--|--|--|
+||||
+
 ### 5.1.Correção da Regras Especificas
 |Inspeção|Correção|
 |:---|:---|
