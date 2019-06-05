@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |04/06/2019|1.0|Criação da page|Fabiana Ribas|
 |04/06/2019|1.1|Adição de conteúdo|Fabiana Ribas|
+|05/06/2019|1.2|Adição de conteúdo|Arthur Rodrigues|
 
 ***
 
@@ -27,10 +28,10 @@ Em uma equipe de 8 membros, foram divididos 2 tópicos para cada integrantes ver
 
 ### 3. Verificação
 Segue abaixo a verificação dos módulos:
-* [Inspeção RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* [Inspeção Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-RichPicture)
+* [Inspeção Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Argumentação)
 * [Inspeção Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* [Inspeção Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-StoryTelling)
 * [Inspeção Entrevistas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
 * [Inspeção Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
 * [Inspeção Brainsortorming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
