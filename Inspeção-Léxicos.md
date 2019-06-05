@@ -13,13 +13,21 @@
 
 3. [Preparação](#3-Preparação)
 
+3.1. [Regras gerais](#3.1-Regras-gerais)
+
+3.2. [Regras por tipo](#3.1-Regras-por-tipo)
+
 4. [Inspeção](#4-Inspeção)
 
-4.1. [Regras gerais](#4.1-Regras-gerais)
+4.1. [Checklist Regras gerais](#4.1-Regras-gerais)
 
-4.2. [Regras por tipo](#4.1-Regras-por-tipo)
+4.2. [Checklist Regras por tipo](#4.2-Regras-por-tipo)
 
 5. [Correção](#5-Correção)
+
+5.1. [Correção das Regras Gerais](#5.1-Correção-das-Regras-Gerais)
+
+5.2. [Correção das Regras por tipo](#5.2-Correção-das-Regras-por-tipo)
 
 6. [Referencias](#6-referencias)
 
@@ -37,16 +45,7 @@ Neste trabalho foi feita a inspeção dos léxicos relacionados ao aplicativo mo
 
 ### 3. Preparação
 
-### 4. Inspeção
-Foram realizadas, a partir da verificação e análise feita de acordo com o checklist descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no checklist.
-
-|Avaliador|Versão|Rastreabilidade|
-|--|--|--|
-||||
-
-### Checklist de inspeção dos léxicos:
-
-### 4.1.Regras gerais
+### 3.1.Regras gerais
 
 1. O léxico contem um termo?
 
@@ -58,18 +57,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 5. A noção possui uma definição similar a de um dicionario?
 
-|Regras|Atende|Não atende|
-|:---|:---|:---|
-|1|||
-|2|||
-|3|||
-|4|||
-|5|||
-
-
-***
-
-### 4.2.Regras por tipo
+### 3.2.Regras por tipo
 
 1. O sujeito, quando classificado como um verbo, tem descrita
 na noção:
@@ -106,6 +94,29 @@ na noção:
 
 * identificação de outras ações que podem ocorrer a partir do estado que se descreve;
 
+### 4. Inspeção
+Foram realizadas, a partir da verificação e análise feita de acordo com o checklist descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no checklist.
+
+|Avaliador|Versão|Rastreabilidade|
+|--|--|--|
+||||
+
+### Checklist de inspeção dos léxicos:
+
+
+### 4.1.[Regras gerais](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/_edit#31regras-gerais)
+|Regras|Atende|Não atende|
+|:---|:---|:---|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+
+
+***
+
+### 4.2.[Regras por tipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/_edit#32regras-por-tipo)
 |Regras|Atende|Não atende|
 |:---|:---|:---|
 |1|||
@@ -122,7 +133,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |--|--|--|
 ||||
 
-### 5.1.Correção da Regras Gerais
+### 5.1.[Correção das Regras Gerais]((https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/_edit#31regras-gerais))
 |Inspeção|Correção|
 |:---|:---|
 |1||
@@ -134,7 +145,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 
 * Na coluna de correção contem os links para as versões corrigidas.
 
-### 5.2.Correção das Regras por tipo
+### 5.2.[Correção das Regras por tipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/_edit#32regras-por-tipo)
 
 |Inspeção|Correção|
 |:---|:---|
