@@ -18,7 +18,7 @@ O  storytelling pode ser definido como “arte de contar, desenvolver e adaptar 
 
 A equipe realizou dois storytelling por meio da transcrição de histórias, contadas por colegas dos integrantes do grupo. Durante a narração das histórias os integrantes do grupo faziam anotações que posteriormente foram utilizadas como base para transcrição.  
 
-# Storytelling 1 - Definindo rotas
+# ST 1 - Definindo rotas
 Um usuário que estava em viagem para uma entrevista de emprego em uma cidade onde ele não conhecia bem nenhum ponto de referência, e decidiu fazer o uso do moovit para auxiliá-lo nesta tarefa,  já que ele tinha certa familiaridade  com aplicativo, pois costumava usá-lo  cotidianamente para se deslocar de sua casa até a sua faculdade. Como ele não sabia as linhas de ônibus que passavam naquele local, nem onde eram os pontos de ônibus mais próximos, decidiu fazer uma busca na caixa e pesquisa inserindo o local que gostaria de chegar. Pelo fato dele não conhecer a cidade ele não sabia direito onde estava e decidiu usar como ponto de partida a sua localização atual que era obtida em tempo real quando o gps do seu celular estava ligado. 
 
  Enquanto o usuário definia o seu destino no aplicativo, percebeu que já estava quase na hora marcada para o início da entrevista  por isso ele configurou a busca  para exibir em ordem decrescente as rotas que chegariam mais rápido ao seu destino , e ainda com medo de se confundir em qual parda ele deveria descer ele optou por ser avisado quando chegasse a hora de descer do ônibus. 
@@ -34,7 +34,7 @@ Alguns dias após passar na entrevista de emprego o usuário deu início no trab
 |RF| O usuário deve ser avisado quando estiver na hora de descer do ônibus|Must|Story| 
 |RF|o app pode sugerir adicionar uma rota muito usada aos favoritos|Could|Story| 
 
-# Storytelling 2 - Interação de novo usuário com o sistema
+# ST 2 - Interação de novo usuário com o sistema
 
 Um certo dia, Bruno, de 22 anos, estudante, precisou fazer uma visita a seu amigo que morava distante de sua cidade. Ele que era familiarizado com tecnologias, decidiu utilizar algum aplicativo que o ajudasse nesta viagem, pois ele não conhecia a cidade do amigo, e por isso ele podia se perder. Ao pesquisar na biblioteca de aplicativos de seu smartphone, encontrou o aplicativo Moovit e decidiu fazer o download, pois a aplicação tinha uma boa avaliação dos usuários; era compatível com o seu dispositivo, devido a versão do sistema operacional do celular dele não ser a mais nova, podia não executar; era leve, e isso era importante pra ele, pois não tinha muito espaço para armazenamento; e o fato de ser gratuito. Ao abrir o app se deparou com uma interface agradável e bonita, e isso ja o fez ele ter uma boa impressão além do fato do aplicativo não exigir uma autenticação do usuário. Como não conhecia o destino para onde estava indo, decidiu colocar o endereço na caixa de pesquisa, que estava localizada no centro da tela, em vez de pesquisar por linhas ou pontos de ônibus.
 
