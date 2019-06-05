@@ -36,9 +36,16 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 3. Os modelos possuem atores interligados de forma clara?
 4. Os relacionamentos estão corretos em relação a notação?
 5. Cada especificação de uso contém um único fluxo principal?
-6. Cada especificação de uso contém fluxos alternativos e fluxo de exceção listados ?
+6. Cada especificação de uso contém fluxos alternativos
+7. Cada especificação possui fluxos de exceção listados ?
 
 ### 4. Inspeção
+
+|Casos de Uso|1|2|3|4|5|6|7|
+|:---|:---|:---|:---|:---|:---|:---|:---|
+|UC001 Pesquisar Linhas|✓|✓||✓|✓|✓|✓|
+|UC002 Pesquisar Estação|✓|✓||✓|✓|✓| |
+|UC003 Procurar Rotas|✓|✓||✓|✓|✓| |
 
 ### 5. Correção
 
