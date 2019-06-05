@@ -2,7 +2,8 @@
 |:---|:---|:---|:---|
 |04/06/2019|1.0|Criação da page|Mikhaelle Bueno|
 |04/06/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
-|04/06/2019|1.1|Correção de link|Gustavo Duarte Moreira|
+|05/06/2019|1.1|Correção de link|Gustavo Duarte Moreira|
+|05/06/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
 
 ***
 ##  Sumário
@@ -32,24 +33,75 @@ O material utilizado para inspeção serão os requisitos não funcionais levant
 Um dos integrantes do grupo realizará a inspeção por introspecção e outro será responsável pela correção.
 
 ### 3. Preparação
+Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
+### Perguntas objetivas:
 1. A especificação é um requisito não funcional do sistema?
-2. A importância descrita condiz com a importância real da funcionalidade ?
-3. A especificação tem uma descrição clara?
-4. É uma especificação de usabilidade?
-5. É uma especificação de confiabilidade?
-6. É uma especificação de desempenho?
-7. É uma especificação de designe?
+2. A especificação possui uma importância?
+3. A especificação possui rastro?
+
+### Perguntas subjetivas:
+
+As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corresponde a pior classificação
+
+1. A importância descrita condiz com a importância real da funcionalidade ?
+2. A especificação tem uma descrição clara?
 
 ### 4. Inspeção
 
-|Casos de Uso|1|2|3|4|5|6|7|
-|:---|:---|:---|:---|:---|:---|:---|:---|
-|||||||||
-|||||||||
-|||||||||
+|Avaliador|Versão|Rastreabilidade|
+|:---|:---|:---|
+||||
+
+### 4.1 Tabela de avaliação objetiva
+
+|Especificação Suplementar|[RU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#211-ru01)|[RU02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#212-ru02)|[RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03)|[RU04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#214-ru04)|[RC01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#311-rc01)|[RC02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#312-rc02)|[RD01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#411-rd01)|[RD02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#412-rd02)|[Suportabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-suportabilidade)|[Design](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-design)|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|A especificação é um requisito não funcional do sistema?
+|A especificação possui uma importância?
+|A especificação possui rastro?
+
+### 4.2 Tabela de avaliação subjetiva
+
+|Especificação Suplementar|[RU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#211-ru01)|[RU02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#212-ru02)|[RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03)|[RU04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#214-ru04)|[RC01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#311-rc01)|[RC02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#312-rc02)|[RD01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#411-rd01)|[RD02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#412-rd02)|[Suportabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-suportabilidade)|[Design](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-design)|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|A importância descrita condiz com a importância real da funcionalidade ?
+|A especificação tem uma descrição clara?
+
+#### 4.2 Critério de qualidade
+
+- Reprovação de 1 a 2 critérios - Qualidade Alta
+- Reprovação dentre 3 a 6 critérios - Qualidade Média
+- Reprovação em mais de 6 critérios - Qualidade Baixa
+
+|Casos de Uso| Qualidade Alta|Qualidade Média|Qualidade Baixa|
+|:---|:---|:---|:---|
+|[RU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#211-ru01)
+|[RU02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#212-ru02)
+|[RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03)
+|[RU04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#214-ru04)
+|[RC01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#311-rc01)
+|[RC02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#312-rc02)
+|[RD01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#411-rd01)
+|[RD02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#412-rd02)
+|[Suportabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-suportabilidade)
+|[Design](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-design)|
 
 ### 5. Correção
+A seguir foi feita as correções dos erros encontrados.
 
+### Avaliação Objetiva
+|Casos de Uso|1|2|3|
+|:---|:---|:---|:---|
+|[RU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#211-ru01)
+|[RU02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#212-ru02)
+|[RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03)
+|[RU04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#214-ru04)
+|[RC01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#311-rc01)
+|[RC02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#312-rc02)
+|[RD01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#411-rd01)
+|[RD02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#412-rd02)
+|[Suportabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-suportabilidade)
+|[Design](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-design)|
 ### 6. Acompanhamento
 
 ### 7. Referencias
