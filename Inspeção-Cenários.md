@@ -13,7 +13,15 @@
 
 3. [Preparação](#3-Preparação)
 
+3.1[Regras especificas](#3.1-Regras-especificas)
+
+3.2.[Regras gerais](#3.2-Regras-gerais)
+
 4. [Inspeção](#4-Inspeção)
+
+4.1.[Regras especificas](#4.1-Regras-especificas)
+
+4.2.[Regras gerais](#4.2-Regras-gerais)
 
 5. [Correção](#5-Correção)
 
@@ -37,6 +45,20 @@ Neste trabalho foi feita a inspeção dos cenários relacionados ao aplicativo m
 
 ### 3. Preparação
 
+### 3.1.Regras especificas
+
+1. O cenário contem um título?
+2. O cenário contem metas/objetivos?
+3. O cenário contem um contexto?
+4. O cenário possui atores?
+5. O cenário possui recursos?
+6. O cenário possui episódios?
+
+### 3.2.Regras gerais
+
+1. Os cenários estão linkados com o léxicos ?
+
+2. Os atores estão linkados com léxicos ?
 
 ### 4. Inspeção
 
@@ -49,12 +71,6 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 ### Checklist de inspeção dos léxicos:
 
 ### 4.1.Regras especificas
-1. O cenário contem um título?
-2. O cenário contem metas/objetivos?
-3. O cenário contem um contexto?
-4. O cenário possui atores?
-5. O cenário possui recursos?
-6. O cenário possui episódios?
 
 |Regras|Atende|Não atende|Motivo|
 |:---|:---|:---|:---|
@@ -66,9 +82,6 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |6||||
 
 ### 4.2.Regras gerais
-1. Os cenários estão linkados com o léxicos ?
-
-2. Os atores estão linkados com léxicos ?
 
 |Regras|Atende|Não atende|
 |:---|:---|:---|
