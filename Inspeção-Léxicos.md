@@ -133,7 +133,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |--|--|--|
 ||||
 
-### 5.1.[Correção das Regras Gerais](#3.1-Regras-gerais)
+### 5.1.Correção das Regras Gerais
 |Inspeção|Correção|
 |:---|:---|
 |1||
@@ -145,7 +145,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 
 * Na coluna de correção contem os links para as versões corrigidas.
 
-### 5.2.[Correção das Regras por tipo](#3.2-Regras-por-tipo)
+### 5.2.Correção das Regras por tipo
 
 |Inspeção|Correção|
 |:---|:---|
