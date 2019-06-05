@@ -74,7 +74,7 @@
 |Arthur Rodrigues|1.0|[ST 2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|
 
 |Questão|Impacto|Se aplica|Observações|
-|--|--|--|--|
+|:--:|--|--|--|
 |[1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Alto|Sim||
 |[2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
 |[3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-ins3pe%C3%A7%C3%A3o)||||
