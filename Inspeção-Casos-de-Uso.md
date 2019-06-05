@@ -116,6 +116,39 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ### 5. Correção
 
+A seguir foi feita as correções dos erros encontrados.
+
+### Avaliação Objetiva
+|Casos de Uso|1|2|3|4|5|6|7|8|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|[UC001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)
+|[UC002 ](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Esta%C3%A7%C3%A3o)
+|[UC003](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC003-Encontrar-Rotas)
+|[UC004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)
+|[UC005](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005-Gerenciar-Viagens-Favoritas)
+|[UC006](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas)
+|[UC007](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009)
+|[UC008](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Mover-Mapa-Ao-Redor)
+|[UC009](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Acompanhar-Viagem)
+|[UC010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Escolher-No-Mapa)
+|[UC011](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem)
+|[UC012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha)
+|[UC013](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC013-Consultar-grade-horaria)|
+|[UC014](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC014-Reportar-dados-incorretos)|
+|[UC015](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Visualizar-perfil)
+|[UC016](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Visualizar-Notifica%C3%A7%C3%B5es)
+|[UC017](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Baixar-Mapas-Offline)
+|[UC018](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Configurar-Aplica%C3%A7%C3%A3o)
+|[UC019](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)
+|[UC020](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC022-Trocar-De-Avatar)
+|[UC021](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--Pesquisar-Alertas---WEB)
+|[UC022](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--Pesquisar-Linhas---WEB)
+|[UC023](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC025--Pesquisar-Percursos---WEB)
+|[UC024](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC026--acessar-perfil)
+|[UC025](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC027--convidar-amigos)
+
+
+
 ### 6. Acompanhamento
 
 ### 7. Referencias
