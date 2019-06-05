@@ -28,10 +28,14 @@
 
 ### 2. Visão Geral
 Apresentação, o grupo recebe instruções essenciais sobre o material a ser inspecionado, especialmente sobre o que deve ser inspecionado
-Neste trabalho foi feita a inspeção dos léxicos relacionados ao aplicativo moovit, da seguinte forma:
-- Inspeção dos termos;
-- Inspeção das noções;
-- Inspeção dos impactos;
+Neste trabalho foi feita a inspeção dos cenários relacionados ao aplicativo moovit, da seguinte forma:
+- Inspeção dos título;
+- Inspeção das metas/objetivos;
+- Inspeção dos contexto;
+- Inspeção dos atores;
+- Inspeção dos recursos;
+- Inspeção das exceções;
+- Inspeção dos episódios;
 
 ### 3. Preparação
 
@@ -41,14 +45,13 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ### Checklist de inspeção dos léxicos:
 
-### 4.1.Regras gerais
-
+### 4.1.Regras especificas
 1. O cenário contem um título?
-2.  O cenário contem metas/objetivos?
-3.  O cenário contem um contexto?
-4.  O cenário possui atores?
-5.  O cenário possui recursos?
-6.  O cenário possui episódios?
+2. O cenário contem metas/objetivos?
+3. O cenário contem um contexto?
+4. O cenário possui atores?
+5. O cenário possui recursos?
+6. O cenário possui episódios?
 
 |Regras|Atende|Não atende|Motivo|
 |:---|:---|:---|:---|
@@ -61,16 +64,15 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ***
 
-### 4.2.Regras por tipo
+### 4.2.Regras gerais
+1. Os cenários estão linkados com o léxicos ?
+
+2. Os atores estão linkados com léxicos ?
 
 |Regras|Atende|Não atende|
 |:---|:---|:---|
 |1|||
 |2|||
-|3|||
-|4|||
-|5|||
-|6|||
 
 ### 5. Correção
 
