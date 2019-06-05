@@ -24,28 +24,28 @@
 
 ### 1. Planejamento
 
-O material utilizado para inspeção serão as funcionalidades levantadas nos [casos de uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Casos-de-Uso) por um dos integrantes do grupo utilizando o método de introspecção para procurar possíveis defeitos na modelagem. Os modelos terão que passar por uma avaliação que deverá atender a alguns critérios em formato de perguntas, também será julgada a qualidade de cada modelo.
+O material utilizado para inspeção serão os requisitos não funcionais levantados na [especificação suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Especificação-Suplementar) por um dos integrantes do grupo utilizando o método de introspecção para procurar possíveis defeitos na modelagem. Os modelos terão que passar por uma avaliação que deverá atender a alguns critérios em formato de perguntas, também será julgada a qualidade de cada modelo.
 
 ### 2. Visão Geral
 
-Um dos integrantes do grupo realizará a inspeção por introspecção e outro será responsável pelo review.
+Um dos integrantes do grupo realizará a inspeção por introspecção e outro será responsável pela correção.
 
 ### 3. Preparação
-1. Os casos de uso provem algum resultado observável e de valor para os atores ou outros interessados do sistema?
-2. A notação do caso de uso corresponde a notação de elipse com verbos no infinitivo para ações ?
-3. Os modelos possuem atores interligados de forma clara?
-4. Os relacionamentos estão corretos em relação a notação?
-5. Cada especificação de uso contém um único fluxo principal?
-6. Cada especificação de uso contém fluxos alternativos
-7. Cada especificação possui fluxos de exceção listados ?
+1. A especificação é um requisito não funcional do sistema?
+2. A importância descrita condiz com a importância real da funcionalidade ?
+3. A especificação tem uma descrição clara?
+4. É uma especificação de usabilidade?
+5. É uma especificação de confiabilidade?
+6. É uma especificação de desempenho?
+7. É uma especificação de designe?
 
 ### 4. Inspeção
 
 |Casos de Uso|1|2|3|4|5|6|7|
 |:---|:---|:---|:---|:---|:---|:---|:---|
-|[UC001 Pesquisar Linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)|✓|✓||✓|✓|✓|✓|
-|[UC002 Pesquisar Estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação)|✓|✓||✓|✓|✓| |
-|[UC003 Procurar Rotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC003-Encontrar-Rotas)|✓|✓||✓|✓|✓| |
+|||||||||
+|||||||||
+|||||||||
 
 ### 5. Correção
 
