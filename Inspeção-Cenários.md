@@ -75,6 +75,22 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |2|||
 
 ### 5. Correção
+### 5.1.Correção da Regras Especificas
+|Inspeção|Correção|
+|:---|:---|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+|6|||
+
+### 5.2.Correção das Regras Gerais
+|Inspeção|Correção|
+|:---|:---|
+|1|||
+|2|||
+
 
 ### 6. Acompanhamento
 
