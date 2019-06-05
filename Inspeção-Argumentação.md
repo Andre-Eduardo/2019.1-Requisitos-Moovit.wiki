@@ -30,6 +30,21 @@
 
 ### 4. Inspeção
 
+ **Check List**
+
+|-|Questões|Impacto|
+|--|--|--|
+|1|Os Argumentos são relevantes?|Alto|
+|2|Existem conflitos?|Alto|
+|3|Os conflitos são solucionados?|Alto|
+|4|Existem inferências?|Alto|
+|5|Existem preferências?|Alto|
+|6|O modelo está bem construído?|Alto|
+|7|Existe Rastreabilidade?|Médio|
+|8|Existe Versionamento?|Médio|
+|9|||
+|10|||
+
 ### 5. Correção
 
 
