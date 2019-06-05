@@ -20,29 +20,31 @@
 ***
 
 ### 1. Introdução
+A análise atua na verificação e validação de fatos dentro da Engenharia de Requisitos. Verificação é uma análise de modelos cuja uma tarefa é avaliado por uma pessoas ou por um softwares. Tem como objetivo assegurar que o sistema produzido atenda às especificações estabelecidas.
 
 ### 2. Metodologia
-
+Em uma equipe de 8 membros, foram divididos 2 tópicos para cada integrantes verificar e inspecionar, englobando todos os módulos já estudados na disciplina. Cada integrante desenvolveu sua própria checklist,entretanto, o mesmo foi disponibilizado para toda a equipe de forma a coletar diversas opiniões e pontos de vista.
 
 ### 3. Verificação
-
-* Verificação - Inspeção RichPicture(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Argumentação(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Questionários(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Storytelling(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Entrevistas(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Introspecção(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Brainsortorming(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Cenários(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Léxicos(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Casos de Uso(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Especificação Suplementar(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Sprint Backlog(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção Product Backlog(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção NFR(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* Verificação - Inspeção i*(https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+Segue abaixo a verificação dos módulos:
+* [Inspeção RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Entrevistas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Brainsortorming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção NFR](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção i*](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
 
 ### 4. Conclusão
+Após a verificação e inspeção, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
 
 ### 5. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
