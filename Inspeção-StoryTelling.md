@@ -36,7 +36,7 @@
 |1|Possui uma persona?|Alto|
 |2|A história está documentada?|Alto|
 |3|O título está em conformidade com a história?|Médio|
-|4|Contém narração (áudio)|Médio|
+|4|Contém narração (áudio)?|Médio|
 |5|Foi utilizada a técnica de priorização de requisitos?|Alto|
 |6|Foi empregada técnicas de contagem de história?|Médio|
 |7|Possui Rastreabilidade?|Médio|
