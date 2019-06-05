@@ -75,7 +75,7 @@
 
 |Questão|Impacto|Se aplica|Observações|
 |--|--|--|--|
-|1|Alto|Não|Não foi definida uma persona|
+|1|Alto|Sim||
 |2||||
 |3||||
 |4||||
