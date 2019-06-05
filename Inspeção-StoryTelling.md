@@ -29,6 +29,20 @@
 ### 3. Preparação
 
 ### 4. Inspeção
+**Check List**
+
+|-|Questões|Impacto|
+|--|--|--|
+|1|Possui uma persona?|Alta|
+|2|A história está documentada?|Alta|
+|3|O título está em conformidade com a história?|Médio|
+|4|Contém narração (áudio)|Médio|
+|5|Foi utilizada a técnica de priorização de requisitos?|Alta|
+|6|Foi empregada técnicas de contagem de história?|Médio|
+|7|Possui Rastreabilidade?|Médio|
+|8|Possui Versionamento?|Médio|
+|9|A história foi validada por outros integrantes?|Alta|
+|10|A história tem uma linguagem cotidiana?|Médio|
 
 ### 5. Correção
 
