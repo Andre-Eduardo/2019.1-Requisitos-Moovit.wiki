@@ -37,6 +37,7 @@ Neste trabalho foi feita a inspeção dos cenários relacionados ao aplicativo m
 
 ### 3. Preparação
 
+
 ### 4. Inspeção
 
 Foram realizadas, a partir da verificação e análise feita de acordo com o checklist descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no checklist.
