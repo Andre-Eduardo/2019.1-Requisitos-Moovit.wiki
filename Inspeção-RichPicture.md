@@ -30,6 +30,22 @@
 
 ### 4. Inspeção
 
+ **CheckList**
+
+|-|Questões|Impacto|
+|--|--|--|
+|1|Existe padronização dos símbolos?|Baixo|
+|2|Fica claro qual é o foco principal?|Alto|
+|3|O Fluxo está bem organizado?|Alto|
+|4|Os símbolos estão coerentes com as operações?|Alto|
+|5|O desenho é de facil entendimento?|Alto|
+|6|Possui Rastreabilidade?|Médio|
+|7|Possui Versionamento?|Médio|
+|8|||
+|9|||
+|10|||
+
+
 ### 5. Correção
 
 
