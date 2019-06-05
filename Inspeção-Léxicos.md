@@ -104,7 +104,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 ### Checklist de inspeção dos léxicos:
 
 
-### 4.1.[Regras gerais](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/_edit#31regras-gerais)
+### 4.1.[Regras gerais](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/#31regras-gerais)
 |Regras|Atende|Não atende|
 |:---|:---|:---|
 |1|||
@@ -116,7 +116,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ***
 
-### 4.2.[Regras por tipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/_edit#32regras-por-tipo)
+### 4.2.[Regras por tipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/#32regras-por-tipo)
 |Regras|Atende|Não atende|
 |:---|:---|:---|
 |1|||
@@ -133,7 +133,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |--|--|--|
 ||||
 
-### 5.1.[Correção das Regras Gerais]((https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/_edit#31regras-gerais))
+### 5.1.[Correção das Regras Gerais](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos#31regras-gerais)
 |Inspeção|Correção|
 |:---|:---|
 |1||
