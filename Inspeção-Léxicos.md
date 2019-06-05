@@ -23,6 +23,7 @@
 ***
 
 ### 1. Planejamento
+ Nessa atividade, o grupo visa envolver inspetores com objetivo de identificar defeitos. Assim, as inspeções serão usadas para rever, corrigir e refatorar os documentos de modelagem inicial de requisitos produzidos durante o semestre na disciplina de Requisitos.
 
 ### 2. Visão Geral
 
