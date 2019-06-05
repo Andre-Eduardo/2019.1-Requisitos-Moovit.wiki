@@ -30,3 +30,6 @@
 ### Modelagem Intencional
 * [NFR Softgoal](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal)
 * [IStar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
+
+###Módulo IV - Análise
+* [Verificação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Verificação)
