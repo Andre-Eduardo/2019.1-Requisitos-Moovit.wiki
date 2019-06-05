@@ -15,7 +15,7 @@
 
 3.1. [Regras gerais](#3.1-Regras-gerais)
 
-3.2. [Regras por tipo](#3.1-Regras-por-tipo)
+3.2. [Regras por tipo](#3.2-Regras-por-tipo)
 
 4. [Inspeção](#4-Inspeção)
 
@@ -133,7 +133,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |--|--|--|
 ||||
 
-### 5.1.[Correção das Regras Gerais](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos#31regras-gerais)
+### 5.1.[Correção das Regras Gerais](#3.1-Regras-gerais)
 |Inspeção|Correção|
 |:---|:---|
 |1||
@@ -145,7 +145,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 
 * Na coluna de correção contem os links para as versões corrigidas.
 
-### 5.2.[Correção das Regras por tipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/#32regras-por-tipo)
+### 5.2.[Correção das Regras por tipo](#3.2-Regras-por-tipo)
 
 |Inspeção|Correção|
 |:---|:---|
