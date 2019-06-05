@@ -21,9 +21,7 @@
 
 5. [Correção](#5-Correção)
 
-6. [Acompanhamento](#5-Acompanhamento)
-
-7. [Referencias](#6-referencias)
+6. [Referencias](#6-referencias)
 
 ***
 
@@ -41,6 +39,10 @@ Neste trabalho foi feita a inspeção dos léxicos relacionados ao aplicativo mo
 
 ### 4. Inspeção
 Foram realizadas, a partir da verificação e análise feita de acordo com o checklist descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no checklist.
+
+|Avaliador|Versão|Rastreabilidade|
+|--|--|--|
+||||
 
 ### Checklist de inspeção dos léxicos:
 
@@ -114,12 +116,38 @@ na noção:
 |6|||
 
 ### 5. Correção
+A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspeção. A equipe de inspeção é responsável por assegurar que todos os defeitos encontrados estejam corrigidos.
 
+|Responsável pela correção|Versão|Rastreabilidade|
+|--|--|--|
+||||
 
-### 6. Acompanhamento
+### 5.1.Correção da Regras Gerais
+|Inspeção|Correção|
+|:---|:---|
+|1||
+|2||
+|3||
+|4||
+|5||
+|6||
 
+* Na coluna de correção contem os links para as versões corrigidas.
 
-### 7. Referencias
+### 5.2.Correção das Regras por tipo
+
+|Inspeção|Correção|
+|:---|:---|
+|1||
+|2||
+|3||
+|4||
+|5||
+|6||
+
+* Na coluna de correção contem os links para as versões corrigidas.
+
+### 6. Referencias
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
 2. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 010. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
