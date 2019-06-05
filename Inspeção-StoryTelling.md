@@ -33,16 +33,58 @@
 
 |-|Questões|Impacto|
 |--|--|--|
-|1|Possui uma persona?|Alta|
-|2|A história está documentada?|Alta|
+|1|Possui uma persona?|Alto|
+|2|A história está documentada?|Alto|
 |3|O título está em conformidade com a história?|Médio|
 |4|Contém narração (áudio)|Médio|
-|5|Foi utilizada a técnica de priorização de requisitos?|Alta|
+|5|Foi utilizada a técnica de priorização de requisitos?|Alto|
 |6|Foi empregada técnicas de contagem de história?|Médio|
 |7|Possui Rastreabilidade?|Médio|
 |8|Possui Versionamento?|Médio|
-|9|A história foi validada por outros integrantes?|Alta|
+|9|A história foi validada por outros integrantes?|Alto|
 |10|A história tem uma linguagem cotidiana?|Médio|
+
+<br><br>
+
+**ST1 - Definindo Rotas**
+
+|Avaliador|Versão|Rastreabilidade|
+|--|--|--|
+|Arthur Rodrigues|1.0|[ST 1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas)|
+
+|Questão|Impacto|Se aplica|Observações|
+|--|--|--|--|
+|1|Alto|Não|Não foi definida uma persona|
+|2||||
+|3||||
+|4||||
+|5||||
+|6||||
+|7||||
+|8||||
+|9||||
+|10||||
+
+<br><br>
+
+**ST2 - Interação de novo usuário com o sistema**
+
+|Avaliador|Versão|Rastreabilidade|
+|--|--|--|
+|Arthur Rodrigues|1.0|[ST 2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|
+
+|Questão|Impacto|Se aplica|Observações|
+|--|--|--|--|
+|1|Alto|Não|Não foi definida uma persona|
+|2||||
+|3||||
+|4||||
+|5||||
+|6||||
+|7||||
+|8||||
+|9||||
+|10||||
 
 ### 5. Correção
 
