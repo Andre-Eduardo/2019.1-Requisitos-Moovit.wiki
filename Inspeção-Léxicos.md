@@ -105,14 +105,16 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 
 ### 4.1.[Regras gerais](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/#31regras-gerais)
-|Regras|Atende|Não atende|
-|:---|:---|:---|
-|1|||
-|2|||
-|3|||
-|4|||
-|5|||
-
+|Regras|1|2|3|4|5|
+|:---|:---|:---|:---|:---|:---|
+|L01||||||
+|L02||||||
+|l03||||||
+|L04||||||
+|L05||||||
+|L05|||||||
+|L05||||||
+|L05||||||
 
 ***
 
