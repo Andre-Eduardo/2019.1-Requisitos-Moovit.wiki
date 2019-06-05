@@ -17,9 +17,7 @@
 
 5. [Correção](#5-Correção)
 
-6. [Acompanhamento](#5-Acompanhamento)
-
-7. [Referencias](#6-referencias)
+6. [Referencias](#6-referencias)
 
 ***
 
@@ -62,8 +60,6 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |5||||
 |6||||
 
-***
-
 ### 4.2.Regras gerais
 1. Os cenários estão linkados com o léxicos ?
 
@@ -74,7 +70,14 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |1|||
 |2|||
 
+
+***
+
+
 ### 5. Correção
+
+A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspeção. A equipe de inspeção é responsável por assegurar que todos os defeitos encontrados estejam corrigidos.
+
 ### 5.1.Correção da Regras Especificas
 |Inspeção|Correção|
 |:---|:---|
@@ -85,16 +88,17 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |5|||
 |6|||
 
+* Na coluna de correção contem os links para as versões corrigidas.
+
 ### 5.2.Correção das Regras Gerais
 |Inspeção|Correção|
 |:---|:---|
 |1|||
 |2|||
 
+* Na coluna de correção contem os links para as versões corrigidas.
 
-### 6. Acompanhamento
-
-### 7. Referencias
+### 6. Referencias
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
 2. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 010. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
