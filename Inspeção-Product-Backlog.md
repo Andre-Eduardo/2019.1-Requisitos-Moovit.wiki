@@ -25,13 +25,30 @@
 ### 2. Metodologia
 
 
-### 3. Verificação
+### 3. Inspeção
+**Lista de critérios**
 
+**1.** As histórias possuem critérios de aceitação bem definidos?
 
+**2.** As histórias foram priorizadas de acordo de com o Moscow?
 
-### 4. Conclusão
+**3.** A história é separada por tema?
 
+**4.** A história é pontuada de acordo com a sequência de Fibonacci?
+### 4. Tabela de Inspeção
 
+|Backlog|01|02|03|04|05|06|07|08|09|10|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|EP01||
+|EP02||
+|EP03||
+|EP04||
+|EP05||
+|EP06||
+|EP07||
+|EP08||
+|EP09||
+|EP010||
 ### 5. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
