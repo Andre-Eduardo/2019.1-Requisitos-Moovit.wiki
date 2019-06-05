@@ -53,17 +53,17 @@
 |Arthur Rodrigues|1.0|[ST 1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas)|
 
 |Questão|Impacto|Se aplica|Observações|
-|--|--|--|--|
-|1|Alto|Não|Não foi definida uma persona|
-|2||||
-|3||||
-|4||||
-|5||||
-|6||||
-|7||||
-|8||||
-|9||||
-|10||||
+|:--:|--|--|--|
+|[1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Alto|Não|Não foi definida uma persona|
+|[2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-ins3pe%C3%A7%C3%A3o)||||
+|[4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[6](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[7](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[8](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[9](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
 
 <br><br>
 
@@ -75,16 +75,16 @@
 
 |Questão|Impacto|Se aplica|Observações|
 |--|--|--|--|
-|1|Alto|Sim||
-|2||||
-|3||||
-|4||||
-|5||||
-|6||||
-|7||||
-|8||||
-|9||||
-|10||||
+|[1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Alto|Sim||
+|[2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-ins3pe%C3%A7%C3%A3o)||||
+|[4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[6](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[7](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[8](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[9](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
+|[10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)||||
 
 ### 5. Correção
 
