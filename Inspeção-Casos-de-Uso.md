@@ -54,8 +54,6 @@ As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corr
 
 ### 4. Inspeção
 
-Foram realizadas, a partir da verificação e análise feita de acordo com o checklist descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no checklist.
-
 |Avaliador|Versão|Rastreabilidade|
 |:---|:---|:---|
 ||||
