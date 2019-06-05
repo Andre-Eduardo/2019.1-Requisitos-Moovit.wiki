@@ -43,9 +43,9 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 
 |Casos de Uso|1|2|3|4|5|6|7|
 |:---|:---|:---|:---|:---|:---|:---|:---|
-|(UC001 Pesquisar Linhas)[https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas]|✓|✓||✓|✓|✓|✓|
-|(UC002 Pesquisar Estação)[https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação]|✓|✓||✓|✓|✓| |
-|(UC003 Procurar Rotas)[https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC003-Encontrar-Rotas]|✓|✓||✓|✓|✓| |
+|[UC001 Pesquisar Linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)|✓|✓||✓|✓|✓|✓|
+|[UC002 Pesquisar Estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação)|✓|✓||✓|✓|✓| |
+|[UC003 Procurar Rotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC003-Encontrar-Rotas)|✓|✓||✓|✓|✓| |
 
 ### 5. Correção
 
