@@ -25,7 +25,7 @@
 ### 2. Metodologia
 
 
-### 3. Verificação
+### 3. Inspeção
 
 
 
