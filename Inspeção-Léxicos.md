@@ -29,8 +29,6 @@
 ### 1. Planejamento
  Nessa atividade, o grupo visa envolver inspetores com objetivo de identificar defeitos. Assim, as inspeções serão usadas para rever, corrigir e refatorar os documentos de modelagem inicial (léxicos) de requisitos produzidos durante o semestre na disciplina de Requisitos.
 
-***
-
 ### 2. Visão Geral
 Apresentação, o grupo recebe instruções essenciais sobre o material a ser inspecionado, especialmente sobre o que deve ser inspecionado
 Neste trabalho foi feita a inspeção dos léxicos relacionados ao aplicativo moovit, da seguinte forma:
@@ -38,11 +36,7 @@ Neste trabalho foi feita a inspeção dos léxicos relacionados ao aplicativo mo
 - Inspeção das noções;
 - Inspeção dos impactos;
 
-***
-
 ### 3. Preparação
-
-***
 
 ### 4. Inspeção
 Foram realizadas, a partir da verificação e análise feita de acordo com o checklist descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no checklist.
@@ -61,13 +55,14 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 5. A noção possui uma definição similar a de um dicionario?
 
-|Lexicos|1|2|3|4|5|6|7|
-|:---|:---|:---|:---|:---|:---|:---|:---|
-|1||||||||
-|2||||||||
-|||||||||
-|||||||||
-|||||||||
+|Regras|Atende|Não atende|
+|:---|:---|:---|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+
 
 ***
 
@@ -108,15 +103,20 @@ na noção:
 
 * identificação de outras ações que podem ocorrer a partir do estado que se descreve;
 
-***
+|Regras|Atende|Não atende|
+|:---|:---|:---|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+|6|||
 
 ### 5. Correção
 
-***
 
 ### 6. Acompanhamento
 
-***
 
 ### 7. Referencias
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
