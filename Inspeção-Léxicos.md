@@ -158,8 +158,8 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |L49||||||
 |L50||||||
 |L51||||||
-|L51||||||
-|L51||||||
+|L52||||||
+|L53||||||
 ***
 
 ### 4.2.[Regras por tipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/#32regras-por-tipo)
