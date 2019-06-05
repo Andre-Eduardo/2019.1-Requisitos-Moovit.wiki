@@ -112,10 +112,13 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |l03||||||
 |L04||||||
 |L05||||||
-|L05|||||||
-|L05||||||
-|L05||||||
-
+|L06|||||||
+|L07||||||
+|L08||||||
+|L||||||
+|L||||||
+|L||||||
+|L||||||
 ***
 
 ### 4.2.[Regras por tipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/#32regras-por-tipo)
