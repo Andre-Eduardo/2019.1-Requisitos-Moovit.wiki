@@ -31,12 +31,12 @@ O material utilizado para inspeção serão as funcionalidades levantadas nos [c
 Um dos integrantes do grupo realizará a inspeção por introspecção e outro será responsável pelo review.
 
 ### 3. Preparação
-- Os casos de uso provem algum resultado observável e de valor para os atores ou outros interessados do sistema?
-- A notação do caso de uso corresponde a notação de elipse com verbos no infinitivo para ações ?
-- Os modelos possuem atores interligados de forma clara?
-- Os relacionamentos estão corretos em relação a notação?
-- Cada especificação de uso contém um único fluxo principal?
-- Cada especificação de uso contém fluxos alternativos e fluxo de exceção listados ?
+1. Os casos de uso provem algum resultado observável e de valor para os atores ou outros interessados do sistema?
+2. A notação do caso de uso corresponde a notação de elipse com verbos no infinitivo para ações ?
+3. Os modelos possuem atores interligados de forma clara?
+4. Os relacionamentos estão corretos em relação a notação?
+5. Cada especificação de uso contém um único fluxo principal?
+6. Cada especificação de uso contém fluxos alternativos e fluxo de exceção listados ?
 
 ### 4. Inspeção
 
