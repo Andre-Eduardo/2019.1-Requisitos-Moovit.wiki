@@ -92,7 +92,7 @@ na noção:
 
 * ações que podem ser aplicados ao seu objeto;
 
-5. O sujeito, quando classificado como estado, deve possui descrioto em sua noção:
+5. O sujeito, quando classificado como estado, deve possui descrito em sua noção:
 
 * o que significa;
 
