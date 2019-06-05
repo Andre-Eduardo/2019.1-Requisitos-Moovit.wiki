@@ -39,16 +39,16 @@
 
 |Backlog|01|02|03|04|05|06|07|08|09|10|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|EP01||
-|EP02||
-|EP03||
-|EP04||
-|EP05||
-|EP06||
-|EP07||
-|EP08||
-|EP09||
-|EP010||
+|P01||
+|P02||
+|P03||
+|P04||
+|P05||
+|P06||
+|P07||
+|P08||
+|P09||
+|P010||
 ### 5. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
