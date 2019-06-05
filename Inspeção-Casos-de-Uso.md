@@ -24,9 +24,15 @@
 
 ### 1. Planejamento
 
+O material utilizado para inspeção serão as funcionalidades levantadas nos [casos de uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Casos-de-Uso) por um dos integrantes do grupo utilizando o método de introspecção para procurar possíveis defeitos na modelagem. Os modelos terão que passar por uma avaliação que deverá atender a alguns critérios em formato de perguntas, também será julgada a qualidade de cada modelo.
+
 ### 2. Visão Geral
 
+Um dos integrantes do grupo realizará a inspeção por introspecção e outro será responsável pelo review.
+
 ### 3. Preparação
+
+
 
 ### 4. Inspeção
 
