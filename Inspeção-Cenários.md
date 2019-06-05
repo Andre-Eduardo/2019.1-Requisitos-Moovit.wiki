@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |04/06/2019|1.0|Criação da page|Fabiana Ribas|
 |04/06/2019|1.1|Adição de conteúdo|Fabiana Ribas|
+|05/06/2019|1.1|Adição do checklist|Fabiana Ribas|
 
 ***
 ##  Sumário
@@ -26,10 +27,50 @@
  Nessa atividade, o grupo visa envolver inspetores com objetivo de identificar defeitos. Assim, as inspeções serão usadas para rever, corrigir e refatorar os documentos de modelagem inicial (cenários) de requisitos produzidos durante o semestre na disciplina de Requisitos.
 
 ### 2. Visão Geral
+Apresentação, o grupo recebe instruções essenciais sobre o material a ser inspecionado, especialmente sobre o que deve ser inspecionado
+Neste trabalho foi feita a inspeção dos léxicos relacionados ao aplicativo moovit, da seguinte forma:
+- Inspeção dos termos;
+- Inspeção das noções;
+- Inspeção dos impactos;
 
 ### 3. Preparação
 
 ### 4. Inspeção
+
+Foram realizadas, a partir da verificação e análise feita de acordo com o checklist descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no checklist.
+
+### Checklist de inspeção dos léxicos:
+
+### 4.1.Regras gerais
+
+1. O cenário contem um título?
+2.  O cenário contem metas/objetivos?
+3.  O cenário contem um contexto?
+4.  O cenário possui atores?
+5.  O cenário possui recursos?
+6.  O cenário possui episódios?
+
+|Regras|Atende|Não atende|Motivo|
+|:---|:---|:---|:---|
+|1||||
+|2||||
+|3||||
+|4||||
+|5||||
+|6||||
+
+***
+
+### 4.2.Regras por tipo
+
+|Regras|Atende|Não atende|
+|:---|:---|:---|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+|6|||
 
 ### 5. Correção
 
