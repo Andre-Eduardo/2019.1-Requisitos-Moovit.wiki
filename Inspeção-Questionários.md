@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |06/06/2019|1.0|Criação da page|Matheus Toscano|
-|06/06/2019|1.1|Adição de conteúdo|Mikhaelle Bueno|
+|06/06/2019|1.1|Adição de conteúdo|Matheus Toscano|
 ***
 ##  Sumário
 
