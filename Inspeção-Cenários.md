@@ -30,10 +30,10 @@
 ***
 
 ### 1. Planejamento
- Nessa atividade, o grupo visa envolver inspetores com objetivo de identificar defeitos. Assim, as inspeções serão usadas para rever, corrigir e refatorar os documentos de modelagem inicial (cenários) de requisitos produzidos durante o semestre na disciplina de Requisitos.
+
+Foi acordado nessa etapa que o grupo irá avaliar todos os módulos já feitos, dessa forma garantindo a revisão de todos os artefatos. Após a divisão, cada integrante ficou responsável por fazer uma check list de inspeção para os artefatos de sua escolha. Houve uma rodada de preparação para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list.  Para o preenchimento das tabelas, outro integrante, diferente do que criou a check list, será responsável pela inspeção. Assim, as inspeções serão usadas para rever, corrigir e refatorar os documentos de requisitos produzidos durante o semestre na disciplina de Requisitos.
 
 ### 2. Visão Geral
-Apresentação, o grupo recebe instruções essenciais sobre o material a ser inspecionado, especialmente sobre o que deve ser inspecionado
 Neste trabalho foi feita a inspeção dos cenários relacionados ao aplicativo moovit, da seguinte forma:
 - Inspeção dos título;
 - Inspeção das metas/objetivos;
@@ -53,12 +53,17 @@ Neste trabalho foi feita a inspeção dos cenários relacionados ao aplicativo m
 4. O cenário possui atores?
 5. O cenário possui recursos?
 6. O cenário possui episódios?
+7. Os cenários estão linkados com o léxicos ?
+8. Os atores estão linkados com léxicos ?
 
-### 3.2.Regras gerais
+Para a tabela de Regras especificas, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.
 
-1. Os cenários estão linkados com o léxicos ?
+### 3.2.Qualidade exigida
 
-2. Os atores estão linkados com léxicos ?
+1. O cenário contem um título que seja consistente com os episódios?
+2. O cenário contem metas/objetivos claros?
+3. O cenário possui atores que são citados nos episódios?
+4. O cenário possui episódios bem descritos?
 
 ### 4. Inspeção
 
@@ -79,6 +84,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |3||||
 |4||||
 |5||||
+|6||||
 |6||||
 
 ### 4.2.Regras gerais
