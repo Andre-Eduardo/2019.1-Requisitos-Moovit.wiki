@@ -36,7 +36,7 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 **Lista de critérios**
 
-**1.** As histórias possuem critérios de aceitação bem definidos?
+**1.** As histórias possuem mais de um critério de aceitação?
 
 **2.** As histórias foram priorizadas de acordo de com o Moscow?
 
@@ -51,6 +51,9 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 **7.** As historias estão estruturadas da forma adequada ao padrão? Ex: Ator, Desejo, Para que possa.
 
 **8.** A historias mantem um mesmo padrão de escrita?
+
+**9.** A Historia pertence a algum épico? 
+
 ### 4. Inspeção
 
 |Avaliador|Versão|Rastreabilidade|
@@ -59,8 +62,8 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 ### 4. Tabela de Inspeção
 
-|Product Backlog|01|02|03|04|05|06|07|08|09|10|
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|Product Backlog|01|02|03|04|05|06|07|08|09|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |US01||
 |US02||
 |US03||
@@ -156,8 +159,8 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 A seguir foi feita as correções dos erros encontrados.
 
-|Product Backlog|1|2|3|4|5|6|7|8|
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|Product Backlog|1|2|3|4|5|6|7|8|9
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |US01||
 |US02||
 |US03||
