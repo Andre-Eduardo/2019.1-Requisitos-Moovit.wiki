@@ -61,16 +61,10 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 |Product Backlog|01|02|03|04|05|06|07|08|09|10|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|P01||
-|P02||
-|P03||
-|P04||
-|P05||
-|P06||
-|P07||
-|P08||
-|P09||
-|P010||
+|US01||
+|US01||
+|US01||
+
 #### 4.2 Critério de qualidade
 
 - Reprovação de 1 a 2 critérios - Qualidade Alta
