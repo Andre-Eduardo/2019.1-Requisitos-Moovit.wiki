@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |04/06/2019|1.0|Criação da page|Fabiana Ribas|
 |04/06/2019|1.1|Adição de conteúdo|Fabiana Ribas|
-|05/06/2019|1.1|Adição do checklist|Fabiana Ribas|
+|05/06/2019|1.2|Adição do check list|Fabiana Ribas|
 
 ***
 ##  Sumário
@@ -44,6 +44,7 @@ Neste trabalho foi feita a inspeção dos cenários relacionados ao aplicativo m
 - Inspeção dos episódios;
 
 ### 3. Preparação
+Está rodada consistiu na preparação da equipe para a leitura e entendimento dos critérios e o preenchimento do check list. Foi necessário realizar a preparação da para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list/critérios.
 
 ### 3.1.Regras especificas
 
