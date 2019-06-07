@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|André Eduardo|
-
+|06/06/2019|1.1|Correções da estrutura |André Eduardo|
 
 ***
 
@@ -26,7 +26,14 @@
 
 Para Inspeção do backlog do produto, será feita uma analise Baseada em Checklist, onde será verificado se o mesmo atende aos critérios ou apresenta algum tipo de inconsistência.
 
-### 3. Inspeção
+### 3. Visão Geral
+
+Um dos integrantes do grupo realizará a inspeção por introspecção e outro será responsável pelo review.
+
+### 3. Preparação
+
+Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
+
 **Lista de critérios**
 
 **1.** As histórias possuem critérios de aceitação bem definidos?
@@ -44,9 +51,15 @@ Para Inspeção do backlog do produto, será feita uma analise Baseada em Checkl
 **7.** As historias estão estruturadas da forma adequada ao padrão? Ex: Ator, Desejo, Para que possa.
 
 **8.** A historias mantem um mesmo padrão de escrita?
+### 4. Inspeção
+
+|Avaliador|Versão|Rastreabilidade|
+|:---|:---|:---|
+||||
+
 ### 4. Tabela de Inspeção
 
-|Backlog|01|02|03|04|05|06|07|08|09|10|
+|Product Backlog|01|02|03|04|05|06|07|08|09|10|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |P01||
 |P02||
@@ -58,6 +71,21 @@ Para Inspeção do backlog do produto, será feita uma analise Baseada em Checkl
 |P08||
 |P09||
 |P010||
+#### 4.2 Critério de qualidade
+
+- Reprovação de 1 a 2 critérios - Qualidade Alta
+- Reprovação dentre 3 a 6 critérios - Qualidade Média
+- Reprovação em mais de 6 critérios - Qualidade Baixa
+
+|Product Backlog| Qualidade Alta|Qualidade Média|Qualidade Baixa|
+|:---|:---|:---|:---|
+
+### 5. Correção
+
+A seguir foi feita as correções dos erros encontrados.
+
+|Product Backlog|1|2|3|4|5|6|7|8|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 ### 5. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 20. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
