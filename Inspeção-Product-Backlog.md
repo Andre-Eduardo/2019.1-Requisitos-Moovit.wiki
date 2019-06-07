@@ -59,5 +59,5 @@ Para Inspeção do backlog do produto, será feita uma analise Baseada em Checkl
 |P09||
 |P010||
 ### 5. <a name="referências">Referências</a>
-1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 20. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
