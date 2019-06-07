@@ -61,10 +61,14 @@ Para a tabela de Regras especificas, o check list deve ser respondido de forma m
 
 ### 3.2.Qualidade exigida
 
-1. O cenário contem um título que seja consistente com os episódios?
-2. O cenário contem metas/objetivos claros?
-3. O cenário possui atores que são citados nos episódios?
-4. O cenário possui episódios bem descritos?
+*Colocar exemplos do que seria bom/médio/ruim
+
+1. Você entendeu, a partir do título, o que o cenário se trata?
+2. Você entendeu as metas/objetivos dos cenários?
+3. Você conseguiu identificar os atores citados nos episódios?
+4. Você entendeu os episódios descritos nos cenários?
+
+Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Entendi/Consegui" se você pôde, com clareza, entender ou identificar os itens especificados,"Entendi parcialmente/Consegui com dificuldade" se você conseguiu entender ou identificar, com dificuldade os itens especificados e "Não intendi/consegui" se você não conseguiu entender ou identificar os itens especificados.
 
 ### 4. Inspeção
 
@@ -80,23 +84,23 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Regras|Atende|Não atende|Motivo|
 |:---|:---|:---|:---|
+|1|O cenário contem um título?||||
+|2|O cenário contem metas/objetivos?|||
+|3|O cenário contem um contexto?|||
+|4|O cenário possui atores?|||
+|5|O cenário possui recursos?|||
+|6|O cenário possui episódios?|||
+|7|Os cenários estão linkados com o léxicos ?|||
+|8|Os atores estão linkados com léxicos ?|||
+
+### 4.2.Regras gerais
+
+|Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
+|:---|:---|:---|:---|
 |1||||
 |2||||
 |3||||
 |4||||
-|5||||
-|6||||
-|7||||
-|8||||
-
-### 4.2.Regras gerais
-
-|Regras|Atende|Não atende|
-|:---|:---|:---|
-|1|||
-|2|||
-|3|||
-|4|||
 
 
 ***
@@ -124,7 +128,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 
 * Na coluna de correção contem os links para as versões corrigidas.
 
-### 5.2.Correção das Regras Gerais
+### 5.2.Correção da Qualidade exigida
 |Inspeção|Correção|
 |:---|:---|
 |1|||
