@@ -62,8 +62,43 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 |Product Backlog|01|02|03|04|05|06|07|08|09|10|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |US01||
-|US01||
-|US01||
+|US02||
+|US03||
+|US04||
+|US05||
+|US06||
+|US07||
+|US08||
+|US09||
+|US10||
+|US11||
+|US12||
+|US13||
+|US14||
+|US15||
+|US16||
+|US17||
+|US18||
+|US19||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+|US20||
+
 
 #### 4.2 Critério de qualidade
 
