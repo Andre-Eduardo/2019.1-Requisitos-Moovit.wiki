@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|André Eduardo|
-|06/06/2019|1.1|Correções da estrutura |André Eduardo|
+|07/06/2019|1.1|Correções da estrutura |André Eduardo|
 
 ***
 
@@ -111,6 +111,46 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 |Product Backlog| Qualidade Alta|Qualidade Média|Qualidade Baixa|
 |:---|:---|:---|:---|
+|US01||
+|US02||
+|US03||
+|US04||
+|US05||
+|US06||
+|US07||
+|US08||
+|US09||
+|US10||
+|US11||
+|US12||
+|US13||
+|US14||
+|US15||
+|US16||
+|US17||
+|US18||
+|US19||
+|US20||
+|US21||
+|US22||
+|US23||
+|US24||
+|US25||
+|US26||
+|US27||
+|US28||
+|US29||
+|US30||
+|US31||
+|US32||
+|US33||
+|US34||
+|US35||
+|US36||
+|US38||
+|US39||
+|US40||
+|US41||
 
 ### 5. Correção
 
@@ -118,6 +158,46 @@ A seguir foi feita as correções dos erros encontrados.
 
 |Product Backlog|1|2|3|4|5|6|7|8|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|US01||
+|US02||
+|US03||
+|US04||
+|US05||
+|US06||
+|US07||
+|US08||
+|US09||
+|US10||
+|US11||
+|US12||
+|US13||
+|US14||
+|US15||
+|US16||
+|US17||
+|US18||
+|US19||
+|US20||
+|US21||
+|US22||
+|US23||
+|US24||
+|US25||
+|US26||
+|US27||
+|US28||
+|US29||
+|US30||
+|US31||
+|US32||
+|US33||
+|US34||
+|US35||
+|US36||
+|US38||
+|US39||
+|US40||
+|US41||
 ### 5. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 20. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
