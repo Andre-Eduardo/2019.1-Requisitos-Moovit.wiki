@@ -81,23 +81,26 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 |US18||
 |US19||
 |US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
-|US20||
+|US21||
+|US22||
+|US23||
+|US24||
+|US25||
+|US26||
+|US27||
+|US28||
+|US29||
+|US30||
+|US31||
+|US32||
+|US33||
+|US34||
+|US35||
+|US36||
+|US38||
+|US39||
+|US40||
+|US41||
 
 
 #### 4.2 Critério de qualidade
