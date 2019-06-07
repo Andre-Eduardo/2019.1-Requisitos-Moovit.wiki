@@ -85,7 +85,8 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |4||||
 |5||||
 |6||||
-|6||||
+|7||||
+|8||||
 
 ### 4.2.Regras gerais
 
@@ -93,6 +94,8 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |:---|:---|:---|
 |1|||
 |2|||
+|3|||
+|4|||
 
 
 ***
@@ -115,6 +118,8 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |4|||
 |5|||
 |6|||
+|7|||
+|8|||
 
 * Na coluna de correção contem os links para as versões corrigidas.
 
@@ -123,6 +128,8 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |:---|:---|
 |1|||
 |2|||
+|3|||
+|4|||
 
 * Na coluna de correção contem os links para as versões corrigidas.
 
