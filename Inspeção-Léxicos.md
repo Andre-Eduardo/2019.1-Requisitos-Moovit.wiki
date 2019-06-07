@@ -34,16 +34,18 @@
 ***
 
 ### 1. Planejamento
- Nessa atividade, o grupo visa envolver inspetores com objetivo de identificar defeitos. Assim, as inspeções serão usadas para rever, corrigir e refatorar os documentos de modelagem inicial (léxicos) de requisitos produzidos durante o semestre na disciplina de Requisitos.
+
+Foi acordado nessa etapa que o grupo irá avaliar todos os módulos já feitos, dessa forma garantindo a revisão de todos os artefatos. Após a divisão, cada integrante ficou responsável por fazer uma check list de inspeção para os artefatos de sua escolha. Houve uma rodada de preparação para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list.  Para o preenchimento das tabelas, outro integrante, diferente do que criou a check list, será responsável pela inspeção. Assim, as inspeções serão usadas para rever, corrigir e refatorar os documentos de requisitos produzidos durante o semestre na disciplina de Requisitos.
 
 ### 2. Visão Geral
-Apresentação, o grupo recebe instruções essenciais sobre o material a ser inspecionado, especialmente sobre o que deve ser inspecionado
 Neste trabalho foi feita a inspeção dos léxicos relacionados ao aplicativo moovit, da seguinte forma:
 - Inspeção dos termos;
 - Inspeção das noções;
 - Inspeção dos impactos;
 
 ### 3. Preparação
+
+Está rodada consistiu na preparação da equipe para a leitura e entendimento dos critérios e o preenchimento do check list. Foi necessário realizar a preparação da para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list/critérios.
 
 ### 3.1.Regras gerais
 
