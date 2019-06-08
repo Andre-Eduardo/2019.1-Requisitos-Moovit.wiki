@@ -1,6 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|Arthur Rodrigues|
+|08/06/2019|1.1|Padronizando a Inspeção|Arthur Rodrigues|
+
 ***
 ##  Sumário
 
@@ -29,6 +31,11 @@
 ### 3. Preparação
 
 ### 4. Inspeção
+
+|Avaliador|Versão|Rastreabilidade|
+|:---|:---|:---|
+|(quem avaliar preenche)|1.0||
+
 **Check List**
 
 |-|Questões|Impacto|
@@ -87,6 +94,13 @@
 |[10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
 
 ### 5. Correção
+
+A seguir foi feita as correções dos erros encontrados.
+
+|StoryTelling|1|2|
+|:---|:---|:---|
+|1|||
+
 
 
 ### 6. Acompanhamento
