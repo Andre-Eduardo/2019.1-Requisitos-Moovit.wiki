@@ -30,6 +30,10 @@
 
 ### 4. Inspeção
 
+|Avaliador|Versão|Rastreabilidade|
+|:---|:---|:---|
+|(quem avaliar preenche)|1.0||
+
  **CheckList**
 
 |-|Questões|Impacto|
@@ -38,16 +42,34 @@
 |2|Fica claro qual é o foco principal?|Alto|
 |3|O Fluxo está bem organizado?|Alto|
 |4|Os símbolos estão coerentes com as operações?|Alto|
-|5|O desenho é de facil entendimento?|Alto|
+|5|O desenho é de fácil entendimento?|Alto|
 |6|Possui Rastreabilidade?|Alto|
 |7|Possui Versionamento?|Alto|
-|8|||
-|9|||
-|10|||
+
+**Tabela de Inspeção**
+
+|Rich Picture|01|02|03|04|05|06|07|08|09|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|1||
+
+#### 4.2 Critério de qualidade
+
+- Reprovação de 1 a 2 critérios - Qualidade Alta
+- Reprovação dentre 3 a 6 critérios - Qualidade Média
+- Reprovação em mais de 6 critérios - Qualidade Baixa
+
+|Rich Picture| Qualidade Alta|Qualidade Média|Qualidade Baixa|
+|:---|:---|:---|:---|
+|1|
 
 
 ### 5. Correção
 
+A seguir foi feita as correções dos erros encontrados.
+
+|Rich Picture|1|2|3|4|5|6|7|8|9
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|1||
 
 ### 6. Acompanhamento
 
