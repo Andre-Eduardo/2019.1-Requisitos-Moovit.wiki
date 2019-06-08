@@ -39,8 +39,8 @@
 |3|O Fluxo está bem organizado?|Alto|
 |4|Os símbolos estão coerentes com as operações?|Alto|
 |5|O desenho é de facil entendimento?|Alto|
-|6|Possui Rastreabilidade?|Médio|
-|7|Possui Versionamento?|Médio|
+|6|Possui Rastreabilidade?|Alto|
+|7|Possui Versionamento?|Alto|
 |8|||
 |9|||
 |10|||
