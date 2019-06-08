@@ -1,6 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|Arthur Rodrigues|
+|08/06/2019|1.1|Padronizando a Inspeção|Arthur Rodrigues|
+
 ***
 ##  Sumário
 
@@ -30,6 +32,10 @@
 
 ### 4. Inspeção
 
+|Avaliador|Versão|Rastreabilidade|
+|:---|:---|:---|
+|(quem avaliar preenche)|1.0||
+
  **Check List**
 
 |-|Questões|Impacto|
@@ -40,12 +46,33 @@
 |4|Existem inferências?|Alto|
 |5|Existem preferências?|Alto|
 |6|O modelo está bem construído?|Alto|
-|7|Existe Rastreabilidade?|Médio|
-|8|Existe Versionamento?|Médio|
-|9|||
-|10|||
+|7|Existe Rastreabilidade?|Alto|
+|8|Existe Versionamento?|Alto|
+
+**Tabela de Inspeção**
+
+|Argumentação|01|02|03|04|05|06|07|08|09|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|1||
+
+#### 4.2 Critério de qualidade
+
+- Reprovação de 1 a 2 critérios - Qualidade Alta
+- Reprovação dentre 3 a 6 critérios - Qualidade Média
+- Reprovação em mais de 6 critérios - Qualidade Baixa
+
+|Argumentação| Qualidade Alta|Qualidade Média|Qualidade Baixa|
+|:---|:---|:---|:---|
+|1|
+
 
 ### 5. Correção
+
+A seguir foi feita as correções dos erros encontrados.
+
+|Argumentação|1|2|3|4|5|6|7|8|9
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|1||
 
 
 ### 6. Acompanhamento
