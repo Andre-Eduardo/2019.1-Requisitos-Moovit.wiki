@@ -2,7 +2,9 @@
 |:---|:---|:---|:---|
 |04/06/2019|1.0|Criação da page|Fabiana Ribas|
 |04/06/2019|1.1|Adição de conteúdo|Fabiana Ribas|
-|05/06/2019|1.2|Adição da check|Fabiana Ribas|
+|05/06/2019|1.2|Adição do planejamento|Fabiana Ribas|
+|06/06/2019|1.3|Adição da preparação|Fabiana Ribas|
+|06/06/2019|1.4|Adição do check list|Fabiana Ribas|
 
 ***
 ##  Sumário
@@ -19,9 +21,9 @@
 
 4. [Inspeção](#4-Inspeção)
 
-4.1. [Checklist Regras gerais](#4.1-Regras-gerais)
+4.1. [Check list Regras gerais](#4.1-Regras-gerais)
 
-4.2. [Checklist Regras por tipo](#4.2-Regras-por-tipo)
+4.2. [Check list Regras por tipo](#4.2-Regras-por-tipo)
 
 5. [Correção](#5-Correção)
 
@@ -47,7 +49,7 @@ Neste trabalho foi feita a inspeção dos léxicos relacionados ao aplicativo mo
 
 Está rodada consistiu na preparação da equipe para a leitura e entendimento dos critérios e o preenchimento do check list. Foi necessário realizar a preparação da para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list/critérios.
 
-### 3.1.Regras gerais
+### 3.1.Regras especificas
 
 1. O léxico contem um termo?
 
@@ -55,13 +57,16 @@ Está rodada consistiu na preparação da equipe para a leitura e entendimento d
 
 3. O léxico contem um ou mais impactos?
 
-4. O lexico possui hyperlinks?
+4. O léxico possui hiperlinks?
 
 5. A noção possui uma definição similar a de um dicionario?
 
-### 3.2.Regras por tipo
+Para a tabela de Regras gerais, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
 
-1. O sujeito, quando classificado como um verbo, tem descrita
+
+### 3.2.Qualidade exigida
+
+6. O sujeito, quando classificado como um verbo, tem descrita
 na noção:
 
 * quem realiza;
@@ -70,109 +75,70 @@ na noção:
 
 * quais os procedimentos envolvidos;
 
-2. O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto:
+7. O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto:
 
 * quais os reflexos da ação no ambiente;
 
-3. O sujeito, quando classificado como um objeto, deve possui descrito em sua noção:
+8. O sujeito, quando classificado como um objeto, deve possui descrito em sua noção:
 
 * a definição do objeto;
 
 * identificação de outros objetos que o mesmo se relaciona;
 
-4. O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto:
+9. O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto:
 
 * ações que podem ser aplicados ao seu objeto;
 
-5. O sujeito, quando classificado como estado, deve possui descrito em sua noção:
+10. O sujeito, quando classificado como estado, deve possui descrito em sua noção:
 
 * o que significa;
 
 * quando ocorre determinado estado;
 
-6. O sujeito, quando classificado como estado, deve possui descrito em seu impacto:
+11. O sujeito, quando classificado como estado, deve possui descrito em seu impacto:
 
 * identificação de outros estados;
 
 * identificação de outras ações que podem ocorrer a partir do estado que se descreve;
 
+
+Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Atende" se você pôde, com clareza, entender ou identificar os itens especificados,"Atende parcialmente" se você conseguiu entender ou identificar, com dificuldade os itens especificados e "Não atende" se você não conseguiu entender ou identificar os itens especificados.
+
+
 ### 4. Inspeção
-Foram realizadas, a partir da verificação e análise feita de acordo com o checklist descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no checklist.
+Foram realizadas, a partir da verificação e análise feita de acordo com o check list descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no check list.
 
 |Avaliador|Versão|Rastreabilidade|
 |--|--|--|
 ||||
 
-### Checklist de inspeção dos léxicos:
+### Check list de inspeção dos léxicos:
 
 
-### 4.1.[Regras gerais](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/#31regras-gerais)
-|Regras|1|2|3|4|5|
-|:---|:---|:---|:---|:---|:---|
-|L01||||||
-|L02||||||
-|l03||||||
-|L04||||||
-|L05||||||
-|L06|||||||
-|L07||||||
-|L08||||||
-|L09||||||
-|L10||||||
-|L11||||||
-|L12||||||
-|L13||||||
-|L14||||||
-|L15||||||
-|L16||||||
-|L17||||||
-|L18||||||
-|L19||||||
-|L20||||||
-|L21||||||
-|L22||||||
-|L23||||||
-|L24||||||
-|L25||||||
-|L26||||||
-|L27||||||
-|L28||||||
-|L29||||||
-|L30||||||
-|L31||||||
-|L32||||||
-|L33||||||
-|L34||||||
-|L35||||||
-|L36||||||
-|L37||||||
-|L38||||||
-|L39||||||
-|L40||||||
-|L41||||||
-|L42||||||
-|L43||||||
-|L44||||||
-|L45||||||
-|L46||||||
-|L47||||||
-|L48||||||
-|L49||||||
-|L50||||||
-|L51||||||
-|L52||||||
-|L53||||||
+### 4.1.Regras especificas
+
+|Regras|Atende|Não atende|Motivo|
+|:---|:---|:---|:---|
+|O léxico contem um termo?||||
+|O léxico contem uma ou mais noções?||||
+|O léxico contem um ou mais impactos?||||
+|O léxico possui hiperlinks?||||
+|A noção possui uma definição similar a de um dicionario?||||
+
 ***
 
-### 4.2.[Regras por tipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos/#32regras-por-tipo)
-|Regras|Atende|Não atende|
-|:---|:---|:---|
-|1|||
-|2|||
-|3|||
-|4|||
-|5|||
-|6|||
+
+### 4.2.Qualidade exigida
+
+|Regras|Atende|Atende parcialmente|Não atende|Qual critério não atende?|
+|:---|:---|:---|:---|:---|
+|O sujeito, quando classificado como um verbo, tem descrita na noção:  1)quem realiza; 2)quando acontece; 3)quais os procedimentos envolvidos;|||||
+|O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto: 1)quais os reflexos da ação no ambiente;|||||
+|O sujeito, quando classificado como um objeto, deve possui descrito em sua noção: 1) a definição do objeto; 2)identificação de outros objetos que o mesmo se relaciona;|||||
+|O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto: 1)ações que podem ser aplicados ao seu objeto;|||||
+|O sujeito, quando classificado como estado, deve possui descrito em sua noção: 1)o que significa; 2)quando ocorre determinado estado;|||||
+|O sujeito, quando classificado como estado, deve possui descrito em seu impacto: 1)identificação de outros estados; 2)identificação de outras ações que podem ocorrer a partir do estado que se descreve;|||||
+
 
 ### 5. Correção
 A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspeção. A equipe de inspeção é responsável por assegurar que todos os defeitos encontrados estejam corrigidos.
@@ -181,7 +147,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |--|--|--|
 ||||
 
-### 5.1.Correção das Regras Gerais
+### 5.1.Correção das Regras especificas
 |Inspeção|Correção|
 |:---|:---|
 |1||
@@ -193,7 +159,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 
 * Na coluna de correção contem os links para as versões corrigidas.
 
-### 5.2.Correção das Regras por tipo
+### 5.2.Correção da Qualidade exigida
 
 |Inspeção|Correção|
 |:---|:---|
