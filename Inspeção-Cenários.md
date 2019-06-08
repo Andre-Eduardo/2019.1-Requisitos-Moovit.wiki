@@ -15,15 +15,7 @@
 
 3. [Preparação](#3-Preparação)
 
-3.1[Regras especificas](#3.1-Regras-especificas)
-
-3.2.[Regras gerais](#3.2-Regras-gerais)
-
 4. [Inspeção](#4-Inspeção)
-
-4.1.[Regras especificas](#4.1-Regras-especificas)
-
-4.2.[Regras gerais](#4.2-Regras-gerais)
 
 5. [Correção](#5-Correção)
 
