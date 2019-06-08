@@ -12,7 +12,7 @@
 * :thought_balloon:[Brainsortming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming)
 
 ### Priorização de Requisitos
-* [First Things First](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First)
+* :warning:[First Things First](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/First-Things-First)
 
 ### Módulo III - Modelagem de Requisitos
 
@@ -22,14 +22,14 @@
 
 ### Modelagem Tradicional
 * [Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Casos-de-Uso)
-* [Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especificação-Suplementar)
+* :bookmark_tabs:[Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especificação-Suplementar)
 ### Modelagem Ágil
 * [Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)
 * [Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Product-Backlog)
 
 ### Modelagem Intencional
 * :cloud:[NFR Softgoal](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal)
-* [IStar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
+* :star:[IStar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
 
 ### Módulo IV - Análise
 * :heavy_check_mark:[Verificação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Verificação)
