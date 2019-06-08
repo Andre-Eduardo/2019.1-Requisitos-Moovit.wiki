@@ -21,7 +21,7 @@
 * [Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Lexicos)
 
 ### Modelagem Tradicional
-* [Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Casos-de-Uso)
+* :bust_in_silhouette:[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Casos-de-Uso)
 * :bookmark_tabs:[Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especificação-Suplementar)
 ### Modelagem Ágil
 * [Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)
@@ -32,4 +32,4 @@
 * :star:[IStar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
 
 ### Módulo IV - Análise
-* :heavy_check_mark:[Verificação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Verificação)
+* :ballot_box_with_check:[Verificação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Verificação)
