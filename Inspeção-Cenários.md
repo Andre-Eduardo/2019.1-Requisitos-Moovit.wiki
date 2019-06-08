@@ -55,8 +55,6 @@ Para a tabela de Regras especificas, o check list deve ser respondido de forma m
 
 ### 3.2.Qualidade exigida
 
-*Colocar exemplos do que seria bom/médio/ruim
-
 1. Você entendeu, a partir do título, o que o cenário se trata?
 2. Você entendeu as metas/objetivos dos cenários?
 3. Você conseguiu identificar os atores citados nos episódios?
