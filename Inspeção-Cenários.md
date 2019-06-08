@@ -2,7 +2,9 @@
 |:---|:---|:---|:---|
 |04/06/2019|1.0|Criação da page|Fabiana Ribas|
 |04/06/2019|1.1|Adição de conteúdo|Fabiana Ribas|
-|05/06/2019|1.2|Adição do check list|Fabiana Ribas|
+|05/06/2019|1.2|Adição do planejamento|Fabiana Ribas|
+|06/06/2019|1.3|Adição da preparação|Fabiana Ribas|
+|06/06/2019|1.4|Adição do check list|Fabiana Ribas|
 
 ***
 ##  Sumário
@@ -57,7 +59,7 @@ Está rodada consistiu na preparação da equipe para a leitura e entendimento d
 7. Os cenários estão linkados com o léxicos ?
 8. Os atores estão linkados com léxicos ?
 
-Para a tabela de Regras especificas, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.
+Para a tabela de Regras especificas, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se expecificar o motivo.
 
 ### 3.2.Qualidade exigida
 
@@ -84,28 +86,26 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Regras|Atende|Não atende|Motivo|
 |:---|:---|:---|:---|
-|1|O cenário contem um título?||||
-|2|O cenário contem metas/objetivos?|||
-|3|O cenário contem um contexto?|||
-|4|O cenário possui atores?|||
-|5|O cenário possui recursos?|||
-|6|O cenário possui episódios?|||
-|7|Os cenários estão linkados com o léxicos ?|||
-|8|Os atores estão linkados com léxicos ?|||
+|O cenário contem um título?|||||
+|O cenário contem metas/objetivos?||||
+|O cenário contem um contexto?||||
+|O cenário possui atores?||||
+|O cenário possui recursos?||||
+|O cenário possui episódios?||||
+|Os cenários estão linkados com o léxicos ?||||
+|Os atores estão linkados com léxicos ?||||
 
-### 4.2.Regras gerais
+### 4.2.Qualidade exigida
 
 |Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
 |:---|:---|:---|:---|
-|1||||
-|2||||
-|3||||
-|4||||
+|Você entendeu, a partir do título, o que o cenário se trata?||||
+|Você entendeu as metas/objetivos dos cenários?||||
+|Você conseguiu identificar os atores citados nos episódios?||||
+|Você entendeu os episódios descritos nos cenários?||||
 
 
 ***
-
-
 ### 5. Correção
 
 A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspeção. A equipe de inspeção é responsável por assegurar que todos os defeitos encontrados estejam corrigidos.
