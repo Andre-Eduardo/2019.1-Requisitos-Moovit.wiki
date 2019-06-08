@@ -42,7 +42,7 @@ Segue abaixo a verificação dos módulos:
 * [Inspeção Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Sprint-Backlog)
 * [Inspeção Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Product-Backlog)
 * [Inspeção NFR](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
-* [Inspeção i*](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção i*](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-IStar)
 
 ### 4. Conclusão
 Após a verificação e inspeção, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
