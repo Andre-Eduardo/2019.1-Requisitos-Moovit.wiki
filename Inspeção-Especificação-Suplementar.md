@@ -33,7 +33,13 @@ O material utilizado para inspeção serão os requisitos não funcionais levant
 Um dos integrantes do grupo realizará a inspeção por introspecção e outro será responsável pela correção.
 
 ### 3. Preparação
+
+|Data|Participação|Observação|
+|:---|:---|
+|08/06/2019|Fabiana Ribas||
+
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
+
 ### Perguntas objetivas:
 1. A especificação é um requisito não funcional do sistema?
 2. A especificação possui uma importância?
