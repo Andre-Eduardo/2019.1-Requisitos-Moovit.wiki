@@ -35,7 +35,7 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 
 |Data|Participação|Observação|
 |:---|:---|:---|
-|08/06/2019|Fabiana Ribas|Foi possível intender todos os critérios e a forma de preencher as tabelas |
+|08/06/2019|Fabiana Ribas|Foi possível entender todos os critérios e a forma de preencher as tabelas |
 
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
 
