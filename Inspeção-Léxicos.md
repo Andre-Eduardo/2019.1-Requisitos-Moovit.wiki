@@ -139,7 +139,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 - Reprovação dentre 3 a 6 critérios - Qualidade Média
 - Reprovação em mais de 6 critérios - Qualidade Baixa
 
-|Critérios| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
+|Léxicos| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
 |L01|||||
 |L02|||||
