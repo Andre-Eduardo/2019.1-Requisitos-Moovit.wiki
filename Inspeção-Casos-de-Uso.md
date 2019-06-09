@@ -40,6 +40,10 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
 
 #### perguntas objetivas:
+
+As perguntas objetivas serão respondidas utilizando um cheque para simbolizar que o critério foi atendido.
+
+
 1. Os casos de uso provem algum resultado observável e de valor para os atores ou outros interessados do sistema?
 2. O nome dos casos de uso são verbos no infinitivo indicando ações?
 3. Os modelos possuem atores interligados de forma clara?
