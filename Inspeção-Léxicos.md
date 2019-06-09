@@ -130,7 +130,11 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ### 4.2.Qualidade exigida
 
-|Regras|Atende|Atende parcialmente|Não atende|Qual critério não atende?|
+- Reprovação de 1 a 2 critérios - Qualidade Alta
+- Reprovação dentre 3 a 6 critérios - Qualidade Média
+- Reprovação em mais de 6 critérios - Qualidade Baixa
+
+|Critérios| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
 |O sujeito, quando classificado como um verbo, tem descrita na noção:  1)quem realiza; 2)quando acontece; 3)quais os procedimentos envolvidos;|||||
 |O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto: 1)quais os reflexos da ação no ambiente;|||||
