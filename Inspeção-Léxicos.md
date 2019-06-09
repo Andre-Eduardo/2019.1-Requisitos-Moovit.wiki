@@ -65,11 +65,6 @@ Está rodada consistiu na preparação da equipe para a leitura e entendimento d
 
 5. A noção possui uma definição similar a de um dicionario?
 
-Para a tabela de Regras gerais, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
-
-
-### 3.2.Qualidade exigida
-
 6. O sujeito, quando classificado como um verbo, tem descrita
 na noção:
 
@@ -105,6 +100,11 @@ na noção:
 
 * identificação de outras ações que podem ocorrer a partir do estado que se descreve;
 
+Para a tabela de Regras gerais, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido, "Atende parcialmente" caso cumprir com alguns itens do critério e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
+
+
+### 3.2.Qualidade exigida
+
 
 Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Qualidade Alta" em caso de reprovação de 1 critério,"Qualidade Média" no caso de reprovação dentre 2 a 3 critérios e "Qualidade Baixa" na reprovação em mais de 3 critérios dos itens especificados.
 
@@ -120,22 +120,24 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ### 4.1.Regras especificas
 
-|Regras|Atende|Não atende|Motivo|
-|:---|:---|:---|:---|
-|O léxico contem um termo?||||
-|O léxico contem uma ou mais noções?||||
-|O léxico contem um ou mais impactos?||||
-|O léxico possui hiperlinks?||||
-|A noção possui uma definição similar a de um dicionario?||||
+|critérios|Atende|Atende parcialmente|Não atende|Motivo|
+|:---|:---|:---|:---|:---|
+|O léxico contem um termo?|||||
+|O léxico contem uma ou mais noções?|||||
+|O léxico contem um ou mais impactos?|||||
+|O léxico possui hiperlinks?|||||
+|A noção possui uma definição similar a de um dicionario?|||||
+|6|||||
+
 
 ***
 
 
 ### 4.2.Qualidade exigida
 
-- Reprovação de 1 critério - Qualidade Alta
-- Reprovação dentre 2 a 3 critérios - Qualidade Média
-- Reprovação em mais de 3 critérios - Qualidade Baixa
+- Reprovação de 1 a 2 critérios - Qualidade Alta
+- Reprovação dentre 3 a 6 critérios - Qualidade Média
+- Reprovação em mais de 6 critérios - Qualidade Baixa
 
 |Critérios| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
