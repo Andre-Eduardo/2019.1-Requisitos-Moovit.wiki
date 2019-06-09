@@ -36,9 +36,9 @@
 
 ### 4. Inspeção
 
-|Avaliador|Versão|Rastreabilidade|
-|:---|:---|:---|
-|(quem avaliar preenche)|1.0||
+|Avaliador|Versão da Argumentação|Rastreabilidade|
+|:---:|:---:|:---:|
+|(quem avaliar preenche)|1.2|[Argumentação v1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1.2)|
 
  **Check List**
 
@@ -55,9 +55,10 @@
 
 **Tabela de Inspeção**
 
-|Argumentação|01|02|03|04|05|06|07|08|09|
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|Argumentação|Atende|Atende parcialmente|Não atende|Motivo|
+|:---:|:---|:---|:---|:---|
 |1||
+|2||
 
 #### 4.2 Critério de qualidade
 
@@ -66,17 +67,19 @@
 - Reprovação em mais de 6 critérios - Qualidade Baixa
 
 |Argumentação| Qualidade Alta|Qualidade Média|Qualidade Baixa|
-|:---|:---|:---|:---|
-|1|
+|:---:|:---|:---|:---|
+|1||||
+|2||||
 
 
 ### 5. Correção
 
 A seguir foi feita as correções dos erros encontrados.
 
-|Argumentação|1|2|3|4|5|6|7|8|9
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|Argumentação|Inspeção|Correção
+|:---|:---|:---|
 |1||
+|2||
 
 
 ### 6. Acompanhamento
