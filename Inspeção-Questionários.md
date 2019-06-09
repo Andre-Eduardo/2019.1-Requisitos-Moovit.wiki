@@ -38,6 +38,9 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
 
 #### perguntas objetivas:
+
+As perguntas objetivas serão respondidas com um simbolo de _check_ indicando que tal item estã em conformidade com a pergunta.
+
 1. Os questionários seguem padrões pré-estabelecidos?
 2. Os questionários foram feitos usando uma ferramenta especifica para este uso?
 
