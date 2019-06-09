@@ -36,9 +36,9 @@
 
 ### 4. Inspeção
 
-|Avaliador|Versão|Rastreabilidade|
-|:---|:---|:---|
-|(quem avaliar preenche)|1.0||
+|Avaliador|Versão do Rich Picture|Rastreabilidade|
+|:---:|:---:|:---:|
+|(quem avaliar preenche)|1.2|[RichPicture v1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2)|
 
  **CheckList**
 
@@ -54,9 +54,15 @@
 
 **Tabela de Inspeção**
 
-|Rich Picture|01|02|03|04|05|06|07|08|09|
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|1||
+|Rich Picture|Atende|Atende parcialmente|Não atende|Motivo|
+|:---|:---|:---|:---|:---|
+|1|||||
+|2|||||
+|3|||||
+|4|||||
+|5|||||
+|6|||||
+|7|||||
 
 #### 4.2 Critério de qualidade
 
@@ -64,18 +70,30 @@
 - Reprovação dentre 3 a 6 critérios - Qualidade Média
 - Reprovação em mais de 6 critérios - Qualidade Baixa
 
-|Rich Picture| Qualidade Alta|Qualidade Média|Qualidade Baixa|
-|:---|:---|:---|:---|
-|1|
-
+|Rich Picture| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
+|:---|:---|:---|:---|:---|
+|1|||||
+|2|||||
+|3|||||
+|4|||||
+|5|||||
+|6|||||
+|7|||||
 
 ### 5. Correção
 
 A seguir foi feita as correções dos erros encontrados.
 
-|Rich Picture|1|2|3|4|5|6|7|8|9
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|1||
+|Rich Picture|Inspeção|Correção|
+|:---|:---|:---|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+|6|||
+|7|||
+
 
 ### 6. Acompanhamento
 
