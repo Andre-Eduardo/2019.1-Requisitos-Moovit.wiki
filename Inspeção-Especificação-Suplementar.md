@@ -41,6 +41,8 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
 
 ### Perguntas objetivas:
+As perguntas objetivas serão respondidas utilizando um cheque para simbolizar que o critério foi atendido.
+
 1. A especificação é um requisito não funcional do sistema?
 2. A especificação possui uma importância?
 3. A especificação possui rastro?
