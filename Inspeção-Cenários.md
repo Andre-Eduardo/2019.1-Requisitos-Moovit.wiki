@@ -41,7 +41,7 @@ Neste trabalho foi feita a inspeção dos [cenários](https://github.com/Andre-E
 
 |Data|Participação|Observação|
 |:---|:---|:---|
-|09/06/2019|Matheus Toscano|Entendimento completo das do conteúdo e forma de preencher as tabelas|
+|09/06/2019|Matheus Toscano|Entendimento completo do conteúdo e forma de preencher as tabelas|
 
 Está rodada consistiu na preparação da equipe para a leitura e entendimento dos critérios e o preenchimento do check list. Foi necessário realizar a preparação da para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list/critérios.
 
