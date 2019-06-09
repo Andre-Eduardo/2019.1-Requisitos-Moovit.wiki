@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |08/06/2019|1.0|Criação da página|Gustavo Duarte Moreira|
 |08/06/2019|1.1|Adição de conteúdo|Gustavo Duarte Moreira|
+|09/06/2019|1.1|Correção de acordo com a sugestão|Gustavo Duarte Moreira|
 
 
 ***
@@ -34,7 +35,7 @@ Esta inspeção será feita nos artefatos gerados com a técnica de Brainstormin
 |:---|:---|:---|
 |08/06/2019|Fabiana Ribas|Acredito que não seja necessário duas tabelas de inspeção com os mesmos critérios. Se possível, mesclar as duas.|
 
-Está rodada consistiu na preparação da equipe para a leitura e entendimento dos critérios e o preenchimento do check list. Foi necessário realizar a preparação da para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list/critérios.
+Esta rodada consistiu na preparação da equipe para a leitura e entendimento dos critérios e o preenchimento do check list. Foi necessário realizar a preparação da para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list/critérios.
 
 ### 3.1.Regras 
 
@@ -73,24 +74,13 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |Alguma ideia foi desprezada durante a <br>execução do *Brainstorming*?||||
 |Os participantes tiveram liberdade para falar<br>qualquer coisa durante o *Brainstorming*?||||
 |Todas a ideias foram registradas durante o *Brainstorming*||||
+|Total|||
 
-### 4.2.Qualidade exigida
 Reprovação em 1 critério - Qualidade Alta.<br>
 Reprovação em 2 ou 3 critérios - Qualidade Média.<br>
 Reprovação em mais de 3 critérios - Qualidade Baixa.
 
-|Regras|Atende|Não atende|
-|:---|:---|:---|
-|O processo de *Brainstorming* forneceu oportunidade <br>a todos de expor suas ideias?||||
-|Durante o processo de *Brainstorming* algum participante<br>sofreu criticas às suas ideias?|||
-|Alguma ideia foi desprezada durante a <br>execução do *Brainstorming*?|||
-|Os participantes tiveram liberdade para falar<br>qualquer coisa durante o *Brainstorming*?|||
-|Todas a ideias foram registradas durante o *Brainstorming*|||
-|Total|||
-
-
 ***
-
 
 ### 6. Referencias
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
