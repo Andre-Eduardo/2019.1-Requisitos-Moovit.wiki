@@ -56,16 +56,20 @@ Está rodada consistiu na preparação da equipe para a leitura e entendimento d
 7. Os cenários estão linkados com o léxicos ?
 8. Os atores estão linkados com léxicos ?
 
-Para a tabela de Regras especificas, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se expecificar o motivo.
+Para a tabela de Regras especificas, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
 
-### 3.2.Qualidade exigida
-
+### Critérios subjetivos 
 1. Você entendeu, a partir do título, o que o cenário se trata?
 2. Você entendeu as metas/objetivos dos cenários?
 3. Você conseguiu identificar os atores nos episódios?
 4. Você entendeu os episódios descritos nos cenários?
 
-Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Entendi/Consegui" se você pôde, com clareza, entender ou identificar os itens especificados,"Entendi parcialmente/Consegui com dificuldade" se você conseguiu entender ou identificar, com dificuldade os itens especificados e "Não intendi/consegui" se você não conseguiu entender ou identificar os itens especificados.
+Para a tabela de critérios subjetivos, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Entendi/Consegui" se você pôde, com clareza, entender ou identificar os itens especificados,"Entendi parcialmente/Consegui com dificuldade" se você conseguiu entender ou identificar, com dificuldade os itens especificados e "Não intendi/consegui" se você não conseguiu entender ou identificar os itens especificados.
+
+### 3.2.Qualidade exigida
+
+Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Qualidade Alta" em caso de reprovação de 1 a 2 critérios,"Qualidade Média" no caso de reprovação dentre 3 a 6 critérios e "Qualidade Baixa" na reprovação em mais de 6 critérios dos itens especificados.
+
 
 ### 4. Inspeção
 
@@ -90,8 +94,6 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |Os cenários estão linkados com o léxicos ?||||
 |Os atores estão linkados com léxicos ?||||
 
-### 4.2.Qualidade exigida
-
 |Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
 |:---|:---|:---|:---|
 |Você entendeu, a partir do título, o que o cenário se trata?||||
@@ -99,6 +101,42 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |Você conseguiu identificar os atores citados nos episódios?||||
 |Você entendeu os episódios descritos nos cenários?||||
 
+### 4.2.Qualidade exigida
+
+- Reprovação de 1 a 2 critérios - Qualidade Alta
+- Reprovação dentre 3 a 6 critérios - Qualidade Média
+- Reprovação em mais de 6 critérios - Qualidade Baixa
+
+|Cenários| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
+|:---|:---|:---|:---|:---|
+|C01|||||
+|C02|||||
+|C03|||||
+|C04|||||
+|C05|||||
+|C06|||||
+|C07|||||
+|C08|||||
+|C09|||||
+|C10|||||
+|C11|||||
+|C12|||||
+|C13|||||
+|C14|||||
+|C15|||||
+|C16|||||
+|C17|||||
+|C18|||||
+|C19|||||
+|C20|||||
+|C21|||||
+|C22|||||
+|C23|||||
+|C24|||||
+|C25|||||
+|C26|||||
+|C27|||||
+|C28|||||
 
 ***
 ### 5. Correção
