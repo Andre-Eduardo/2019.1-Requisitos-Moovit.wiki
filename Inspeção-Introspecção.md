@@ -31,6 +31,11 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 
 ### 3. Preparação
 
+|Data|Participação|Observação|
+|:---|:---|:---|
+|08/06/2019|Fabiana Ribas|Na pergunta objetiva "1. A introspecção esta formatada seguindo um padrão?", qual padrão de formatação deveria ser seguido, gostaria de um exemplo.|
+|08/06/2019|Fabiana Ribas|Na pergunta subjetiva "4. A introspecção está levantando requisitos em quantidades satisfatórias?", o que seria uma quantidade satisfatória?, gostaria de um exemplo!|
+
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
 
 #### perguntas objetivas:
@@ -44,9 +49,9 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corresponde a pior classificação
 
 1. A introspecção possui uma persona bem definida que condiz com o contexto?
-2. A introspecçao possui objetivo claro?
+2. A introspecção possui objetivo claro?
 3. A introspecção possui contexto claro e coerente com a aplicação?
-4. A introspecção está levantando requisitos em quantidades satisfatorias?
+4. A introspecção está levantando requisitos em quantidades satisfatórias?
 5. A introspecção está com prioridades coerentes para cada requisito?
 6. A introspecção possui contexto escrito de forma de fácil leitura e entendimento?
 7. A introspecção deixa um legado de resultados que se propagam a outras modelagens?
