@@ -78,7 +78,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Avaliador|Versão|Rastreabilidade|
 |--|--|--|
-|Mikhaelle Bueno| 1.0 ||
+|Mikhaelle Bueno| 1.0 |[Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Cenários)|
 
 ### Checklist de inspeção dos léxicos:
 
