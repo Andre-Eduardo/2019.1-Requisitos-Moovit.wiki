@@ -30,9 +30,9 @@ Esta inspeção será feita nos artefatos gerados com a técnica de Brainstormin
 
 ### 3. Preparação
 
-|Data|Participação|
+|Data|Participação|Observação|
 |:---|:---|
-|08/06/2019|Fabiana Ribas|
+|08/06/2019|Fabiana Ribas||
 
 Está rodada consistiu na preparação da equipe para a leitura e entendimento dos critérios e o preenchimento do check list. Foi necessário realizar a preparação da para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list/critérios.
 
