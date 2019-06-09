@@ -106,8 +106,7 @@ na noção:
 * identificação de outras ações que podem ocorrer a partir do estado que se descreve;
 
 
-Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Atende" se você pôde, com clareza, entender ou identificar os itens especificados,"Atende parcialmente" se você conseguiu entender ou identificar, com dificuldade os itens especificados e "Não atende" se você não conseguiu entender ou identificar os itens especificados.
-
+Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Qualidade Alta" em caso de reprovação de 1 critério,"Qualidade Média" no caso de reprovação dentre 2 a 3 critérios e "Qualidade Baixa" na reprovação em mais de 3 critérios dos itens especificados.
 
 ### 4. Inspeção
 Foram realizadas, a partir da verificação e análise feita de acordo com o check list descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no check list.
@@ -134,9 +133,9 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ### 4.2.Qualidade exigida
 
-- Reprovação de 1 a 2 critérios - Qualidade Alta
-- Reprovação dentre 3 a 6 critérios - Qualidade Média
-- Reprovação em mais de 6 critérios - Qualidade Baixa
+- Reprovação de 1 critério - Qualidade Alta
+- Reprovação dentre 2 a 3 critérios - Qualidade Média
+- Reprovação em mais de 3 critérios - Qualidade Baixa
 
 |Critérios| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
