@@ -17,19 +17,17 @@
 
 3.1. [Regras gerais](#3.1-Regras-gerais)
 
-3.2. [Regras por tipo](#3.2-Regras-por-tipo)
+3.2. [Qualidade exigida](#3.2-Qualidade-exigida)
 
 4. [Inspeção](#4-Inspeção)
 
 4.1. [Check list Regras gerais](#4.1-Regras-gerais)
 
-4.2. [Check list Regras por tipo](#4.2-Regras-por-tipo)
+4.2. [Qualidade exigida](#4.2-Qualidade-exigida)
 
 5. [Correção](#5-Correção)
 
 5.1. [Correção das Regras Gerais](#5.1-Correção-das-Regras-Gerais)
-
-5.2. [Correção das Regras por tipo](#5.2-Correção-das-Regras-por-tipo)
 
 6. [Referencias](#6-referencias)
 
@@ -116,7 +114,6 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ### Check list de inspeção dos léxicos:
 
-
 ### 4.1.Regras especificas
 
 |critérios|Atende|Atende parcialmente|Não atende|Motivo|
@@ -150,6 +147,10 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |L04|||||
 |L05|||||
 |L06|||||
+|L07|||||
+|L08|||||
+|L09|||||
+|L10|||||
 
 
 ### 5. Correção
@@ -168,11 +169,11 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |4||
 |5||
 |6||
-|6||
-|6||
-|6||
-|6||
-
+|7||
+|8||
+|9||
+|10||
+|11||
 * Na coluna de correção contem os links para as versões corrigidas.
 
 ### 6. Referencias
