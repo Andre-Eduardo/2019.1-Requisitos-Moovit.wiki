@@ -30,6 +30,10 @@
 
 ### 3. Preparação
 
+|Data|Participação|Observação|
+|:---|:---|:---|
+|||
+
 ### 4. Inspeção
 
 |Avaliador|Versão|Rastreabilidade|
