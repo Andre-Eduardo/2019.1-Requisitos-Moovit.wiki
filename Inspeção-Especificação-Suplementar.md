@@ -36,7 +36,7 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 
 |Data|Participação|Observação|
 |:---|:---|:---|
-|08/06/2019|Fabiana Ribas||
+|08/06/2019|Fabiana Ribas|Não consegui entender a forma como faremos o preenchimento da tabela de perguntas objetivas, se é com sim - não, atende - não atende......|
 
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
 
