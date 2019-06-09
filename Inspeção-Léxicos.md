@@ -98,7 +98,7 @@ na noção:
 
 * identificação de outras ações que podem ocorrer a partir do estado que se descreve;
 
-Para a tabela de Regras gerais, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido, "Atende parcialmente" caso cumprir com alguns itens do critério e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
+Para a tabela de Regras gerais, o check list deve ser respondido colocando o id dos léxicos nas colunas de  "Atende" se cumprir com o que é pedido, "Atende parcialmente" caso cumprir com alguns itens do critério e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
 
 
 ### 3.2.Qualidade exigida
