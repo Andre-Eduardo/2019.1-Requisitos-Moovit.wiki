@@ -97,10 +97,10 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
 |:---|:---|:---|:---|
-|Você entendeu, a partir do título, o que o cenário se trata?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav)|||
-|Você entendeu as metas/objetivos dos cenários?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav)|||
-|Você conseguiu identificar os atores citados nos episódios?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav)|||
-|Você entendeu os episódios descritos nos cenários?||[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav)||
+|Você entendeu, a partir do título, o que o cenário se trata?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
+|Você entendeu as metas/objetivos dos cenários?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
+|Você conseguiu identificar os atores citados nos episódios?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
+|Você entendeu os episódios descritos nos cenários?|[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),||
 
 ### 4.2.Qualidade exigida
 
@@ -110,8 +110,8 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Cenários| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
-|C01|||||
-|C02|||||
+|C01|:heavy_check_mark:|||-|
+|C02|:heavy_check_mark:|||-|
 |C03|||||
 |C04|||||
 |C05|||||
