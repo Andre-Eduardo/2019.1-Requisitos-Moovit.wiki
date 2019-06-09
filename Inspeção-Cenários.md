@@ -86,21 +86,21 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Regras|Atende|Não atende|Motivo|
 |:---|:---|:---|:---|
-|O cenário contem um título?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),||||
-|O cenário contem metas/objetivos?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
-|O cenário contem um contexto?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
-|O cenário possui atores?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
-|O cenário possui recursos?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
-|O cenário possui episódios?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
-|Os cenários estão linkados com o léxicos ?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
-|Os atores estão linkados com léxicos ?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
+|O cenário contem um título?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),||||
+|O cenário contem metas/objetivos?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
+|O cenário contem um contexto?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
+|O cenário possui atores?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
+|O cenário possui recursos?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
+|O cenário possui episódios?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
+|Os cenários estão linkados com o léxicos ?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
+|Os atores estão linkados com léxicos ?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
 
 |Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
 |:---|:---|:---|:---|
-|Você entendeu, a partir do título, o que o cenário se trata?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
-|Você entendeu as metas/objetivos dos cenários?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
-|Você conseguiu identificar os atores citados nos episódios?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|||
-|Você entendeu os episódios descritos nos cenários?|[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),||
+|Você entendeu, a partir do título, o que o cenário se trata?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
+|Você entendeu as metas/objetivos dos cenários?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
+|Você conseguiu identificar os atores citados nos episódios?|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|||
+|Você entendeu os episódios descritos nos cenários?|[C02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C02---alterar-config),[C03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C03---avaliar-app),|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),||
 
 ### 4.2.Qualidade exigida
 
@@ -112,7 +112,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |:---|:---|:---|:---|:---|
 |C01|:heavy_check_mark:|||-|
 |C02|:heavy_check_mark:|||-|
-|C03|||||
+|C03|:heavy_check_mark:|||-|
 |C04|||||
 |C05|||||
 |C06|||||
