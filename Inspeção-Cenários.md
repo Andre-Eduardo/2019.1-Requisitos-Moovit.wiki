@@ -56,7 +56,7 @@ Está rodada consistiu na preparação da equipe para a leitura e entendimento d
 7. Os cenários estão linkados com o léxicos ?
 8. Os atores estão linkados com léxicos ?
 
-Para a tabela de Regras especificas, o check list deve ser respondido de forma mais objetivas como "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
+Para a tabela de Regras especificas, o check list deve ser respondido com o  Id do cenário lincado, na coluna de "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
 
 ### Critérios subjetivos 
 1. Você entendeu, a partir do título, o que o cenário se trata?
@@ -64,7 +64,7 @@ Para a tabela de Regras especificas, o check list deve ser respondido de forma m
 3. Você conseguiu identificar os atores nos episódios?
 4. Você entendeu os episódios descritos nos cenários?
 
-Para a tabela de critérios subjetivos, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Entendi/Consegui" se você pôde, com clareza, entender ou identificar os itens especificados,"Entendi parcialmente/Consegui com dificuldade" se você conseguiu entender ou identificar, com dificuldade os itens especificados e "Não intendi/consegui" se você não conseguiu entender ou identificar os itens especificados.
+Para a tabela de critérios subjetivos, o check list deve ser respondido com o  Id do cenário lincado, dentre as opções fornecidas como:"Entendi/Consegui" se você pôde, com clareza, entender ou identificar os itens especificados,"Entendi parcialmente/Consegui com dificuldade" se você conseguiu entender ou identificar, com dificuldade os itens especificados e "Não intendi/consegui" se você não conseguiu entender ou identificar os itens especificados.
 
 ### 3.2.Qualidade exigida
 
