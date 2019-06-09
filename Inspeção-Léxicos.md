@@ -151,6 +151,18 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |L08|||||
 |L09|||||
 |L10|||||
+|L10|||||
+|L10|||||
+|L10|||||
+|L10|||||
+|L10|||||
+|L10|||||
+|L10|||||
+|L10|||||
+|L10|||||
+|L20|||||
+|L20|||||
+|L20|||||
 
 
 ### 5. Correção
