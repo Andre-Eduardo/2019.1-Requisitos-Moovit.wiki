@@ -32,6 +32,10 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 
 ### 3. Preparação
 
+|Data|Participação|Observação|
+|:---|:---|:---|
+|08/06/2019|Fabiana Ribas|No critério "8.A historias mantem um mesmo padrão de escrita?", qual seria esse padrão? pode especificar?|
+
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
 
 **Lista de critérios**
