@@ -105,8 +105,7 @@ Para a tabela de Regras gerais, o check list deve ser respondido de forma mais o
 
 ### 3.2.Qualidade exigida
 
-
-Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Qualidade Alta" em caso de reprovação de 1 critério,"Qualidade Média" no caso de reprovação dentre 2 a 3 critérios e "Qualidade Baixa" na reprovação em mais de 3 critérios dos itens especificados.
+Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva dentre as opções fornecidas como:"Qualidade Alta" em caso de reprovação de 1 a 2 critérios,"Qualidade Média" no caso de reprovação dentre 3 a 6 critérios e "Qualidade Baixa" na reprovação em mais de 6 critérios dos itens especificados.
 
 ### 4. Inspeção
 Foram realizadas, a partir da verificação e análise feita de acordo com o check list descrito abaixo, modificações corretivas, de forma que todos os léxicos cumprissem os itens definidos no check list.
@@ -127,8 +126,12 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |O léxico contem um ou mais impactos?|||||
 |O léxico possui hiperlinks?|||||
 |A noção possui uma definição similar a de um dicionario?|||||
-|6|||||
-
+|O sujeito, quando classificado como um verbo, tem descrita na noção: a)quem realiza; b)quando acontece; c)quais os procedimentos envolvidos;|||||
+|O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto: a)quais os reflexos da ação no ambiente;|||||
+|O sujeito, quando classificado como um objeto, deve possui descrito em sua noção: a)a definição do objeto; b)identificação de outros objetos que o mesmo se relaciona;|||||
+|O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto: a)ações que podem ser aplicados ao seu objeto;|||||
+|O sujeito, quando classificado como estado, deve possui descrito em sua noção: a)o que significa; b)quando ocorre determinado estado;|||||
+|O sujeito, quando classificado como estado, deve possui descrito em seu impacto: a)identificação de outros estados; b)identificação de outras ações que podem ocorrer a partir do estado que se descreve;|||||
 
 ***
 
@@ -141,12 +144,12 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Critérios| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
-|O sujeito, quando classificado como um verbo, tem descrita na noção:  1)quem realiza; 2)quando acontece; 3)quais os procedimentos envolvidos;|||||
-|O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto: 1)quais os reflexos da ação no ambiente;|||||
-|O sujeito, quando classificado como um objeto, deve possui descrito em sua noção: 1) a definição do objeto; 2)identificação de outros objetos que o mesmo se relaciona;|||||
-|O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto: 1)ações que podem ser aplicados ao seu objeto;|||||
-|O sujeito, quando classificado como estado, deve possui descrito em sua noção: 1)o que significa; 2)quando ocorre determinado estado;|||||
-|O sujeito, quando classificado como estado, deve possui descrito em seu impacto: 1)identificação de outros estados; 2)identificação de outras ações que podem ocorrer a partir do estado que se descreve;|||||
+|L01|||||
+|L02|||||
+|L03|||||
+|L04|||||
+|L05|||||
+|L06|||||
 
 
 ### 5. Correção
@@ -165,18 +168,9 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |4||
 |5||
 |6||
-
-* Na coluna de correção contem os links para as versões corrigidas.
-
-### 5.2.Correção da Qualidade exigida
-
-|Inspeção|Correção|
-|:---|:---|
-|1||
-|2||
-|3||
-|4||
-|5||
+|6||
+|6||
+|6||
 |6||
 
 * Na coluna de correção contem os links para as versões corrigidas.
