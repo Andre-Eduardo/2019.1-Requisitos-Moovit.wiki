@@ -33,6 +33,10 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 
 ### 3. Preparação
 
+|Data|Participação|Observação|
+|:---|:---|
+|08/06/2019|Fabiana Ribas||
+
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
 
 #### perguntas objetivas:
