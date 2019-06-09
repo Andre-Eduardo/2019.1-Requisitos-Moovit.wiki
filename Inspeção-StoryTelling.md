@@ -32,7 +32,7 @@
 
 |Data|Participação|Observação|
 |:---|:---|:---|
-|||
+|09/06/2019|Matheus Toscano|Aa tabelas já estão respondidas pelo autor|
 
 ### 4. Inspeção
 
