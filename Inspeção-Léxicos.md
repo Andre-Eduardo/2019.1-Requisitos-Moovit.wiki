@@ -98,7 +98,7 @@ na noção:
 
 * identificação de outras ações que podem ocorrer a partir do estado que se descreve;
 
-Para a tabela de Regras gerais, o check list deve ser respondido colocando o id dos léxicos, linkados, nas colunas de  "Atende" se cumprir com o que é pedido, "Atende parcialmente" caso cumprir com alguns itens do critério e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
+Para a tabela de Regras gerais, o check list deve ser respondido colocando o id dos léxicos, linkados, nas colunas de  "Atende" se cumprir com o que é pedido, "Atende parcialmente" caso cumprir com alguns itens do critério e "Não atende" se o contrario.
 
 
 ### 3.2.Qualidade exigida
@@ -116,19 +116,19 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ### 4.1.Regras especificas
 
-|critérios|Atende|Atende parcialmente|Não atende|Motivo|
-|:---|:---|:---|:---|:---|
-|O léxico contem um termo?|||||
-|O léxico contem uma ou mais noções?|||||
-|O léxico contem um ou mais impactos?|||||
-|O léxico possui hiperlinks?|||||
-|A noção possui uma definição similar a de um dicionario?|||||
-|O sujeito, quando classificado como um verbo, tem descrita na noção: a)quem realiza; b)quando acontece; c)quais os procedimentos envolvidos;|||||
-|O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto: a)quais os reflexos da ação no ambiente;|||||
-|O sujeito, quando classificado como um objeto, deve possui descrito em sua noção: a)a definição do objeto; b)identificação de outros objetos que o mesmo se relaciona;|||||
-|O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto: a)ações que podem ser aplicados ao seu objeto;|||||
-|O sujeito, quando classificado como estado, deve possui descrito em sua noção: a)o que significa; b)quando ocorre determinado estado;|||||
-|O sujeito, quando classificado como estado, deve possui descrito em seu impacto: a)identificação de outros estados; b)identificação de outras ações que podem ocorrer a partir do estado que se descreve;|||||
+|critérios|Atende|Atende parcialmente|Não atende|
+|:---|:---|:---|:---|
+|O léxico contem um termo?||||
+|O léxico contem uma ou mais noções?||||
+|O léxico contem um ou mais impactos?||||
+|O léxico possui hiperlinks?||||
+|A noção possui uma definição similar a de um dicionario?||||
+|O sujeito, quando classificado como um verbo, tem descrita na noção: a)quem realiza; b)quando acontece; c)quais os procedimentos envolvidos;||||
+|O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto: a)quais os reflexos da ação no ambiente;||||
+|O sujeito, quando classificado como um objeto, deve possui descrito em sua noção: a)a definição do objeto; b)identificação de outros objetos que o mesmo se relaciona;||||
+|O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto: a)ações que podem ser aplicados ao seu objeto;||||
+|O sujeito, quando classificado como estado, deve possui descrito em sua noção: a)o que significa; b)quando ocorre determinado estado;||||
+|O sujeito, quando classificado como estado, deve possui descrito em seu impacto: a)identificação de outros estados; b)identificação de outras ações que podem ocorrer a partir do estado que se descreve;||||
 
 ***
 
@@ -139,76 +139,76 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 - Reprovação dentre 3 a 6 critérios - Qualidade Média
 - Reprovação em mais de 6 critérios - Qualidade Baixa
 
-|Léxicos| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
-|:---|:---|:---|:---|:---|
-|L01|||||
-|L02|||||
-|L03|||||
-|L04|||||
-|L05|||||
-|L06|||||
-|L07|||||
-|L08|||||
-|L09|||||
-|L10|||||
-|L11|||||
-|L12|||||
-|L13|||||
-|L14|||||
-|L15|||||
-|L16|||||
-|L17|||||
-|L18|||||
-|L19|||||
-|L20|||||
-|L21|||||
-|L22|||||
-|L23|||||
-|L24|||||
-|L25|||||
-|L26|||||
-|L27|||||
-|L28|||||
-|L29|||||
-|L30|||||
-|L31|||||
-|L32|||||
-|L33|||||
-|L34|||||
-|L35|||||
-|L36|||||
-|L37|||||
-|L38|||||
-|L39|||||
-|L40|||||
-|L41|||||
-|L41|||||
-|L42|||||
-|L43|||||
-|L44|||||
-|L45|||||
-|L46|||||
-|L47|||||
-|L48|||||
-|L49|||||
-|L50|||||
-|L51|||||
-|L52|||||
-|L53|||||
-|L54|||||
-|L55|||||
-|L56|||||
-|L57|||||
-|L58|||||
-|L59|||||
-|L60|||||
-|L61|||||
-|L62|||||
-|L63|||||
-|L64|||||
-|L65|||||
-|L66|||||
-|L67|||||
+|Léxicos| Qualidade Alta|Qualidade Média|Qualidade Baixa|
+|:---|:---|:---|:---|
+|L01||||
+|L02||||
+|L03||||
+|L04||||
+|L05||||
+|L06||||
+|L07||||
+|L08||||
+|L09||||
+|L10||||
+|L11||||
+|L12||||
+|L13||||
+|L14||||
+|L15||||
+|L16||||
+|L17||||
+|L18||||
+|L19||||
+|L20||||
+|L21||||
+|L22||||
+|L23||||
+|L24||||
+|L25||||
+|L26||||
+|L27||||
+|L28||||
+|L29||||
+|L30||||
+|L31||||
+|L32||||
+|L33||||
+|L34||||
+|L35||||
+|L36||||
+|L37||||
+|L38||||
+|L39||||
+|L40||||
+|L41||||
+|L41||||
+|L42||||
+|L43||||
+|L44||||
+|L45||||
+|L46||||
+|L47||||
+|L48||||
+|L49||||
+|L50||||
+|L51||||
+|L52||||
+|L53||||
+|L54||||
+|L55||||
+|L56||||
+|L57||||
+|L58||||
+|L59||||
+|L60||||
+|L61||||
+|L62||||
+|L63||||
+|L64||||
+|L65||||
+|L66||||
+|L67||||
 
 
 ### 5. Correção
