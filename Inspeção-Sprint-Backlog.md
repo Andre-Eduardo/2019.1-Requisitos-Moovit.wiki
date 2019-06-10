@@ -12,10 +12,8 @@
 2. [Metodologia](#2-metodologia)
 
 3. [Verificação](#3-Diagrama-De-Casos-de-uso)
-**1.** O Sprint Backlog abrange todas as historias de usuario?
-**2.** O sprint Backlog  mantem uma media de pontuação entre as sprints?
-**3.** O Epico apresenta uma descrição sobre as funcionalidades a serem implementadas ?
-**4.** 
+
+
 
 4. [Conclusão](#4-Conclusão)
 
@@ -31,20 +29,17 @@
 
 ### 3. Inspeção
 **Lista de critérios**
+**1.** O Sprint Backlog abrange todas as historias de usuario?
 
-**1.** As histórias possuem critérios de aceitação bem definidos?
+**2.** O Sprint Backlog  mantem uma media de pontuação entre as sprints?
 
-**2.** As histórias foram priorizadas de acordo de com o Moscow?
+**3.** O Épico apresenta uma descrição sobre as funcionalidades a serem implementadas ?
 
-**3.** A história é separada por tema?
-
-**4.** A história é pontuada de acordo com a sequência de Fibonacci?
-
-**5.** As Historias de usuário da tabela apresentam links para seus respectivos conteúdos  ?
+**4.** As Historias de usuário da tabela apresentam links para seus respectivos conteúdos  ?
 ### 4. Tabela de Inspeção
 
 |Sprint|01|02|03|04|
-|:---|:---|:---|:---|:---|:---|
+|:---|:---|:---|:---|:---|
 |EP01||
 |EP02||
 |EP03||
