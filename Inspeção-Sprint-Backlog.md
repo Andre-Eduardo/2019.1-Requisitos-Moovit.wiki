@@ -19,9 +19,9 @@
 ### 1.Regras especificas
 **Lista de critérios**
 
-**1.** O Sprint Backlog abrange todas as historias de usuário?
+**1.** A Sprint Backlog abrange as historias de usuário?
 
-**2.** O Sprint Backlog  mantem uma media de pontuação entre as sprints?
+**2.** A Sprint Backlog  mantem uma media de pontuação entre as sprints?
 
 **3.** O Épico apresenta uma descrição sobre as funcionalidades a serem implementadas ?
 
