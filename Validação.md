@@ -31,19 +31,6 @@ Submetemos um questionário para usuários de alto nível do fórum do moovit (a
 Segue abaixo a verificação dos módulos:
 * [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-RichPicture)
 * [Validação Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Argumentação)
-* [Inspeção Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Question%C3%A1rios)
-* [Inspeção Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-StoryTelling)
-* [Inspeção Entrevistas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Entrevistas)
-* [Inspeção Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Introspec%C3%A7%C3%A3o)
-* [Inspeção Brainsortorming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Brainstorming)
-* [Inspeção Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Cen%C3%A1rios)
-* [Inspeção Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos)
-* [Inspeção Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Casos-de-Uso)
-* [Inspeção Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Especificação-Suplementar)
-* [Inspeção Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Sprint-Backlog)
-* [Inspeção Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Product-Backlog)
-* [Inspeção NFR](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-NFR-SOFTGOAL)
-* [Inspeção i*](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-IStar)
 
 ### 4. Conclusão
 Após a verificação e inspeção, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
