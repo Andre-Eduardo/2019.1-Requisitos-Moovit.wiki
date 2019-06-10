@@ -38,7 +38,7 @@
 
 |Avaliador|Versão|Rastreabilidade|
 |:---|:---|:---|
-|(quem avaliar preenche)|1.0||
+||1.0||
 
 **Check List**
 
