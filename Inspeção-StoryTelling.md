@@ -73,7 +73,7 @@
 |StoryTelling| Qualidade Alta|Qualidade Média|Qualidade Baixa|
 |:---:|:---:|:---:|:---|
 |[ST1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas)|:heavy_check_mark:|
-|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)||:heavy_check_mark:||
+|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|:heavy_check_mark:||
 
 ### 5. Correção
 
