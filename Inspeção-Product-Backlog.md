@@ -2,7 +2,8 @@
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|André Eduardo|
 |07/06/2019|1.1|Correções da estrutura |André Eduardo|
-|09/06/2019|1.1|Correções na preparação |André Eduardo|
+|09/06/2019|1.2|Correções na preparação |André Eduardo|
+|09/06/2019|1.3|Inspeção|Arthur Rodrigues|
 
 ***
 
@@ -68,46 +69,46 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 |Product Backlog|01|02|03|04|05|06|07|08|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|US01||
-|US02||
-|US03||
-|US04||
-|US05||
-|US06||
-|US07||
-|US08||
-|US09||
-|US10||
-|US11||
-|US12||
-|US13||
-|US14||
-|US15||
-|US16||
-|US17||
-|US18||
-|US19||
-|US20||
-|US21||
-|US22||
-|US23||
-|US24||
-|US25||
-|US26||
-|US27||
-|US28||
-|US29||
-|US30||
-|US31||
-|US32||
-|US33||
-|US34||
-|US35||
-|US36||
-|US38||
-|US39||
-|US40||
-|US41||
+|US01|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|US02|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|US03|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|US04|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|US05|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|US06|||||||||
+|US07|||||||||
+|US08|||||||||
+|US09|||||||||
+|US10|||||||||
+|US11|||||||||
+|US12|||||||||
+|US13|||||||||
+|US14|||||||||
+|US15|||||||||
+|US16|||||||||
+|US17|||||||||
+|US18|||||||||
+|US19|||||||||
+|US20|||||||||
+|US21|||||||||
+|US22|||||||||
+|US23|||||||||
+|US24|||||||||
+|US25|||||||||
+|US26|||||||||
+|US27|||||||||
+|US28|||||||||
+|US29|||||||||
+|US30|||||||||
+|US31|||||||||
+|US32|||||||||
+|US33|||||||||
+|US34|||||||||
+|US35|||||||||
+|US36|||||||||
+|US38|||||||||
+|US39|||||||||
+|US40|||||||||
+|US41|||||||||
 
 
 #### 4.2 Critério de qualidade
