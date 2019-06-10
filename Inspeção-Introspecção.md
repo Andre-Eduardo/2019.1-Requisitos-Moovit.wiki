@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |06/06/2019|1.0|Criação da page|Matheus Toscano|
 |06/06/2019|1.1|Adição de conteúdo|Matheus Toscano|
+|10/06/2019|1.2|Correção de conteúdo|Matheus Toscano|
 ***
 ##  Sumário
 
@@ -51,7 +52,7 @@ As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corr
 1. A introspecção possui uma persona bem definida que condiz com o contexto?
 2. A introspecção possui objetivo claro?
 3. A introspecção possui contexto claro e coerente com a aplicação?
-4. A introspecção está levantando requisitos em quantidades satisfatórias?
+4. A introspecção está levantando requisitos em quantidades satisfatórias? Ex: Os requisitos estão presentes em outros artefatos, ou os requisitos levantados em outros artefatos possuem ligação direta com as introspecções?
 5. A introspecção está com prioridades coerentes para cada requisito?
 6. A introspecção possui contexto escrito de forma de fácil leitura e entendimento?
 7. A introspecção deixa um legado de resultados que se propagam a outras modelagens?
