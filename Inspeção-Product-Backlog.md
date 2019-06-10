@@ -93,23 +93,14 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 |[US22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us022)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US23](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us023)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us024)|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|US25|||||||||
-|US26|||||||||
-|US27|||||||||
-|US28|||||||||
 |[US29](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US30](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us030)|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US31](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us031)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|US32|||||||||
 |[US33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa#id---us033)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US34](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura#id---us034)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao#id---us035)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|US36|||||||||
 |[US37](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us037)|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|US38|||||||||
 |[US39](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us039)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|US40|||||||||
-|US41|||||||||
 
 
 #### 4.2 Critério de qualidade
@@ -144,35 +135,27 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 |[US22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us022)|:heavy_check_mark:|
 |[US23](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us023)|:heavy_check_mark:|
 |[US24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us024)|:heavy_check_mark:|
-|US25|||||||||
-|US26|||||||||
-|US27|||||||||
-|US28|||||||||
 |[US29](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|:heavy_check_mark:|
 |[US30](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us030)|:heavy_check_mark:|
 |[US31](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us031)|:heavy_check_mark:|
-|US32|||||||||
 |[US33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa#id---us033)|:heavy_check_mark:|
 |[US34](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura#id---us034)|:heavy_check_mark:|
 |[US35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao#id---us035)|:heavy_check_mark:|
-|US36|||||||||
 |[US37](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us037)|:heavy_check_mark:|
-|US38|||||||||
 |[US39](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us039)|:heavy_check_mark:|
-|US40|||||||||
-|US41|||||||||
+
 
 ### 5. Correção
 
-A seguir foi feita as correções dos erros encontrados.
+A seguir foi feita as sugestões para as correções dos erros encontrados.
 
-|Product Backlog|1|2|3|4|5|6|7|8|
-|:---:|:---|:---|:---|:---|:---|:---|:---|:---|
+|Product Backlog|Correção|
+|:---:|:---|
 |[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)|
 |[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)|
 |[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|
 |[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|
-|[US05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|
+|[US05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|Acrescentar critérios de aceitação|
 |[US06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us006)|
 |[US07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us007)|
 |[US08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us008)|
@@ -180,35 +163,27 @@ A seguir foi feita as correções dos erros encontrados.
 |[US10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us0010)|
 |[US11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P011---contribuir_com_a_comunidade#id---us011)|
 |[US12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us0012)|
-|[US13](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us013)|
+|[US13](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us013)|Acrescentar critérios de aceitação|
 |[US14](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us014)|
 |[US15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us015)|
 |[US16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us016)|
 |[US17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us017)|
 |[US18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar#id---us018)|
 |[US19](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us019)|
-|[US20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us020)|
+|[US20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us020)|Acrescentar critérios de aceitação|
 |[US21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us021)|
 |[US22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us022)|
 |[US23](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us023)|
-|[US24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us024)|
-|US25|||||||||
-|US26|||||||||
-|US27|||||||||
-|US28|||||||||
-|[US29](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|
-|[US30](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us030)|
+|[US24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us024)|Acrescentar critérios de aceitação|
+|[US29](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|Acrescentar critérios de aceitação|
+|[US30](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us030)|Acrescentar critérios de aceitação|
 |[US31](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us031)|
-|US32|||||||||
 |[US33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa#id---us033)|
 |[US34](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura#id---us034)|
-|[US35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao#id---us035)|
-|US36|||||||||
-|[US37](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us037)|
-|US38|||||||||
+|[US35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao#id---us035)|Não possui rastreabilidade|
+|[US37](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us037)|Acrescentar critérios de aceitação|
 |[US39](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us039)|
-|US40|||||||||
-|US41|||||||||
+
 ### 5. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 20. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
