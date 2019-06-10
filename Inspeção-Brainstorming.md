@@ -69,11 +69,11 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Regras|Atende|Não atende|Motivo|
 |:---|:---|:---|:---|
-|O processo de *Brainstorming* forneceu oportunidade <br>a todos de expor suas ideias?|**x**||||
-|Durante o processo de *Brainstorming* algum participante<br>sofreu criticas às suas ideias?||**x**||
-|Alguma ideia foi desprezada durante a <br>execução do *Brainstorming*?|**x**|||
-|Os participantes tiveram liberdade para falar<br>qualquer coisa durante o *Brainstorming*?|**x**|||
-|Todas a ideias foram registradas durante o *Brainstorming*|**x**|||
+|O processo de *Brainstorming* forneceu oportunidade <br>a todos de expor suas ideias?|:heavy_check_mark:||||
+|Durante o processo de *Brainstorming* algum participante<br>sofreu criticas às suas ideias?||:heavy_check_mark:||
+|Alguma ideia foi desprezada durante a <br>execução do *Brainstorming*?|:heavy_check_mark:|||
+|Os participantes tiveram liberdade para falar<br>qualquer coisa durante o *Brainstorming*?|:heavy_check_mark:|||
+|Todas a ideias foram registradas durante o *Brainstorming*|:heavy_check_mark:|||
 |Total|4|1|
 
 Reprovação em 1 critério - Qualidade Alta.<br>
