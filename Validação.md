@@ -46,8 +46,6 @@ Segue abaixo a verificação dos módulos:
 * [Validação NFR](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-NFR-SOFTGOAL)
 * [Validação i*](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-IStar)
 
-* [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-RichPicture)
-
 
 ### 4. Conclusão
 Após a verificação e Validação, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
