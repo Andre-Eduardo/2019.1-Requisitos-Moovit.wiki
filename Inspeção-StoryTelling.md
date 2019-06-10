@@ -38,7 +38,7 @@
 
 |Avaliador|Versão|Rastreabilidade|
 |:---|:---|:---|
-||1.0||
+|Arthur Rodrigues|1.0|[StoryTelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling)|
 
 **Check List**
 
@@ -79,10 +79,10 @@
 
 A seguir foi feita as correções dos erros encontrados.
 
-|StoryTelling|1|2|3|4|5|6|7|8|9|10|
-|:---:|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|[ST1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas)||
-|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|
+|StoryTelling|Correção|
+|:---:|:---|
+|[ST1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas)|Definir uma persona e ,se houver, adicionar o áudio da narração|
+|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|Adicionar o áudio da narração|
 
 
 
