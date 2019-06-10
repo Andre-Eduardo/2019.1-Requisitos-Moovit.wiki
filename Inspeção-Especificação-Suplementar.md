@@ -87,11 +87,11 @@ As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corr
 |[RU02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#212-ru02)|:heavy_check_mark:|||
 |[RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03)|:heavy_check_mark:|||
 |[RU04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#214-ru04)||:heavy_check_mark:||
-|[RC01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#311-rc01)||||
-|[RC02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#312-rc02)||||
-|[RD01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#411-rd01)||||
-|[RD02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#412-rd02)||||
-|[Suportabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-suportabilidade)||||
+|[RC01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#311-rc01)|:heavy_check_mark:|||
+|[RC02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#312-rc02)|:heavy_check_mark:|||
+|[RD01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#411-rd01)|:heavy_check_mark:|||
+|[RD02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#412-rd02)|:heavy_check_mark:|||
+|[Suportabilidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-suportabilidade)||:heavy_check_mark:||
 |[Design](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-design)||:heavy_check_mark:||
 
 ### 5. Correção
