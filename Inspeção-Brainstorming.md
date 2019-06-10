@@ -61,7 +61,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Avaliador|Versão|Rastreabilidade|
 |--|--|--|
-||||
+|Matheus Toscano|1.0|[V1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Brainstorming-Vers%C3%A3o-2.0)|
 
 ### Checklist de inspeção do *Brainstorming*:
 
@@ -69,12 +69,12 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Regras|Atende|Não atende|Motivo|
 |:---|:---|:---|:---|
-|O processo de *Brainstorming* forneceu oportunidade <br>a todos de expor suas ideias?|||||
-|Durante o processo de *Brainstorming* algum participante<br>sofreu criticas às suas ideias?||||
-|Alguma ideia foi desprezada durante a <br>execução do *Brainstorming*?||||
-|Os participantes tiveram liberdade para falar<br>qualquer coisa durante o *Brainstorming*?||||
-|Todas a ideias foram registradas durante o *Brainstorming*||||
-|Total|||
+|O processo de *Brainstorming* forneceu oportunidade <br>a todos de expor suas ideias?|**x**||||
+|Durante o processo de *Brainstorming* algum participante<br>sofreu criticas às suas ideias?||**x**||
+|Alguma ideia foi desprezada durante a <br>execução do *Brainstorming*?|**x**|||
+|Os participantes tiveram liberdade para falar<br>qualquer coisa durante o *Brainstorming*?|**x**|||
+|Todas a ideias foram registradas durante o *Brainstorming*|**x**|||
+|Total|4|1|
 
 Reprovação em 1 critério - Qualidade Alta.<br>
 Reprovação em 2 ou 3 critérios - Qualidade Média.<br>
