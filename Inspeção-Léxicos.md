@@ -121,7 +121,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |O léxico contem um termo?||||
 |O léxico contem uma ou mais noções?||||
 |O léxico contem um ou mais impactos?||||
-|O léxico possui hiperlinks?||||
+|O léxico possui hiperlinks?|||[L63]()|
 |A noção possui uma definição similar a de um dicionario?||||
 |O sujeito, quando classificado como um verbo, tem descrita na noção: a)quem realiza; b)quando acontece; c)quais os procedimentos envolvidos;||||
 |O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto: a)quais os reflexos da ação no ambiente;||||
@@ -141,74 +141,73 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Léxicos| Qualidade Alta|Qualidade Média|Qualidade Baixa|
 |:---|:---|:---|:---|
-|L01||||
-|L02||||
-|L03||||
-|L04||||
-|L05||||
-|L06||||
-|L07||||
-|L08||||
-|L09||||
-|L10||||
-|L11||||
-|L12||||
-|L13||||
-|L14||||
-|L15||||
-|L16||||
-|L17||||
-|L18||||
-|L19||||
-|L20||||
-|L21||||
-|L22||||
-|L23||||
-|L24||||
-|L25||||
-|L26||||
-|L27||||
-|L28||||
-|L29||||
-|L30||||
-|L31||||
-|L32||||
-|L33||||
-|L34||||
-|L35||||
-|L36||||
-|L37||||
-|L38||||
-|L39||||
-|L40||||
-|L41||||
-|L41||||
-|L42||||
-|L43||||
-|L44||||
-|L45||||
-|L46||||
-|L47||||
-|L48||||
-|L49||||
-|L50||||
-|L51||||
-|L52||||
-|L53||||
-|L54||||
-|L55||||
-|L56||||
-|L57||||
-|L58||||
-|L59||||
-|L60||||
-|L61||||
-|L62||||
-|L63||||
-|L64||||
-|L65||||
-|L66||||
-|L67||||
+|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)||||
+|[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)||||
+|[L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile)||||
+|[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)||||
+|[L05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario)||||
+|[L06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L06---avaliar-motorista)||||
+|[L07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L07---avaliar-viagem)||||
+|[L08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L08---bicicletario)||||
+|[L09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L09---chegada)||||
+|[L10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L10---ciclovia)||||
+|[L11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhar)||||
+|[L12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L12---comunidade)||||
+|[L13](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L13---desembarcar)||||
+|[L14](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L14---destino)||||
+|[L15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L15--dftrans)||||
+|[L16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L15---dire%C3%A7%C3%A3o)||||
+|[L17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L16---endere%C3%A7o)||||
+|[L18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---esta%C3%A7%C3%A3o)||||
+|[L19](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L19---favoritos)||||
+|[L20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L20---fora-de-servico)||||
+|[L21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L21---gps)||||
+|[L22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L22---grade-horaria)||||
+|[L23](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L23---horario-de-chegada)||||
+|[L24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L24---horario-de-operacao)||||
+|[L25](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L25---horario-de-partida)||||
+|[L26](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L26---horarios-de-pico)||||
+|[L27](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L27---linha)||||
+|[L28](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L28--metro-trem)||||
+|[L29](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L29---onibus)||||
+|[L30](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L30---linhas)||||
+|[L31](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L31---linhas-ativas)||||
+|[L32](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L32---Localiza)||||
+|[L33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L33---tempo-real)||||
+|[L34](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---lotacao)||||
+|[L35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---mapa)||||
+|[L36](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L36---meio-trans)||||
+|[L37](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L37---mobilidade)||||
+|[L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit)||||
+|[L39](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L35---mooviter)||||
+|[L40](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L36---mudan%C3%A7a-de-dire%C3%A7ao)||||
+|[L41](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao)||||
+|[L42](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L39---notifica%C3%A7oes)||||
+|[L43](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L43---operador)||||
+|[L44](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L40---origem)||||
+|[L45](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L41---parada)||||
+|[L46](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L42---parada-de-onibus)||||
+|[L47](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L47---paradas)||||
+|[L48](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L43---partida)||||
+|[L49](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---passageiro)||||
+|[L50](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L50---percurso)||||
+|[L51](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---planejador-de-viagem)||||
+|[L52](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L52---plano-de-viagem)||||
+|[L53](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L53---plataforma)||||
+|[L54](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L54---plano-de-partida)||||
+|[L55](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L55---pontuacao)||||
+|[L56](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L56---previsao-de-chegada)||||
+|[L57](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L57---procurar-rotas)||||
+|[L58](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota)||||
+|[L59](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L59---rotas-alternativas)||||
+|[L60](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L62-Tra%C3%A7ar-a-rota)||||
+|[L61](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63-Trajeto)||||
+|[L62](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L62---transito)||||
+|[L63]()||||
+|[L64](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L64-Transporte-P%C3%BAblico)||||
+|[L65](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio)||||
+|[L66](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L66-Veiculo)||||
+|[L67](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L67-Viagem)||||
 
 
 ### 5. Correção
