@@ -33,24 +33,35 @@ Segue abaixo a lista de perguntas do questionário:
 
 Questão 1 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-51-24%20(copy).png)
+
 Questão 2 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-51-51.png)
+
 Questão 3 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-52-02.png)
+
 Questão 4 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-52-11.png)
+
 Questão 5 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-52-35.png)
+
 Questão 6 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-52-41.png)
+
 Questão 7 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-52-48.png)
+
 Questão 8 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-52-54.png)
+
 Questão 9 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-53-01.png)
+
 Questão 10 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Perguntas%20valida%C3%A7%C3%A3o%20RichPicture/Screenshot%20from%202019-06-10%2012-53-16.png)
+
+
 ### 4. Conclusão
 Após O feedback Validação, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
 
