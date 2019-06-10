@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |06/06/2019|1.0|Criação da page|Matheus Toscano|
 |06/06/2019|1.1|Adição de conteúdo|Matheus Toscano|
+|10/06/2019|1.2|Inspeção |Mikhaelle Bueno|
 ***
 ##  Sumário
 
@@ -55,7 +56,7 @@ As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corr
 
 |Avaliador|Versão|Rastreabilidade|
 |:---|:---|:---|
-||||
+|Mikhaelle Bueno |1.0|[Questionário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|
 
 #### 4.1 Tabela de Avaliação Objetiva
 
