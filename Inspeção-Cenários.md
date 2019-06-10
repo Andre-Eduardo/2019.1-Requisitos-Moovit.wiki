@@ -57,7 +57,7 @@ Está rodada consistiu na preparação da equipe para a leitura e entendimento d
 7. Os cenários estão linkados com o léxicos ?
 8. Os atores estão linkados com léxicos ?
 
-Para a tabela de Regras especificas, o check list deve ser respondido com o  Id do cenário lincado, na coluna de "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
+Para a tabela de Regras especificas, o check list deve ser respondido com o  Id do cenário lincado, na coluna de "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.
 
 ### Critérios subjetivos 
 1. Você entendeu, a partir do título, o que o cenário se trata?
