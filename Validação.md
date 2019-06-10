@@ -30,7 +30,6 @@ Submetemos um questionário para usuários de alto nível do fórum do moovit (a
 ### 3. Validação
 Segue abaixo a verificação dos módulos:
 * [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-RichPicture)
-* [Validação Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Argumentação)
 
 ### 4. Conclusão
 Após a verificação e inspeção, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
