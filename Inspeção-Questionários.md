@@ -81,10 +81,10 @@ As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corr
 
 |Questionários| Qualidade Alta|Qualidade Média|Qualidade Baixa|
 |:---|:---|:---|:---|
-|[QUEST01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)
-|[QUEST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)
-|[QUEST03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)
-|[QUEST04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)
+|[QUEST01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|:heavy_check_mark:
+|[QUEST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)||:heavy_check_mark:|
+|[QUEST03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|||:heavy_check_mark:
+|[QUEST04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|:heavy_check_mark:
 
 ### 5. Correção
 
