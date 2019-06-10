@@ -63,7 +63,7 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 |Avaliador|Versão|Rastreabilidade|
 |:---|:---|:---|
-||||
+|Arthur Rodrigues|1.0|[Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Product-Backlog)|
 
 ### 4. Tabela de Inspeção
 
