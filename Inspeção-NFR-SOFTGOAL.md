@@ -42,12 +42,19 @@ Está rodada consistiu na preparação da equipe para a leitura e entendimento d
 
 ### 3.1.Regras especificas
 
-1. As tarefas estão descritas de forma correta?
-2. As metas são descritas na voz passiva?
-3. Todos os termos específicos estão presentes nos léxicos?
-4. A notação está padronizada?
-5. Os recursos mais importantes foram abordados ?
-6. O uso das softgoals estão de forma correta ? 
+1. O foco do modelo é demonstrar como um NFR Softgoal é cumprido?
+2. Os diagramas possuem rastreabilidade?
+3. O modelo contém Claim Softgoal?
+4. As labels de cumprimento dos NFR Softgoal e Operationalizing Softgoal foram feitas?
+5. Os diagramas possuem versionamento?
+6. Foi utilizado uma ferramenta adequada para criação do NFR? 
+7. Os Operationalizing Softgoal constituem funcionalidades escritas com o uso de verbos?
+8. O NFR contém mais que três níveis de contribuições?
+9. Existem correções para serem feitas?
+10. Há separação no uso de contribuições OR e AND e contruibuições help, make, hurt e break?
+11. As relações de dependência estão corretas?
+12. A notação está padronizada?
+13. Os NFR Softgoal constituem critérios de qualidade / Requisitos Não Funcionais?
 
 
 Para a tabela de Regras especificas, o check list deve ser respondido com o  Id do modelo lincado, na coluna de "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
@@ -77,14 +84,22 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ### 4.1.Regras especificas
 
-|Regras|Atende|Não atende|Motivo|
-|:---|:---|:---|:---|
-|As tarefas estão descritas de forma correta?|||||
-|As metas são descritas na voz passiva?||||
-|Todos os termos específicos estão presentes nos léxicos?||||
-|A notação está padronizada?||||
-|Os recursos mais importantes foram abordados ?||||
-|O uso das softgoals estão de forma correta ? ||||
+|Regras|Impacto|Atende|Não atende|Motivo|
+|:---|:---|:---|:---|:---|
+| O foco do modelo é demonstrar como um NFR Softgoal é cumprido?|Alto|:heavy_check_mark:|||
+| Os diagramas possuem rastreabilidade?|Alto|:heavy_check_mark:|||
+|O modelo contém Claim Softgoal?|Alto|:heavy_check_mark:|||
+|As labels de cumprimento dos NFR Softgoal e Operationalizing Softgoal foram feitas?|Alto|:heavy_check_mark:|||
+|Os diagramas possuem versionamento?|Alto|:heavy_check_mark:|||
+|Foi utilizado uma ferramenta adequada para criação do NFR? |Alto|:heavy_check_mark:|||
+|Os Operationalizing Softgoal constituem funcionalidades escritas com o uso de verbos?|Alto|:heavy_check_mark:|||
+|O NFR contém mais que três níveis de contribuições?|Alto|:heavy_check_mark:|||
+|Existem correções para serem feitas?|Alto|:heavy_check_mark:|||
+|Há separação no uso de contribuições OR e AND e contruibuições help, make, hurt e break?|Alto|:heavy_check_mark:|||
+|As relações de dependência estão corretas?|Alto|:heavy_check_mark:|||
+|A notação está padronizada?|Alto|:heavy_check_mark:|||
+|A notação está padronizada?|Alto|:heavy_check_mark:|||
+|Os NFR Softgoal constituem critérios de qualidade / Requisitos Não Funcionais?|Alto|:heavy_check_mark:|||
 
 |Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
 |:---|:---|:---|:---|
@@ -95,9 +110,9 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 ### 4.2.Qualidade exigida
 
-- Reprovação de 1 a 2 critérios - Qualidade Alta
-- Reprovação dentre 3 a 6 critérios - Qualidade Média
-- Reprovação em mais de 6 critérios - Qualidade Baixa
+- Reprovação de 1 a 2 critéri Qualidade Alta
+- Reprovação dentre 3 a 6 critéri Qualidade Média
+- Reprovação em mais de 6 critéri Qualidade Baixa
 
 |IStar| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
@@ -138,6 +153,6 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 * Na coluna de correção contem os links para as versões corrigidas.
 
 ### 6. Referencias
-1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+1. SERRANO, Maurício; SERRANO, Milene. Requisit Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
-2. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 010. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+2. SERRANO, Maurício; SERRANO, Milene. Requisit Slides Aula 010. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
