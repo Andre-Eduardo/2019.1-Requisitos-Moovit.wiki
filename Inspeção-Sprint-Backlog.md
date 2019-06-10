@@ -43,16 +43,16 @@ Para a tabela de Inspeção, o check list deve ser respondido colocando  um chec
 
 |Sprint|01|02|03|04|
 |:---|:---|:---|:---|:---|
-|EP01||
-|EP02||
-|EP03||
-|EP04||
-|EP05||
-|EP06||
-|EP07||
-|EP08||
-|EP09||
-|EP010||
+|EP01|:x:|:x:|:x:|:x:|
+|EP02|:x:|:x:|:x:|:x:|
+|EP03|:x:|:x:|:x:|:x:|
+|EP04|:x:|:x:|:x:|:x:|
+|EP05|:x:|:x:|:x:|:x:|
+|EP06|:x:|:x:|:x:|:x:|
+|EP07|:x:|:x:|:x:|:x:|
+|EP08|:x:|:x:|:x:|:x:|
+|EP09|:x:|:x:|:x:|:x:|
+|EP010|:x:|:x:|:x:|:x:|
 
 ### 4.2.Qualidade exigida
 
