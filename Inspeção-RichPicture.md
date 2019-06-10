@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|Arthur Rodrigues|
 |08/06/2019|1.1|Padronizando a Inspeção|Arthur Rodrigues|
+|08/06/2019|1.2|Inspeção|André Eduardo|
 
 ***
 ##  Sumário
