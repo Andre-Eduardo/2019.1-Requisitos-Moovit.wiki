@@ -1,8 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|04/06/2019|1.0|Criação da page|Fabiana Ribas|
-|04/06/2019|1.1|Adição de conteúdo|Fabiana Ribas|
-|05/06/2019|1.2|Adição de conteúdo|Arthur Rodrigues|
+|04/06/2019|1.0|Criação da page|Marcos Vinícius|
+|04/06/2019|1.1|Adição de conteúdo|Marcos Vinícius|
 
 ***
 
@@ -21,15 +20,17 @@
 ***
 
 ### 1. Introdução
-A análise atua na verificação e validação de fatos dentro da Engenharia de Requisitos. Verificação é uma análise de modelos cuja uma tarefa é avaliado por uma pessoas ou por um softwares. Tem como objetivo assegurar que o sistema produzido atenda às especificações estabelecidas.
+A análise atua na verificação e validação de fatos dentro da Engenharia de Requisitos. A Validação, é a certificação de que o sistema atende as necessidades e expectativas do cliente.
 
 ### 2. Metodologia
-Em uma equipe de 8 membros, foram divididos 2 tópicos para cada integrantes verificar e inspecionar, englobando todos os módulos já estudados na disciplina. Cada integrante desenvolveu sua própria checklist,entretanto, o mesmo foi disponibilizado para toda a equipe de forma a coletar diversas opiniões e pontos de vista.
 
-### 3. Verificação
+Submetemos um questionário para usuários de alto nível do fórum do moovit (administradores, top 10 mooviters e equipe do moovit). Onde estes puderam avaliar e validar o módulo de Rich Pictures. O formulário pode ser acessado por esse link : https://forms.gle/RkCaZRo7mWznEGCk8 . 
+
+
+### 3. Validação
 Segue abaixo a verificação dos módulos:
-* [Inspeção RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-RichPicture)
-* [Inspeção Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Argumentação)
+* [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-RichPicture)
+* [Validação Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Argumentação)
 * [Inspeção Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Question%C3%A1rios)
 * [Inspeção Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-StoryTelling)
 * [Inspeção Entrevistas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Entrevistas)
