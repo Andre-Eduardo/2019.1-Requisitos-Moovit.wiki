@@ -45,7 +45,7 @@ Questão 5 .
 Questão 6 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-39.png)
 Questão 7 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-39.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-48.png)
 Questão 8 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-17-03.png)
 Questão 9 .
