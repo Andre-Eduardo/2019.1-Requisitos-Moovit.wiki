@@ -41,7 +41,7 @@ Segue abaixo a verificação dos módulos:
 * [Inspeção Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Especificação-Suplementar)
 * [Inspeção Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Sprint-Backlog)
 * [Inspeção Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Product-Backlog)
-* [Inspeção NFR](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/)
+* [Inspeção NFR](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-NFR-SOFTGOAL)
 * [Inspeção i*](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-IStar)
 
 ### 4. Conclusão
