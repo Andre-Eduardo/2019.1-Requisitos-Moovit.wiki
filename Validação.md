@@ -26,6 +26,9 @@ A análise atua na verificação e validação de fatos dentro da Engenharia de 
 
 Submetemos um questionário para usuários de alto nível do fórum do moovit (administradores, top 10 mooviters e equipe do moovit). Onde estes puderam avaliar e validar o módulo de Rich Pictures. O formulário pode ser acessado por esse link : https://forms.gle/RkCaZRo7mWznEGCk8 . 
 
+Foi criado um protótipo de alta fidelidade para validar requisitos que foram elicitados na introspecção e que não estão presentes até a presente versão do moovit. [Protótipo moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Verificacao%20e%20validacao/prototipo.pdf)
+[Prototipação no figma](https://www.figma.com/file/CL25InTmb9JhdCI97P2HI5KL/Untitled?node-id=0%3A1)
+
 
 ### 3. Validação
 Segue abaixo a verificação dos módulos:
