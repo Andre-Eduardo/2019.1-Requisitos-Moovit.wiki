@@ -39,7 +39,7 @@
 
 |Avaliador|Versão do Rich Picture|Rastreabilidade|
 |:---:|:---:|:---:|
-|(quem avaliar preenche)|1.2|[RichPicture v1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2)|
+|André Eduardo|1.2|[RichPicture v1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2)|
 
  **CheckList**
 
@@ -58,7 +58,7 @@
 |Rich Picture|Atende|Atende parcialmente|Não atende|Motivo|
 |:---|:---|:---|:---|:---|
 |1|2,3,4,5,7||1,6||
-|2|2,3|4,5,7|1,6||
+|2|2,3,4,5,7||1,6||
 |3|1,2,3,4,5||6,7||
 |4|1,2,3,4,5||6,7||
 |5|1,2,3,4,5||6,7||
@@ -73,13 +73,13 @@
 
 |Rich Picture| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
-|1|||||
-|2|||||
-|3|||||
-|4|||||
-|5|||||
-|6|||||
-|7|||||
+|1|x|||1 e 6|
+|2|x|||1 e 6|
+|3|x|||6 e 7|
+|4|x|||6 e 7|
+|5|x|||6 e 7|
+|6|x|||6 e 7|
+|7|x|||6 e 7|
 
 ### 5. Correção
 
