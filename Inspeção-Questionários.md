@@ -62,16 +62,16 @@ As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corr
 
 |Questionários|[QUEST01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|
 |:---|:---|:---|:---|:---|
-| Os questionários seguem padrões pré-estabelecidos?||||||||
-| Os questionários foram feitos usando uma ferramenta especifica para este uso?||||||||
+| Os questionários seguem padrões pré-estabelecidos?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
+| Os questionários foram feitos usando uma ferramenta especifica para este uso?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
 
 
 #### 4.1 Tabela de Avaliação Subjetiva
 
 |Questionários|[QUEST01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|
 |:---|:---|:---|:---|:---|
-| Os questionários estão levantando requisitos em quantidade satisfatórias?||||||||
-| Os questionários possuem poucas ou nenhuma questão que não obteve resposta relevante ao projeto?||||||||
+| Os questionários estão levantando requisitos em quantidade satisfatórias?|5|3|2|5||||
+| Os questionários possuem poucas ou nenhuma questão que não obteve resposta relevante ao projeto?|5|3|1|5||||
 
 #### 4.2 Critério de qualidade
 
