@@ -7,6 +7,8 @@ Por se tratar de um levantamento de requisitos onde a todo instante teriamos ace
 
 ## Storytelling
 
+Pessoas por sessão: Em grupo
+
 Quantidades no projeto: **2**
 
 Quantidade de pessoas desenvolvendo: **2**
@@ -33,6 +35,9 @@ Requisitos levantados: **19**
 ***
 
 ## Introspecção
+
+
+Pessoas por sessão: Individual
 
 Quantidades no projeto: **4**
 
