@@ -76,13 +76,13 @@ As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corr
 
 |Introspecções|[INT01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|
 |:---|:---|:---|:---|:---|
-| A introspecção possui uma persona bem definida?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:||||
-| A introspecçao possui objetivo claro?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:||||
-| A introspecção possui contexto claro e coerente com a aplicação?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:||||
+| A introspecção possui uma persona bem definida?|:five:|:five:|:five:|:zero:||||
+| A introspecçao possui objetivo claro?|:five:|:five:|:five:|:zero:||||
+| A introspecção possui contexto claro e coerente com a aplicação?|:five:|:five:|:five:|:zero:||||
 | A introspecção está levantando requisitos em quantidades satisfatorias?|||||||||
-| A introspecção está com prioridades coerentes para cada requisito?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||||
-| A introspecção possui contexto escrito de forma de fácil leitura e entendimento?|:heavy_check_mark:|:heavy_check_mark:|:x:|||||
-| A introspecção deixa um legado de resultados que se propagam a outras modelagens?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
+| A introspecção está com prioridades coerentes para cada requisito?|:five:|:five:|:five:|:five:|||||
+| A introspecção possui contexto escrito de forma de fácil leitura e entendimento?|:five:|:five:|:five:|:zero:||||
+| A introspecção deixa um legado de resultados que se propagam a outras modelagens?|:five:|:five:|:five:|:five:||||
 
 #### 4.2 Critério de qualidade
 
