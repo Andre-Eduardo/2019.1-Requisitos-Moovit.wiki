@@ -38,7 +38,7 @@
 
 |Avaliador|Versão da Argumentação|Rastreabilidade|
 |:---:|:---:|:---:|
-|(quem avaliar preenche)|1.2|[Argumentação v1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1.2)|
+|Andre Eduardo|1.2|[Argumentação v1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1.2)|
 
  **Check List**
 
@@ -57,8 +57,8 @@
 
 |Argumentação|Atende|Atende parcialmente|Não atende|Motivo|
 |:---:|:---|:---|:---|:---|
-|1||
-|2||
+|1|1,2,3,4,5,7||6|
+|2|1,2,3,4,5,7||6|
 
 #### 4.2 Critério de qualidade
 
@@ -68,8 +68,8 @@
 
 |Argumentação| Qualidade Alta|Qualidade Média|Qualidade Baixa|
 |:---:|:---|:---|:---|
-|1||||
-|2||||
+|1|x|||
+|2|x|||
 
 
 ### 5. Correção
