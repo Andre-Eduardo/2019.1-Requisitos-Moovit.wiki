@@ -82,7 +82,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 
 |Responsável pela correção|Versão|Rastreabilidade|
 |--|--|--|
-||||
+|Todo o grupo|1.0|[Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)|
 
 **Spring Backlog não implementado**
 
