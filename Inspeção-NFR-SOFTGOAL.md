@@ -1,6 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|09/06/2019|1.0|Criação da page|Gustavo Duarte Moreira|
+|09/06/2019|1.0|Criação da page|Marcos Vinícius Rodrigues|
 
 
 ***
