@@ -25,7 +25,7 @@
 Foi acordado nessa etapa que o grupo irá avaliar todos os módulos já feitos, dessa forma garantindo a revisão de todos os artefatos. Após a divisão, cada integrante ficou responsável por fazer uma check list de inspeção para os artefatos de sua escolha. Houve uma rodada de preparação para que houvesse a homogenização da equipe em relação a como será feita a inspeção e o preenchimento das tabelas, além de possíveis correções na check list.  Para o preenchimento das tabelas, outro integrante, diferente do que criou a check list, será responsável pela inspeção. Assim, as inspeções serão usadas para rever, corrigir e refatorar os documentos de requisitos produzidos durante o semestre na disciplina de Requisitos.
 
 ### 2. Visão Geral
-Neste trabalho foi feita a inspeção do [IStar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) relacionados ao aplicativo moovit.
+Neste trabalho foi feita a inspeção do [NFR Softgoal](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-NFR-SOFTGOAL) relacionados ao aplicativo moovit.
 - Inspeção dos título;
 - Inspeção das metas/objetivos;
 - Inspeção dos contexto;
@@ -60,12 +60,12 @@ Está rodada consistiu na preparação da equipe para a leitura e entendimento d
 Para a tabela de Regras especificas, o check list deve ser respondido com o  Id do modelo lincado, na coluna de "Atende" se cumprir com o que é pedido e "Não atende" se o contrario.No caso de não atender, deve-se especificar o motivo.
 
 ### Critérios subjetivos 
-1. Você entendeu, a partir do título, o que o modelo Istar se trata?
-2. Você entendeu as metas/objetivos do IStar?
-3. Você conseguiu identificar os atores nos IStar?
-4. Você entendeu os episódios descritos nos modelos IStar?
+1. Você entendeu, a partir do título, o que o modelo NFR Softgoal se trata?
+2. Você entendeu as metas/objetivos do NFR Softgoal?
+3. Você conseguiu identificar os atores nos NFR Softgoal?
+4. Você entendeu os episódios descritos nos modelos NFR Softgoal?
 
-Para a tabela de critérios subjetivos, o check list deve ser respondido com o  Id do IStar lincado, dentre as opções fornecidas como:"Entendi/Consegui" se você pôde, com clareza, entender ou identificar os itens especificados,"Entendi parcialmente/Consegui com dificuldade" se você conseguiu entender ou identificar, com dificuldade os itens especificados e "Não intendi/consegui" se você não conseguiu entender ou identificar os itens especificados.
+Para a tabela de critérios subjetivos, o check list deve ser respondido com o  Id do NFR Softgoal lincado, dentre as opções fornecidas como:"Entendi/Consegui" se você pôde, com clareza, entender ou identificar os itens especificados,"Entendi parcialmente/Consegui com dificuldade" se você conseguiu entender ou identificar, com dificuldade os itens especificados e "Não intendi/consegui" se você não conseguiu entender ou identificar os itens especificados.
 
 ### 3.2.Qualidade exigida
 
@@ -88,25 +88,25 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |:---|:---|:---|:---|:---|
 | O foco do modelo é demonstrar como um NFR Softgoal é cumprido?|Alto|:heavy_check_mark:|||
 | Os diagramas possuem rastreabilidade?|Alto|:heavy_check_mark:|||
-|O modelo contém Claim Softgoal?|Alto|:heavy_check_mark:|||
+|O modelo contém Claim Softgoal?|Médio|:heavy_check_mark:|||
 |As labels de cumprimento dos NFR Softgoal e Operationalizing Softgoal foram feitas?|Alto|:heavy_check_mark:|||
 |Os diagramas possuem versionamento?|Alto|:heavy_check_mark:|||
-|Foi utilizado uma ferramenta adequada para criação do NFR? |Alto|:heavy_check_mark:|||
+|Foi utilizado uma ferramenta adequada para criação do NFR? |Médio|:heavy_check_mark:|||
 |Os Operationalizing Softgoal constituem funcionalidades escritas com o uso de verbos?|Alto|:heavy_check_mark:|||
 |O NFR contém mais que três níveis de contribuições?|Alto|:heavy_check_mark:|||
 |Existem correções para serem feitas?|Alto|:heavy_check_mark:|||
 |Há separação no uso de contribuições OR e AND e contruibuições help, make, hurt e break?|Alto|:heavy_check_mark:|||
 |As relações de dependência estão corretas?|Alto|:heavy_check_mark:|||
 |A notação está padronizada?|Alto|:heavy_check_mark:|||
-|A notação está padronizada?|Alto|:heavy_check_mark:|||
+|A notação está padronizada?|Médio|:heavy_check_mark:|||
 |Os NFR Softgoal constituem critérios de qualidade / Requisitos Não Funcionais?|Alto|:heavy_check_mark:|||
 
 |Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
 |:---|:---|:---|:---|
-|Você entendeu, a partir do título, o que o modelo Istar se trata?||||
-|Você entendeu as metas/objetivos do IStar?||||
-|Você conseguiu identificar os atores nos IStar?||||
-|Você entendeu os episódios descritos nos modelos IStar?||||
+|Você entendeu, a partir do título, o que o modelo NFR Softgoal se trata?|:heavy_check_mark:|||
+|Você entendeu as metas/objetivos do NFR Softgoal?|:heavy_check_mark:|||
+|Você conseguiu identificar os atores nos NFR Softgoal?|:heavy_check_mark:|||
+|Você entendeu os episódios descritos nos modelos NFR Softgoal?|:heavy_check_mark:|||
 
 ### 4.2.Qualidade exigida
 
@@ -114,12 +114,12 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 - Reprovação dentre 3 a 6 critéri Qualidade Média
 - Reprovação em mais de 6 critéri Qualidade Baixa
 
-|IStar| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
+|NFR Softgoal| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
-|ISR01|||||
-|ISR02|||||
-|ISR03|||||
-|ISR04|||||
+|NFR01|:heavy_check_mark:||||
+|NFR02|:heavy_check_mark:||||
+|NFR03||:heavy_check_mark:|||
+|NFR04||:heavy_check_mark:|||
 
 ***
 ### 5. Correção

@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|04/06/2019|1.0|Criação da page|Marcos Vinícius|
-|04/06/2019|1.1|Adição de conteúdo|Marcos Vinícius|
+|07/06/2019|1.0|Criação da page|Marcos Vinícius|
+|07/06/2019|1.1|Adição de conteúdo|Marcos Vinícius|
 
 ***
 
@@ -29,24 +29,24 @@ Submetemos um questionário para usuários de alto nível do fórum do moovit (a
 
 ### 3. Validação
 Segue abaixo a verificação dos módulos:
-* [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-RichPicture)
-* [Validação Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Argumentação)
-* [Inspeção Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Question%C3%A1rios)
-* [Inspeção Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-StoryTelling)
-* [Inspeção Entrevistas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Entrevistas)
-* [Inspeção Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Introspec%C3%A7%C3%A3o)
-* [Inspeção Brainsortorming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Brainstorming)
-* [Inspeção Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Cen%C3%A1rios)
-* [Inspeção Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos)
-* [Inspeção Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Casos-de-Uso)
-* [Inspeção Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Especificação-Suplementar)
-* [Inspeção Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Sprint-Backlog)
-* [Inspeção Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspeção-Product-Backlog)
-* [Inspeção NFR](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-NFR-SOFTGOAL)
-* [Inspeção i*](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-IStar)
+* [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-RichPicture)
+* [Validação Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Argumentação)
+* [Validação Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Question%C3%A1rios)
+* [Validação Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-StoryTelling)
+* [Validação Entrevistas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Entrevistas)
+* [Validação Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Introspec%C3%A7%C3%A3o)
+* [Validação Brainsortorming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Brainstorming)
+* [Validação Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Cen%C3%A1rios)
+* [Validação Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos)
+* [Validação Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Casos-de-Uso)
+* [Validação Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Especificação-Suplementar)
+* [Validação Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Sprint-Backlog)
+* [Validação Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Product-Backlog)
+* [Validação NFR](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-NFR-SOFTGOAL)
+* [Validação i*](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-IStar)
 
 ### 4. Conclusão
-Após a verificação e inspeção, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
+Após a verificação e Validação, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
 
 ### 5. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
