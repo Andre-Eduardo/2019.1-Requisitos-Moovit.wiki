@@ -32,14 +32,25 @@ Segue abaixo o resultado parcial da validação do módulo:
 *
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2011-15-59.png)
 
-Questão 1
-Questão 1
-Questão 1
-Questão 1
-Questão 1
-Questão 1
-Questão 1
-Questão 1
+Questão 1 .
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-15-31.png)
+Questão 2 .
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-15-51.png)
+Questão 3 .
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-01.png)
+Questão 4 .
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-22.png)
+Questão 5 .
+
+Questão 6 .
+
+Questão 7 .
+
+Questão 8 .
+
+Questão 9 .
+
+Questão 10 .
 
 
 ### 4. Conclusão
