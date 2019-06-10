@@ -26,7 +26,7 @@ A análise atua na verificação e validação de fatos dentro da Engenharia de 
 
 Submetemos um questionário para usuários de alto nível do fórum do moovit (administradores, top 10 mooviters e equipe do moovit). Onde estes puderam avaliar e validar o módulo de Rich Pictures. O formulário pode ser acessado por esse link : https://forms.gle/RkCaZRo7mWznEGCk8 . 
 
-[Questionário Rich Pictures]()
+[Questionário Rich Pictures](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Question%C3%A1rio-Rich-Pictures)
 
 
 ### 3. Validação
