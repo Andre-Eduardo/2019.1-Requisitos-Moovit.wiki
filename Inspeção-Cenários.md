@@ -151,14 +151,14 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 ### 5.1.Correção da Regras Especificas
 |Inspeção|Correção|
 |:---|:---|
-|1|||
-|2|||
-|3|||
-|4|||
-|5|||
-|6|||
-|7|||
-|8|||
+|1|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)|
+|2|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
+|3|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
+|4|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
+|5|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
+|6|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
+|7|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
+|8|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
 
 * Na coluna de correção contem os links para as versões corrigidas.
 
