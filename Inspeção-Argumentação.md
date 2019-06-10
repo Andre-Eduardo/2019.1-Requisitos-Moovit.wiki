@@ -44,7 +44,7 @@
 
 |-|Questões|Impacto|
 |--|--|--|
-|1|Os Argumentos são relevantes?|Alto|
+|1|Existem argumentos?|Alto|
 |2|Existem conflitos?|Alto|
 |3|Os conflitos são solucionados?|Alto|
 |4|Existem inferências?|Alto|
