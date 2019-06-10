@@ -1,4 +1,4 @@
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-30.png)|Data|Versão|Descrição|Autor|
+|Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |07/06/2019|1.0|Criação da page|Marcos Vinícius|
 |07/06/2019|1.1|Adição de conteúdo|Marcos Vinícius|
