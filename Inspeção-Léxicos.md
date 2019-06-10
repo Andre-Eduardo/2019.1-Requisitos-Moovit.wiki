@@ -118,17 +118,17 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |critérios|Atende|Atende parcialmente|Não atende|
 |:---|:---|:---|:---|
-|O léxico contem um termo?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo), [L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)|||
-|O léxico contem uma ou mais noções?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo), [L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)|||
-|O léxico contem um ou mais impactos?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo), [L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)|||
-|O léxico possui hiperlinks?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo), [L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)||[L63]()|
-|A noção possui uma definição similar a de um dicionario?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo), [L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)|||
+|O léxico contem um termo?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo),[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores),[L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile),[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)|||
+|O léxico contem uma ou mais noções?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo),[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores),[L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile),[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)|||
+|O léxico contem um ou mais impactos?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo),[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores), [L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile),[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)|||
+|O léxico possui hiperlinks?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo),[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores),[L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile),[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)||[L63]()|
+|A noção possui uma definição similar a de um dicionario?|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo),[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores),[L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile),[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)|||
 |O sujeito, quando classificado como um verbo, tem descrita na noção: a)quem realiza; b)quando acontece; c)quais os procedimentos envolvidos;||||
 |O sujeito, quando classificado como um verbo, deve ter descrito em seu impacto: a)quais os reflexos da ação no ambiente;||||
-|O sujeito, quando classificado como um objeto, deve possui descrito em sua noção: a)a definição do objeto; b)identificação de outros objetos que o mesmo se relaciona;||||
-|O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto: a)ações que podem ser aplicados ao seu objeto;||||
-|O sujeito, quando classificado como estado, deve possui descrito em sua noção: a)o que significa; b)quando ocorre determinado estado;|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo), [L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)|||
-|O sujeito, quando classificado como estado, deve possui descrito em seu impacto: a)identificação de outros estados; b)identificação de outras ações que podem ocorrer a partir do estado que se descreve;|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo), [L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)|||
+|O sujeito, quando classificado como um objeto, deve possui descrito em sua noção: a)a definição do objeto; b)identificação de outros objetos que o mesmo se relaciona;|[L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile),[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)|||
+|O sujeito, quando classificado como um objeto, deve possuir descrito em seu impacto: a)ações que podem ser aplicados ao seu objeto;|[L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile),[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)|||
+|O sujeito, quando classificado como estado, deve possui descrito em sua noção: a)o que significa; b)quando ocorre determinado estado;|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo),[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)|||
+|O sujeito, quando classificado como estado, deve possui descrito em seu impacto: a)identificação de outros estados; b)identificação de outras ações que podem ocorrer a partir do estado que se descreve;|[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo),[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)|||
 
 ***
 
@@ -143,8 +143,8 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |:---|:---|:---|:---|
 |[L01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo)|:heavy_check_mark:|||
 |[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)|:heavy_check_mark:|||
-|[L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile)||||
-|[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)||||
+|[L03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile)|:heavy_check_mark:|||
+|[L04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L04--Aplica%C3%A7%C3%A3o-Web)|:heavy_check_mark:|||
 |[L05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario)||||
 |[L06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L06---avaliar-motorista)||||
 |[L07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L07---avaliar-viagem)||||
@@ -203,7 +203,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |[L60](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L62-Tra%C3%A7ar-a-rota)||||
 |[L61](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L63-Trajeto)||||
 |[L62](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L62---transito)||||
-|[L63]()||||
+|[L63]()|||:x:|
 |[L64](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L64-Transporte-P%C3%BAblico)||||
 |[L65](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio)||||
 |[L66](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L66-Veiculo)||||
