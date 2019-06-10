@@ -50,60 +50,39 @@
 |4|Contém narração (áudio)?|Médio|
 |5|Foi utilizada a técnica de priorização de requisitos?|Alto|
 |6|Foi empregada técnicas de contagem de história?|Médio|
-|7|Possui Rastreabilidade?|Médio|
-|8|Possui Versionamento?|Médio|
+|7|Possui Rastreabilidade?|Alto|
+|8|Possui Versionamento?|Alto|
 |9|A história foi validada por outros integrantes?|Alto|
 |10|A história tem uma linguagem cotidiana?|Médio|
 
 <br><br>
 
-**ST1 - Definindo Rotas**
+**Tabela de Inspeção**
 
-|Avaliador|Versão|Rastreabilidade|
-|--|--|--|
-|Arthur Rodrigues|1.0|[ST 1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas)|
+|StoryTelling|01|02|03|04|05|06|07|08|09|10|
+|:---:|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|[ST1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas)|:x:|:heavy_check_mark:|:heavy_check_mark:|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
-|Questão|Se aplica|Observações|
-|:--:|:--:|--|
-|[1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Não|Não foi definida uma persona.|
-|[2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-ins3pe%C3%A7%C3%A3o)|Sim||
-|[4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Não|Não consta.|
-|[5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[6](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[7](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Não|Não consta|
-|[8](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[9](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
+#### 4.2 Critério de qualidade
 
-<br><br>
+- Reprovação de 1 a 2 critérios - Qualidade Alta
+- Reprovação dentre 3 a 6 critérios - Qualidade Média
+- Reprovação em mais de 6 critérios - Qualidade Baixa
 
-**ST2 - Interação de novo usuário com o sistema**
-
-|Avaliador|Versão|Rastreabilidade|
-|--|--|--|
-|Arthur Rodrigues|1.0|[ST 2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|
-
-|Questão|Se aplica|Observações|
-|:--:|:--:|--|
-|[1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-ins3pe%C3%A7%C3%A3o)|Sim||
-|[4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Não|Não possui link para a gravação.|
-|[5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[6](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[7](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Não|Não está documentada.|
-|[8](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[9](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
-|[10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-StoryTelling#4-inspe%C3%A7%C3%A3o)|Sim||
+|StoryTelling| Qualidade Alta|Qualidade Média|Qualidade Baixa|
+|:---:|:---:|:---:|:---|
+|[ST1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas)|:heavy_check_mark:|
+|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|:heavy_check_mark:||
 
 ### 5. Correção
 
 A seguir foi feita as correções dos erros encontrados.
 
-|StoryTelling|1|2|
-|:---|:---|:---|
-|1|||
+|StoryTelling|1|2|3|4|5|6|7|8|9|10|
+|:---:|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|[ST1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas)||
+|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|
 
 
 
