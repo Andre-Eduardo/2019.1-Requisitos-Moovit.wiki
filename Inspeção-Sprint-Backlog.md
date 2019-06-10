@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|André Eduardo|
+|09/06/2019|1.1|Inspeção|Arthur Rodrigues|
 
 
 ***
@@ -63,17 +64,17 @@ Para a tabela de qualidade exigida, o check list deve ser respondido de forma ma
 - Reprovação em mais de 2 critérios - Qualidade Baixa
 
 |Léxicos| Qualidade Alta|Qualidade Média|Qualidade Baixa|
-|:---|:---|:---|:---|
-|EP01|||
-|EP02|||
-|EP03|||
-|EP04|||
-|EP05|||
-|EP06|||
-|EP07|||
-|EP08|||
-|EP09|||
-|EP010||
+|:---|:---|:---|:---:|
+|EP01|||:x:|
+|EP02|||:x:|
+|EP03|||:x:|
+|EP04|||:x:|
+|EP05|||:x:|
+|EP06|||:x:|
+|EP07|||:x:|
+|EP08|||:x:|
+|EP09|||:x:|
+|EP010|||:x:|
 
 
 ### 5. Correção
@@ -82,6 +83,8 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |Responsável pela correção|Versão|Rastreabilidade|
 |--|--|--|
 ||||
+
+**Spring Backlog não implementado**
 
 ### 6. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
