@@ -7,36 +7,34 @@
 
 ##  Sumário
 
-1. [Introdução](#1-introdução)
-
-2. [Metodologia](#2-metodologia)
-
-3. [Verificação](#3-Diagrama-De-Casos-de-uso)
-
-
-
-4. [Conclusão](#4-Conclusão)
-
-5. [Referências](#5-referências)
+1. [Regras especificas](#3-Diagrama-De-Casos-de-uso)
+2. [Inspeção](#3-Diagrama-De-Casos-de-uso)
+3. [Tabela de Inspeção](#3-Diagrama-De-Casos-de-uso)
+4. [Qualidade exigida](#3-Diagrama-De-Casos-de-uso)
+4. [Correção](#3-Diagrama-De-Casos-de-uso)
+6. [Referências](#5-referências)
 
 ***
 
-### 1. Introdução
-
-
-### 2. Metodologia
-
-
-### 3. Inspeção
+### 1.Regras especificas
 **Lista de critérios**
-**1.** O Sprint Backlog abrange todas as historias de usuario?
+
+**1.** O Sprint Backlog abrange todas as historias de usuário?
 
 **2.** O Sprint Backlog  mantem uma media de pontuação entre as sprints?
 
 **3.** O Épico apresenta uma descrição sobre as funcionalidades a serem implementadas ?
 
 **4.** As Historias de usuário da tabela apresentam links para seus respectivos conteúdos  ?
-### 4. Tabela de Inspeção
+
+### 2. Inspeção
+
+|Avaliador|Versão|Rastreabilidade|
+|--|--|--|
+||||
+
+### 3. Tabela de Inspeção
+Para a tabela de Inspeção, o check list deve ser respondido colocando  um check mark :heavy_check_mark:, nas colunas  correspondentes se cumprir com o que é pedido, ou :x: caso não cumpra.
 
 |Sprint|01|02|03|04|
 |:---|:---|:---|:---|:---|
@@ -50,6 +48,36 @@
 |EP08||
 |EP09||
 |EP010||
-### 5. <a name="referências">Referências</a>
+
+### 4.2.Qualidade exigida
+
+Para a tabela de qualidade exigida, o check list deve ser respondido de forma mais subjetiva, com um check mark :heavy_check_mark: dentre as opções fornecidas como:"Qualidade Alta" em caso de reprovação em 0 critérios,"Qualidade Média" no caso de reprovação dentre 1 a 2 critérios e "Qualidade Baixa" na reprovação em mais de 2 critérios dos itens especificados.
+
+- Reprovação de 0 critério - Qualidade Alta
+- Reprovação dentre 1 a 2 critérios - Qualidade Média
+- Reprovação em mais de 2 critérios - Qualidade Baixa
+
+|Léxicos| Qualidade Alta|Qualidade Média|Qualidade Baixa|
+|:---|:---|:---|:---|
+|EP01|||
+|EP02|||
+|EP03|||
+|EP04|||
+|EP05|||
+|EP06|||
+|EP07|||
+|EP08|||
+|EP09|||
+|EP010||
+
+
+### 5. Correção
+A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspeção. A equipe de inspeção é responsável por assegurar que todos os defeitos encontrados estejam corrigidos.
+
+|Responsável pela correção|Versão|Rastreabilidade|
+|--|--|--|
+||||
+
+### 6. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
