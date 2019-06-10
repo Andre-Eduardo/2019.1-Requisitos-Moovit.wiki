@@ -130,7 +130,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |C18|:heavy_check_mark:|||-|
 |C19|:heavy_check_mark:|||-|
 |C20|:heavy_check_mark:|||-|
-|C21|:heavy_check_mark:|||1,2,3,4,5,6,7 e 8|
+|C21|||:heavy_check_mark:|1,2,3,4,5,6,7 e 8|
 |C22|:heavy_check_mark:|||-|
 |C23|:heavy_check_mark:|||-|
 |C24|:heavy_check_mark:|||-|
