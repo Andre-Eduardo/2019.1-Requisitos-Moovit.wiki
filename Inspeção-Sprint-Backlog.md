@@ -9,7 +9,7 @@
 
 1. [Regras especificas](#3-Diagrama-De-Casos-de-uso)
 2. [Inspeção](#3-Diagrama-De-Casos-de-uso)
-3. [Tabela de Inspeção](#3-Diagrama-De-Casos-de-uso)
+3. [Preparação](#3-Diagrama-De-Casos-de-uso)
 4. [Qualidade exigida](#3-Diagrama-De-Casos-de-uso)
 4. [Correção](#3-Diagrama-De-Casos-de-uso)
 6. [Referências](#5-referências)
@@ -33,7 +33,12 @@
 |--|--|--|
 ||||
 
-### 3. Tabela de Inspeção
+### 3. Preparação
+
+|Data|Participação|Observação|
+|:---|:---|:---|
+||||
+
 Para a tabela de Inspeção, o check list deve ser respondido colocando  um check mark :heavy_check_mark:, nas colunas  correspondentes se cumprir com o que é pedido, ou :x: caso não cumpra.
 
 |Sprint|01|02|03|04|
