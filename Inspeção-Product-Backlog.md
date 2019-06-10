@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|André Eduardo|
 |07/06/2019|1.1|Correções da estrutura |André Eduardo|
+|09/06/2019|1.1|Correções na preparação |André Eduardo|
 
 ***
 
@@ -35,6 +36,7 @@ Um dos integrantes do grupo realizará a inspeção por introspecção e outro s
 |Data|Participação|Observação|
 |:---|:---|:---|
 |08/06/2019|Fabiana Ribas|No critério "8.A historias mantem um mesmo padrão de escrita?", qual seria esse padrão? pode especificar?|
+|08/06/2019|André Eduardo |Durante a revisão optou-se por retirar o critério "8.A historias mantem um mesmo padrão de escrita?"  |
 
 Através do material disponibilizado na disciplina o grupo inspecionará os casos de uso utilizando as seguintes perguntas:
 
@@ -54,9 +56,7 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 **7.** As historias estão estruturadas da forma adequada ao padrão? Ex: Ator, Desejo, Para que possa.
 
-**8.** A historias mantem um mesmo padrão de escrita?
-
-**9.** A Historia pertence a algum épico? 
+**8.** A Historia pertence a algum épico? 
 
 ### 4. Inspeção
 
@@ -66,8 +66,8 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 ### 4. Tabela de Inspeção
 
-|Product Backlog|01|02|03|04|05|06|07|08|09|
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|Product Backlog|01|02|03|04|05|06|07|08|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |US01||
 |US02||
 |US03||
@@ -163,8 +163,8 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 A seguir foi feita as correções dos erros encontrados.
 
-|Product Backlog|1|2|3|4|5|6|7|8|9
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|Product Backlog|1|2|3|4|5|6|7|8|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |US01||
 |US02||
 |US03||
