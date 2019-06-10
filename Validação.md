@@ -30,7 +30,7 @@ Submetemos um questionário para usuários de alto nível do fórum do moovit (a
 ### 3. Validação
 Segue abaixo a verificação dos módulos:
 
-* [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-RichPicture)
+* [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture-)
 * [Validação Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Argumentação)
 * [Validação Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Question%C3%A1rios)
 * [Validação Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-StoryTelling)
