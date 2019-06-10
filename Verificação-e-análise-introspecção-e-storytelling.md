@@ -3,6 +3,8 @@
 Durante o processo de verificação uma análise pode ser fundamentada quando foi notado que alguns artefatos são mais faceis de atingir determinado ponto de qualidade, quando se observa as resposta de seus respectivos checklists.
 É notório que algumas modelagens tem a capacidade e facilidade elevada em levantar funcionalidades/requisitos quando comparados a outros, neste breve estudo podemos observar os casos de três técnicas de elicitações de requisitos e como elas propagam os dados e informações gerados em seus documentos adiante.
 
+Por se tratar de um levantamento de requisitos onde a todo instante teriamos acesso ao aplicativo já em funcionamento, algumas técnicas podem ser viesadas já que em tese estamos com o aplicativo aberto olhando o fruto já implementado destas técnicas. Ao se comparar os números de requisitos levantados que ainda não existem no aplicativo, podemos ter um estudo melhor sobre quão significativas e importantes estas técnicas são para levantar dados iniciais para o decorrer do projeto.
+
 ## Storytelling
 
 Quantidades no projeto: **2**
@@ -10,6 +12,8 @@ Quantidades no projeto: **2**
 Quantidade de pessoas desenvolvendo: **2**
 
 Requisitos levantados: **19**
+
+*`Ao todo foram levantadas **1** funcionalidades que não existem no aplicativo mobile ou web`*
 
 **No storytelling se propagaram:**
 * **[C01 - Adicionar locais favoritos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav)**
