@@ -28,7 +28,7 @@ O tema foi decidido por votação utilizando o telegram como plataforma.
 Outros aplicativos e programas na votação: Rappi, Podcast, Magalu, Soundcloud, Enjoei, Skype, Shazam e TrackId.
 
 ## Grupo
-O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software do 1º Semestre de 2019. Sendo eles:
+O grupo Moovit é composto por 7 alunos da disciplina de Requisitos de Software do 1º Semestre de 2019. Sendo eles:
 
 | Nome | Matrícula | GitHub |
 | ------ | ------ | ------- |
