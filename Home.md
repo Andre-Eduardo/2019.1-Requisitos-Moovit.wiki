@@ -20,7 +20,7 @@ O aplicativo permite que a população tenha acesso a trajetos de ônibus, metr�
 
 De acordo com a companhia, o Moovit conta com 400 milhões de usuários nas plataformas Android, IOS e Web. Atende 2.700 cidades em 90 países, possui suporte para 45 idiomas. No Brasil, a empresa está presente em mais de 200 cidades, incluindo todas as capitais.
 
-Alguns concorrentes: Citymapper, Trafi, +Ônibus Brasília
+Alguns concorrentes: Citymapper, Trafi, +Ônibus Brasília.
 
 ## Sobre a Escolha do Tema
 O tema foi decidido por votação utilizando o telegram como plataforma.
@@ -33,13 +33,11 @@ O grupo Moovit é composto por 9 alunos da disciplina de Requisitos de Software 
 | Nome | Matrícula | GitHub |
 | ------ | ------ | ------- |
 | André Eduardo Souza de Oliveira | 16/0111978| [Andre-Eduardo](https://github.com/Andre-Eduardo) |
-|Arthur Rodrigues | 16/0112974 | [arthurarp](https://github.com/arthurarp)
+| Arthur Rodrigues | 16/0112974 | [arthurarp](https://github.com/arthurarp)
 | Fabiana Ribas| 16/0005736 | [fabianaribas](https://github.com/fabianaribas)
 | Gustavo Duarte Moreira | 15/0059957| [gustavoduartemoreira](https://github.com/gustavoduartemoreira) |
-| Ingrid da Cruz Galvão dos Santos Soares | 16/0125162 | [ingrdst](https://github.com/ingrdst)|
 | Marcos Vinícius Rodrigues da Conceição | 17/0150747 | [marcos-mv](https://github.com/marcos-mv) |
 | Matheus Toscano| 13/0015377 | [teustoscano](https://github.com/teustoscano)
-| Michel Martins de Camargo| 15/0043201 | [micheldcamargo](https://github.com/micheldcamargo)
 | Mikhaelle de Carvalho Bueno| 15/0018673 | [mikhaelle](https://github.com/Mikhaelle) |
 
 ## Comunicação
