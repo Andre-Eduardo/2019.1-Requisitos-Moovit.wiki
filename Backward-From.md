@@ -14,3 +14,26 @@
 ***
 
 ### 1. Introdução
+Este artefato busca ligar os requisito levantado ao longo dos módulos anteriores  aos  seus respectivos métodos de elicitação e modelagem, utilizando rastreabilidade Backward From.
+
+### Legenda
+#### Modelagem
+|Código|Significado|
+|:---|:---|
+|IS|iStar|
+|NFR|NFR Framework|
+|US|User Story|
+|ECU|Especificações de Caso de Uso|
+|DCU|Diagramas de Caso de Uso|
+|L|Léxicos|
+|C|Cenários|
+
+#### Elicitação
+|Código|Significado|
+|:---|:---|
+|AP|Análise de Protocolo|
+|AD|Análise de Discurso|
+|ENT|Entrevista|
+|Q|Questionário|
+|INT|Introspecção|
+|ST|Storytelling|
