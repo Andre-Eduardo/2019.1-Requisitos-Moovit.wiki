@@ -15,3 +15,24 @@
 
 ### 1. Introdução
 Este artefato busca ligar os requisito levantado ao longo dos módulos anteriores aos seus respectivos métodos de elicitação e modelagem, utilizando rastreabilidade Foward From
+
+### Foward From
+
+#### Tabela de Requisitos Funcionais
+|Código|Descrição|US|Épico|Funcionalidade|
+|:---|:---|:---|:---|:---|
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+|RF1|||||
+
