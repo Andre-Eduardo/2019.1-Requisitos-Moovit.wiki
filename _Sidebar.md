@@ -35,3 +35,9 @@
 * :ballot_box_with_check:[Verificação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Verificação)
 
 * :heavy_check_mark:[Validação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação)
+
+### Módulo VI - Engenharia de Requisitos - Pós-Rastreabilidade
+
+* [Foward-From](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Foward-From)
+
+* [Backward-From](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Backward-From)
