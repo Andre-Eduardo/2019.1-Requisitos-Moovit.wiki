@@ -80,6 +80,3 @@ Desenvolvimento
 
 #### Elo
 * ***Alocação:*** [UC006](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas) alocado em [US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)
-
-* ***Agregação:***Tomando como base que os Cenários podem ser
-compostos
