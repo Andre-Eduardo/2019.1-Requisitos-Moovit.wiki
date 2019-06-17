@@ -3,6 +3,7 @@
 |16/06/2019|1.0|Criação da page|André Eduardo|
 |17/06/2019|1.1|Alteração de informações|Gustavo Duarte Moreira|
 |17/06/2019|1.2|Adição de conteúdo|Arthur Rodrigues|
+|17/06/2019|1.3|Adição de conteúdo|Matheus Toscano|
 
 
 ***
