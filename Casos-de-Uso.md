@@ -11,6 +11,7 @@
 |29/04/2019|1.7.1|Correção de número de UC |Gustavo Duarte Moreira|
 |29/04/2019|1.8|Revisão da página |Fabiana Ribas|
 |11/05/2019|1.9|Adição de conteúdo|Mikhaelle Bueno|
+|11/05/2019|2.0|Adição de conteúdo|Matheus Toscano|
 ***
 
 ##  Sumário
@@ -59,7 +60,7 @@ Os casos de uso são compostos por:
 ### [UC005- Gerenciar Viagens Favoritas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005-Gerenciar-Viagens-Favoritas)
 ### [UC006- Pesquisar Todas As Linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas)
 ### [UC007- Pesquisar Estações Ao Redor](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009)
-### [UC008- Mover Mapa Ao Redor](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Mover-Mapa-Ao-Redor)
+### [UC008- Mover Mapa Ao Redor](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor)
 ### [UC009- Acompanhar Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Acompanhar-Viagem)
 ### [UC010- Escolher No Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Escolher-No-Mapa)
 ### [UC011- Planejar Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem)
