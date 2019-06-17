@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |16/06/2019|1.0|Criação da page|André Eduardo|
+|16/06/2019|1.1|Adição de conteúdo|Arthur Rodrigues|
 
 
 ***
@@ -25,8 +26,8 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF2|consultar o horario que um transporte passa em determinada parada|[US002](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002) |[P02 Grade horaria](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria)|[IMG02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/horario-da-parada.jpg)|
 |RF3|Definir uma rota|[US003](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-rota.jpg)|
 |RF4|Realizar uma viagem|[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/iniciar-viagem.jpg)|
-|RF5|Consultar grade horaria do trasporte|[US005](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/grade-horaria.jpg)|
-|RF6|||||
+|RF5|Consultar grade horaria do transporte|[US005](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/grade-horaria.jpg)|
+|RF6|Escolher ponto de partida ou destino diretamente no mapa|[US0010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Escolher-No-Mapa)|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/Pesquisar_mapa.jpeg)|
 |RF7|||||
 |RF8|||||
 |RF9|||||
