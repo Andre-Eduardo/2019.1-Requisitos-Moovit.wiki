@@ -43,6 +43,6 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 #### Tabela de Requisitos  Não Funcionais
 |Código|Descrição|NFR|Funcionalidade|
 |:---|:---|:---|:---|
-|RNF1|Compatibilidade entre vários sistemas|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)||
+|RNF1|Compatibilidade entre vários sistemas|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)|[IMG01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/mobile_web.png)|
 |RNF2|O app deve ter uma interface intuitiva|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)||
 |RNF3||||
