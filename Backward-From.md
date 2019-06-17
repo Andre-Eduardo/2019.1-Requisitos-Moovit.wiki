@@ -41,13 +41,13 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 ### Backward From
 
 #### Tabela de Requisitos Funcionais
-|Código|Descrição|Modelagem|Elo|
-|:---|:---|:---|:---|
-|RF1||||
-|RF2||||
-|RF3||||
-|RF4||||
-|RF5||||
+|Código|Descrição|Elicitação|Modelagem|Elo|
+|:---|:---|:---|:---|:---|
+|RF1|Pesquisar uma linha de transporte||[US001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001);<br>[P01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte)||
+|RF2|consultar o horario que um transporte passa em determinada parada|||
+|RF3|Definir uma rota|||
+|RF4|Realizar uma viagem|||
+|RF5|Consultar grade horaria do trasporte|||
 |RF6||||
 |RF7||||
 |RF8||||
