@@ -44,10 +44,10 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |Código|Descrição|Elicitação|Modelagem|Elo|
 |:---|:---|:---|:---|:---|
 |RF1|Pesquisar uma linha de transporte||[US001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001);<br>[P01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte)||
-|RF2|consultar o horario que um transporte passa em determinada parada|||
-|RF3|Definir uma rota|||
-|RF4|Realizar uma viagem|||
-|RF5|Consultar grade horaria do trasporte|||
+|RF2|consultar o horario que um transporte passa em determinada parada||[US002](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002);<br> [P02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria)||
+|RF3|Definir uma rota||[US003](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003);<br>[P03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)||
+|RF4|Realizar uma viagem||[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004);<br> [P03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)||
+|RF5|Consultar grade horaria do trasporte||[US005](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005);<br>[P03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)||
 |RF6||||
 |RF7||||
 |RF8||||
