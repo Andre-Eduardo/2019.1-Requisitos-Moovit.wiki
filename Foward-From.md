@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |16/06/2019|1.0|Criação da page|André Eduardo|
 |17/06/2019|1.1|Alteração de informações|Gustavo Duarte Moreira|
+|17/06/2019|1.2|Adição de conteúdo|Arthur Rodrigues|
 
 
 ***
@@ -27,7 +28,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF3|O usuário deve ser capaz de definir uma rota|[US003](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-rota.jpg)|
 |RF4|O usuário deve ser capaz de realizar uma viagem|[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/iniciar-viagem.jpg)|
 |RF5|O usuário deve ser capaz de consultar a grade horaria do trasporte|[US005](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/grade-horaria.jpg)|
-|RF6|||||
+|RF6|Escolher ponto de partida ou destino diretamente no mapa|[US0010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Escolher-No-Mapa)|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/Pesquisar_mapa.jpeg)|
 |RF7|||||
 |RF8|||||
 |RF9|||||
