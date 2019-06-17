@@ -64,3 +64,10 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RNF1|Compatibilidade entre vários sistemas|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)|
 |RNF2||||
 |RNF3||||
+
+## Elos 
+### E01
+#### Categoria
+Desenvolvimento
+#### Elo
+*** Alocação: ***
