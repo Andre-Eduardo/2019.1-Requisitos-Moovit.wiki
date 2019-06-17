@@ -48,5 +48,4 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RNF2|O app deve ter uma interface intuitiva|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|[IMG01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/home.jpeg) [IMG02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/linhas.jpeg)|
 |RNF3|Prevenção de erros|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)||
 |RNF4|Estética e designe minimalista|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)||
-|RNF5|Prevenção de erros|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)||
-|RNF6|Ajuda e suporte ao usuário|[NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usuário)
+|RNF5|Ajuda e suporte ao usuário|[NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usuário)
