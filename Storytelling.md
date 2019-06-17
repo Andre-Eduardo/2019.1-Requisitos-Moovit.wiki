@@ -5,7 +5,7 @@
 |09/04/2019|1.2|Adição de conteúdo |Andre Eduardo|
 |10/04/2019|1.3|Adição de conteúdo |Arthur Rodrigues|
 |10/04/2019|1.4|Revisão de conteúdo|Arthur Rodrigues|
-
+|17/06/2019|1.5|Adicionando novo requisito| André Eduardo|
 
 |Nome|Papel|Observação|
 |:---|:---|:---|
@@ -28,12 +28,12 @@ Alguns dias após passar na entrevista de emprego o usuário deu início no trab
 
 |ID|Requisito|Prioridade| Rastro | 
 |:---|:---|:---|:---| 
-|RF|O app deve ter acesso a localização via GPS|Must|Story| 
-|RF| O usuário deve poder escolher o horário de chegada ao seu destino |Should|Story| 
-|RF|O app deve organizar a exibição dos ônibus pelo tempo de trajeto|Should|Story|
-|RF| O usuário deve ser avisado quando estiver na hora de descer do ônibus|Must|Story| 
-|RF|o app pode sugerir adicionar uma rota muito usada aos favoritos|Could|Story| 
-
+|01|O app deve ter acesso a localização via GPS|Must|Story| 
+|02| O usuário deve poder escolher o horário de chegada ao seu destino |Should|Story| 
+|03|O app deve organizar a exibição dos ônibus pelo tempo de trajeto|Should|Story|
+|04| O usuário deve ser avisado quando estiver na hora de descer do ônibus|Must|Story| 
+|05|o app pode sugerir adicionar uma rota muito usada aos favoritos|Could|Story| 
+|06|O Usuário deve poder definir uma rota |Must|Story| 
 # ST 2 - Interação de novo usuário com o sistema
 
 Um certo dia, Bruno, de 22 anos, estudante, precisou fazer uma visita a seu amigo que morava distante de sua cidade. Ele que era familiarizado com tecnologias, decidiu utilizar algum aplicativo que o ajudasse nesta viagem, pois ele não conhecia a cidade do amigo, e por isso ele podia se perder. Ao pesquisar na biblioteca de aplicativos de seu smartphone, encontrou o aplicativo Moovit e decidiu fazer o download, pois a aplicação tinha uma boa avaliação dos usuários; era compatível com o seu dispositivo, devido a versão do sistema operacional do celular dele não ser a mais nova, podia não executar; era leve, e isso era importante pra ele, pois não tinha muito espaço para armazenamento; e o fato de ser gratuito. Ao abrir o app se deparou com uma interface agradável e bonita, e isso ja o fez ele ter uma boa impressão além do fato do aplicativo não exigir uma autenticação do usuário. Como não conhecia o destino para onde estava indo, decidiu colocar o endereço na caixa de pesquisa, que estava localizada no centro da tela, em vez de pesquisar por linhas ou pontos de ônibus.
@@ -48,18 +48,18 @@ Ao ir para a página de resultados, Bruno ali viu que podia alterar a qualquer m
 
 |ID|Requisito|Prioridade| Rastro | 
 |:---|:---|:---|:---| 
-|RF|O app deve ter uma opção de busca por caixa de pesquisa|Must|Story|
-|RNF|O app deve ser compatível com diferentes sistemas|Must|Story|
-|RNF| O app deve preservar os dados do usuário de modo que o usuário fique mais confortável ao utilizar|Must|Story|
-|RF|O app deve ter a opção de marcar no mapa o seu lugar de partida|Must|Story|
-|RF|O app não deve exigir uma autenticação de usuário para executar as principais funcionalidades |Must|Story|
-|RF|O app deve ter informações em tempo real dos horários das linhas de ônibus|Must|Story|
-|RNF|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo|Should|Story|
-|RNF|O app deve ter uma interface intuitiva   |Should|Story|
-|RF|O app deve coletar dados de localização do usuário, se o mesmo autorizar, quando ele estiver ou não usando o aplicativo |Should|Story|
-|RF|O app deve ter a opção de criar conta|Should|Story|
-|RNF|O app deve exigir pouco espaço de armazenamento|Could|Story|
-|RNF|O app deve ter um layout agradável e bonito.  |Could|Story|
-|RF|O app deve ter a opção de compartilhar viagem |Would|Story|
-|RF|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|Would|Story|
+|RF01|O app deve ter uma opção de busca por caixa de pesquisa|Must|Story|
+|RNF01|O app deve ser compatível com diferentes sistemas|Must|Story|
+|RNF02| O app deve preservar os dados do usuário de modo que o usuário fique mais confortável ao utilizar|Must|Story|
+|RF2|O app deve ter a opção de marcar no mapa o seu lugar de partida|Must|Story|
+|RF3|O app não deve exigir uma autenticação de usuário para executar as principais funcionalidades |Must|Story|
+|RF4|O app deve ter informações em tempo real dos horários das linhas de ônibus|Must|Story|
+|RNF03|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo|Should|Story|
+|RNF04|O app deve ter uma interface intuitiva   |Should|Story|
+|RF5|O app deve coletar dados de localização do usuário, se o mesmo autorizar, quando ele estiver ou não usando o aplicativo |Should|Story|
+|RF6|O app deve ter a opção de criar conta|Should|Story|
+|RNF005|O app deve exigir pouco espaço de armazenamento|Could|Story|
+|RNF06|O app deve ter um layout agradável e bonito.  |Could|Story|
+|RF07|O app deve ter a opção de compartilhar viagem |Would|Story|
+|RF08|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|Would|Story|
 
