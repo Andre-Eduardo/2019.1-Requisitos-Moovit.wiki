@@ -34,8 +34,8 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF7|O usuário poderá reportar as condições do transporte|[US012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha)|[P04 Avaliação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao)|[IMG07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/reportar_condicoes.jpeg)|
 |RF8|O usuário poderá agendar uma viagem|[US011](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem)|[P03 Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG08]() ** colocar depois|
 |RF9|O usuário poderá gerenciar as viagens recentes|[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)|[P07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|[IMG09]()** colocar depois|
-|RF10|||||
-|RF11|||||
+|RF10|O usuário poderá pesquisar pelas estações ao redor|[US007](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC007)|[P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG10]()**colocar depois|
+|RF11|O usuário deve ter a opção de interagir com o mapa para definir um local|[US008](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor)|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG11]()** colocar depois|
 |RF12|||||
 |RF13|||||
 |RF14|||||
