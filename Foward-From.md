@@ -32,7 +32,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF5|O usuário deve ser capaz de consultar a grade horaria do trasporte|[US005](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/grade-horaria.jpg)|
 |RF6|Escolher ponto de partida ou destino diretamente no mapa|[US010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Escolher-No-Mapa)|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/Pesquisar_mapa.jpeg)|
 |RF7|O usuário poderá reportar as condições do transporte|[US012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha)|[P04 Avaliação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao)|[IMG07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/reportar_condicoes.jpeg)|
-|RF8|||||
+|RF8|O usuário poderá agendar uma viagem|[US011](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem)|[P03 Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG08]() ** colocar depois|
 |RF9|||||
 |RF10|||||
 |RF11|||||
