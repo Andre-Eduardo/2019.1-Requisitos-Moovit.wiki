@@ -57,6 +57,10 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF12||||
 |RF13||||
 |RF14||||
+|RF14||||
+
+|RF14||||
+
 
 #### Tabela de Requisitos  Não Funcionais
 |Código|Descrição|Elicitação|Modelagem|
