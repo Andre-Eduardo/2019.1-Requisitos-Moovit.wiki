@@ -86,12 +86,12 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |Código|Descrição|Fonte|Elicitação|Modelagem|
 |:---|:---|:---|:---|:---|
 |RNF1|Compatibilidade entre vários sistemas|[LICENÇA,Moovitapp Global – End User License Agreement-Moovit.](http://static.moovitapp.com/userguide/license.pdf)|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF01|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)<br>[ES5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-suportabilidade)|
-|RNF2|O app deve ter uma interface intuitiva|NIELSEN, Jakob. Usability engineering, page 88. Elsevier, 1994.|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
+|RNF2|O app deve ter uma interface intuitiva|NIELSEN, Jakob. Usability engineering, page 88. Elsevier, 1994.|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF04|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
 |RNF3|Prevenção de erros|NIELSEN, Jakob. Usability engineering, page 145. Elsevier, 1994.|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
-|RNF4|O app deve preservar os dados do usuário de modo que o usuário fique mais confortável ao utilizar||||
-|RNF5|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo||||
-|RNF6|O app deve exigir pouco espaço de armazenamento||||
-|RNF7|O app deve ter um layout agradável e bonito.||||
+|RNF4|O app deve preservar os dados do usuário de modo que o usuário fique mais confortável ao utilizar||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF02|[]()|
+|RNF5|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF03||
+|RNF6|O app deve exigir pouco espaço de armazenamento||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF05||
+|RNF7|O app deve ter um layout agradável e bonito.||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF06||
 |RNF8|||||
 
 
