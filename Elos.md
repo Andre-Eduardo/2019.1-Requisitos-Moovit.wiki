@@ -132,8 +132,9 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
-
+* Cenário [C20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20-saber-descer) - Saber Onde descer
+* lexico [L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao) - Notificação
+* Caso de Uso [UC09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem) - Acompanhar viagem 
 #### Elo
 --
 
