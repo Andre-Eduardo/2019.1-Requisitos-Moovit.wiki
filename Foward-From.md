@@ -73,3 +73,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RNF7|O app deve ter um layout agradável e bonito.|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|-|
 |RNF8|Ajuda e suporte ao usuário|[NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usuário)|[IMG10](https://i.imgur.com/tpfSToc.jpg)|
 |RNF9|Estética e designe minimalista|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|-|
+
+## Observações
+
+[Neste link](https://docs.google.com/spreadsheets/d/15Hw3nTRgurVUi64iQYu0P0rRND2btCAs9thX0EWIuEg/edit#gid=0) se encontram a rastreabilidade dos temas, épicos e casos de uso.
