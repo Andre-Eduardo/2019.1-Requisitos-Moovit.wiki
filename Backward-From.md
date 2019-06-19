@@ -78,13 +78,6 @@ A equipe de 7 membros se dividiu em 2 grupos de 4 e 3 pessoas para preencher a t
 |RF22|O Usuário deve conseguir realizar login|-|[P017](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P017---login)<br>[UC24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--acessar-perfil)<br>|[E22]()|
 |RF23|O app deve ter a opção de criar conta|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[P05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta)<br>|[E23]()|
 |RF24|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[UC015](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Visualizar-perfil)|[E24]()|
-|RF25|||||
-|RF26|||||
-|RF27|||||
-|RF28|||||
-|RF29|||||
-|RF30|||||
-|RF31|||||
 
 
 #### Tabela de Requisitos  Não Funcionais
@@ -94,7 +87,7 @@ A equipe de 7 membros se dividiu em 2 grupos de 4 e 3 pessoas para preencher a t
 |RNF2|O app deve ter uma interface intuitiva|[10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF04|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
 |RNF3|Prevenção de erros|[10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
 |RNF4|O app deve preservar os dados do usuário de modo que o usuário fique mais confortável ao utilizar|[TERMOS-DE-SERVIÇO,Moovit Terms of Service(pt)-Moovit.](https://moovitapp.com/en-us/legal/terms-of-service-pt-pt/)|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF02|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)|
-|RNF5|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF03||
+|RNF5|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo|-|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF03|-|
 |RNF6|O app deve exigir pouco espaço de armazenamento|[TERMOS-DE-SERVIÇO,Moovit Terms of Service(pt)-Moovit.](https://moovitapp.com/en-us/legal/terms-of-service-pt-pt/)|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF05|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)|
 |RNF7|O app deve ter um layout agradável e bonito.|[10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF06|[ES6](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-design)<br>[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
 |RNF8|Ajuda e suporte ao usuário|[CENTRAL-DE-AJUDA - Moovit](https://moovitapp.zendesk.com/hc/pt)|[ES7](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-requisitos-de-sistema-de-ajuda-e-de-documenta%C3%A7%C3%A3o-de-usu%C3%A1rio-on-line)|[NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usu%C3%A1rio)|
