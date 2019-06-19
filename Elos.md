@@ -1,3 +1,7 @@
+|Data|Versão|Descrição|Autor|
+|:---|:---|:---|:---|
+|19/06/2019|1.0|Criação da page|André Eduardo|
+
 ## Elos 
 
 ### E01
