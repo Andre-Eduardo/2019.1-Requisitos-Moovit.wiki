@@ -7,7 +7,7 @@
 |17/06/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
 |19/06/2019|1.5|Adição de conteúdo|Matheus Toscano|
 |19/06/2019|1.6|Adição de conteúdo|Fabiana Ribas|
-|19/06/2019|1.6|Adição de conteúdo|Marcos Vinícius Rodrigues|
+|19/06/2019|1.7|Adição de conteúdo|Marcos Vinícius Rodrigues|
 |19/06/2019|1.8|Inclusão do tema na tabela|Gustavo Duarte Moreira|
 
 
