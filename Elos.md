@@ -119,9 +119,9 @@ Desenvolvimento
 * Cenário [C17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C17---reportar-condicoes-do-onibus) - Reportar condições do ônibus
 * Cenário [C18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C18---reportar-incidente-na-esta%C3%A7%C3%A3o-ou-linha-ou-transporte) - Reportar incidente na estação,linha ou trasporte 
 * Cenário [C19](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C19---reportar-lota%C3%A7%C3%A3o-do-transporte) - Reportar Lotação do trasporte
-* lexico [L05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario) - Avaliação do usuário
-* lexico [L06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L06---avaliar-motorista) - Avaliar motorista
-* lexico [L07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L07---avaliar-viagem) - Avaliar Viagem
+* léxico [L05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario) - Avaliação do usuário
+* léxico [L06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L06---avaliar-motorista) - Avaliar motorista
+* léxico [L07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L07---avaliar-viagem) - Avaliar Viagem
 * Caso de Uso [UC012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha) - Reportar condições
 
 #### Elo
@@ -129,6 +129,7 @@ Desenvolvimento
 * ***Agregação:*** [C18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C18---reportar-incidente-na-esta%C3%A7%C3%A3o-ou-linha-ou-transporte) Agrega [L07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L07---avaliar-viagem)
 * ***Agregação:*** [C19](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C19---reportar-lota%C3%A7%C3%A3o-do-transporte) Agrega [L05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario) 
 * ***Agregação:*** [C15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C15---reportar) Agrega [C16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C16---reportar-condi%C3%A7%C3%B5es-de-limpeza-do-transporte-ou-linha), [C17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C17---reportar-condicoes-do-onibus),[C18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C18---reportar-incidente-na-esta%C3%A7%C3%A3o-ou-linha-ou-transporte) e [C19](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C19---reportar-lota%C3%A7%C3%A3o-do-transporte)
+* ***Representação:*** [UC012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha) Representa [C15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C15---reportar)
 
 ### E08
 
@@ -137,10 +138,11 @@ Desenvolvimento
 
 #### Elementos Rastreáveis
 * Cenário [C20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20-saber-descer) - Saber Onde descer
-* lexico [L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao) - Notificação
+* léxico [L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao) - Notificação
 * Caso de Uso [UC09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem) - Acompanhar viagem 
 #### Elo
---
+* ***Agregação:*** [C20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20-saber-descer) Agrega [L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao) 
+* ***Alocação:*** [C20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20-saber-descer) alocado em [UC09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem)
 
 ### E09
 
@@ -149,12 +151,11 @@ Desenvolvimento
 
 #### Elementos Rastreáveis
 * Caso de Uso [UC09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem) - Acompanhar viagem 
-* lexico [L51](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---planejador-de-viagem) - Planejar viagem
+* léxico [L51](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---planejador-de-viagem) - Planejar viagem
 * Caso de Uso [UC11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem) - Planejar viagem
 * Épico [P018](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar)
 #### Elo
---
-
+* ***Representação:***[UC09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem) e [L51](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---planejador-de-viagem) representam [P018](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar)
 ### E10
 
 #### Categoria
@@ -166,8 +167,10 @@ Desenvolvimento
 * Especificação Suplementar [RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03)
 * Istar [ISR04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
 #### Elo
---
 
+* ***Representação:*** [ISR04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) representam [UC05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005-Gerenciar-Viagens-Favoritas)
+* ***Agregação:*** [[RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03) Agrega [UC05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005-Gerenciar-Viagens-Favoritas)
+ 
 ### E11
 
 #### Categoria
