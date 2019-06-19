@@ -13,13 +13,16 @@
 ##  Sumário
 
 1. [Introdução](#1-introdução)
-
+2. [Metodologia](#2-metodologia)
 
 
 ***
 
 ### 1. Introdução
 Este artefato busca ligar os requisito levantado ao longo dos módulos anteriores  aos  seus respectivos métodos de elicitação e modelagem, utilizando rastreabilidade Backward From.
+
+### 2. Metodologia
+A equipe de 7 membros se dividiu em 2 grupos de 4 e 3 pessoas para preencher a tabela com os devido requisitos funcionais e não funcionais, além de fazer a relação dos elos e lincagem dos artefatos, englobando todos os módulos já estudados na disciplina. Entretanto, apesar da divisão de grupos, a tabala está disponibilizada para toda a equipe de forma a agilizar a lincagem, organização dos dados informados nas tabelas e a revisão final do trabalho.
 
 ### Legenda
 #### Modelagem
