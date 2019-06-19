@@ -32,7 +32,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 #### [Tabela de Requisitos Funcionais - Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Foward-From-tabela-v1)
 
 #### Tabela de Requisitos Funcionais - Versão 2.0
-|Código|Descrição|Tema|Épico|US|Funcionalidade|
+|Código|Descrição|Tema|Épico|US-UC|Funcionalidade|
 |:---|:---|:---|:---|:---|:---|
 |RF1|O usuário deve ser capaz de pesquisar uma linha de transporte|[Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[P01 Transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte)|[US001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)|[![IMG01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-por-linha.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-por-linha.gif)|
 |RF2|O usuário deve ser capaz de consultar o horario que um transporte passa em determinada parada|[Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[P02 Grade horaria](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria)|[US002](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)|[![IMG02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/consultar-horario-parada.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/consultar-horario-parada.gif)|
