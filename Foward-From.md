@@ -5,7 +5,7 @@
 |17/06/2019|1.2|Adição de conteúdo|Arthur Rodrigues|
 |17/06/2019|1.3|Adição de conteúdo|Matheus Toscano|
 |17/06/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
-|17/06/2019|1.5|Adição de conteúdo|Matheus Toscano|
+|19/06/2019|1.5|Adição de conteúdo|Matheus Toscano|
 
 
 ***
@@ -53,7 +53,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF6|Escolher ponto de partida ou destino diretamente no mapa|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[US010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Escolher-No-Mapa)|[IMG06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/Pesquisar_mapa.jpeg)|
 |RF7|O usuário poderá reportar as condições do transporte|[P04 Avaliação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao)|[US012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha)|[IMG07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/reportar_condicoes.jpeg)|
 |RF8|O usuário poderá agendar uma viagem|[US011](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem)|[P03 Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/agendar_horario.jpeg)|
-|RF9|O usuário poderá gerenciar as viagens recentes|[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)|[P07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|[IMG09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/gerenciar_recentes.jpeg)[IMG10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/gerenciar-recentes.gif)|
+|RF9|O usuário poderá gerenciar as viagens recentes|[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)|[P07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|![IMG10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/gerenciar-recentes.gif)|
 |RF10|O usuário poderá pesquisar pelas estações ao redor|[US007](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC007)|[P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/estacoes_proximas.jpeg)|
 |RF11|O usuário deve ter a opção de interagir com o mapa para definir um local|[US008](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor)|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/escolher_no_mapa.jpeg)|
 |RF12|O usuário deve poder favoritar uma rota|[P05 Conta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta)|[US013](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us013)|![IMG12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/adicionar-favorito.gif)|
