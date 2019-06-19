@@ -16,13 +16,16 @@
 ##  Sumário
 
 1. [Introdução](#1-introdução)
-
+2. [Metodologia](#2-metodologia)
 
 
 ***
 
 ### 1. Introdução
 Este artefato busca ligar os requisito levantado ao longo dos módulos anteriores aos seus respectivos métodos de elicitação e modelagem, utilizando rastreabilidade Foward From
+
+### 2. Metodologia
+
 
 ### Foward From
 
