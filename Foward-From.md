@@ -59,6 +59,11 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF12|O usuário deve poder favoritar uma rota|[P05 Conta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta)|[US013](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us013)|![IMG12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/adicionar-favorito.gif)|
 |RF13|||||
 |RF14|||||
+|RF14|||||
+|RF14|||||
+|RF14|||||
+|RF14|||||
+|RF14|||||
 
 
 #### Tabela de Requisitos  Não Funcionais
