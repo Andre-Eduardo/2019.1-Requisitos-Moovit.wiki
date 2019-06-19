@@ -100,7 +100,9 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
+* Caso de Uso [UC010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Escolher-No-Mapa) - Escolher No Mapa
+* Cenário [C09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C09-definir-rota) - Definir Rota
+* Épico [P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa) - mapa
 
 #### Elo
 --
@@ -111,9 +113,7 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
-* Caso de Uso [UC010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Escolher-No-Mapa) - Escolher No Mapa
-* Cenário [C09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C09-definir-rota) - Definir Rota
-* Épico [P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa) - mapa
+
 #### Elo
 --
 
