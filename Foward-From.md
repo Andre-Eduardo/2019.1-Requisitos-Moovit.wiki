@@ -56,7 +56,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF9|O usuário poderá gerenciar as viagens recentes|[P07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)|[IMG09]()** colocar depois|
 |RF10|O usuário poderá pesquisar pelas estações ao redor|[P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[US007](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC007)|[IMG10]()**colocar depois|
 |RF11|O usuário deve ter a opção de interagir com o mapa para definir um local|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[US008](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor)|[IMG11]()** colocar depois|
-|RF12|O usuário deve poder favoritar uma rota|[P05 Conta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta)|[US013](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us013)||
+|RF12|O usuário deve poder favoritar uma rota|[P05 Conta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta)|[US013](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us013)|[IMG12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/adicionar-favorito.gif)|
 |RF13|||||
 |RF14|||||
 
