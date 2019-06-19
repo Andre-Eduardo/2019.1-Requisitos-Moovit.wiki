@@ -113,6 +113,15 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
+* Cenário [C15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C15---reportar) - Reportar
+* Cenário [C16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C16---reportar-condi%C3%A7%C3%B5es-de-limpeza-do-transporte-ou-linha) - Reportar condiçoes de limpeza do trasporte ou linha
+* Cenário [C17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C17---reportar-condicoes-do-onibus) - Reportar condições do ônibus
+* Cenário [C18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C18---reportar-incidente-na-esta%C3%A7%C3%A3o-ou-linha-ou-transporte) - Reportar incidente na estação,linha ou trasporte 
+* Cenário [C19](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C19---reportar-lota%C3%A7%C3%A3o-do-transporte) - Reportar Lotação do trasporte
+* lexico [L05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario) - Avaliação do usuário
+* lexico [L06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L06---avaliar-motorista) - Avaliar motorista
+* lexico [L07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L07---avaliar-viagem) - Avaliar Viagem
+* Caso de Uso [UC012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha) - Reportar comdições
 
 #### Elo
 --
