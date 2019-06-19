@@ -48,7 +48,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF17||||[![IMG17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20017%20Baixar%20mapas%20offline.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20017%20Baixar%20mapas%20offline.gif)|
 |RF18||||[![IMG18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20018%20Configuarar%20Aplica%C3%A7%C3%A3o.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20018%20Configuarar%20Aplica%C3%A7%C3%A3o.gif)|
 |RF19||||[![IMG19](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2019%20Pesquisar%20alertas.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2019%20Pesquisar%20alertas.gif)|
-|RF20|||||
+|RF20||||[![IMG20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2020%20Pesquisa%20linhas.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2020%20Pesquisa%20linhas.gif)|
 |RF21|||||
 |RF22|||||
 |RF23|||||
