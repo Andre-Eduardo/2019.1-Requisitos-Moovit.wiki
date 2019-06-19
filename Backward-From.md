@@ -132,7 +132,7 @@ Desenvolvimento
 * IStar [ISR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) - Procurar rotas  
 
 #### Elo
-* ***Agregação: *** [P03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem) agrega [US002](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)
+* ***Agregação:*** [P03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem) Agrega [US002](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)
 
 * ***Representação:*** [ISR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) Representa [C09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C09-definir-rota)
 
