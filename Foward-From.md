@@ -22,7 +22,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 
 ### Foward From
 
-#### Tabela de Requisitos Funcionais
+#### Tabela de Requisitos Funcionais - Versão 1.0
 |Código|Descrição|US|Épico|Funcionalidade|
 |:---|:---|:---|:---|:---|
 |RF1|O usuário deve ser capaz de pesquisar uma linha de transporte|[US001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)|[P01 Transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte)|[IMG01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-linha.jpg)|
@@ -34,6 +34,25 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF7|O usuário poderá reportar as condições do transporte|[US012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha)|[P04 Avaliação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao)|[IMG07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/reportar_condicoes.jpeg)|
 |RF8|O usuário poderá agendar uma viagem|[US011](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem)|[P03 Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[IMG08]() ** colocar depois|
 |RF9|O usuário poderá gerenciar as viagens recentes|[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)|[P07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|[IMG09]()** colocar depois|
+|RF10|O usuário poderá pesquisar pelas estações ao redor|[US007](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC007)|[P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG10]()**colocar depois|
+|RF11|O usuário deve ter a opção de interagir com o mapa para definir um local|[US008](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor)|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG11]()** colocar depois|
+|RF12|||||
+|RF13|||||
+|RF14|||||
+
+
+#### Tabela de Requisitos Funcionais - Versão 2.0
+|Código|Descrição|Épico|US|Funcionalidade|
+|:---|:---|:---|:---|:---|
+|RF1|O usuário deve ser capaz de pesquisar uma linha de transporte|[P01 Transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte)|[US001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)|[IMG01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-linha.jpg)|
+|RF2|O usuário deve ser capaz de consultar o horario que um transporte passa em determinada parada|[P02 Grade horaria](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria)|[US002](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)|[IMG02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/horario-da-parada.jpg)|
+|RF3|O usuário deve ser capaz de definir uma rota|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[US003](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|[IMG03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-rota.jpg)|
+|RF4|O usuário deve ser capaz de realizar uma viagem|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|[IMG04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/iniciar-viagem.jpg)|
+|RF5|O usuário deve ser capaz de consultar a grade horaria do trasporte|[P03 viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[US005](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|[IMG05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/grade-horaria.jpg)|
+|RF6|Escolher ponto de partida ou destino diretamente no mapa|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[US010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Escolher-No-Mapa)|[IMG06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/Pesquisar_mapa.jpeg)|
+|RF7|O usuário poderá reportar as condições do transporte|[P04 Avaliação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao)|[US012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha)|[IMG07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/reportar_condicoes.jpeg)|
+|RF8|O usuário poderá agendar uma viagem|[P03 Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|[US011](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem)|[IMG08]() ** colocar depois|
+|RF9|O usuário poderá gerenciar as viagens recentes|[P07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista#id---us029)|[US004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)|[IMG09]()** colocar depois|
 |RF10|O usuário poderá pesquisar pelas estações ao redor|[US007](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC007)|[P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG10]()**colocar depois|
 |RF11|O usuário deve ter a opção de interagir com o mapa para definir um local|[US008](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor)|[P06 Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)|[IMG11]()** colocar depois|
 |RF12|||||
