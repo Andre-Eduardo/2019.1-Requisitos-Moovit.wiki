@@ -76,8 +76,8 @@ Os casos de uso são compostos por:
 ### [UC021- Enviar Comentário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)
 ### [UC022- Trocar De Avatar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC022-Trocar-De-Avatar)
 ### [UC023- Pesquisar Percursos - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC023--Pesquisar-Percursos---WEB)
-### [UC024- Acessar perfil - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC026--acessar-perfil)
-### [UC025- Convidar amigos - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC027--convidar-amigos)
+### [UC024- Acessar perfil - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--acessar-perfil)
+### [UC025- Convidar amigos - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC025--convidar-amigos)
 
 ### 5. <a name="Conclusão">Conclusão</a>
 Casos de uso é uma ótima técnica para o rastreio de requisitos funcionais detalhando exatamente o fluxo que o usuário irá seguir. Além disso ele também fica evidente alguns requisitos não funcionais como a quantidade de vezes que o usuário clica e demora para realizar uma determinada ação no aplicativo.
