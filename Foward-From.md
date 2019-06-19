@@ -45,7 +45,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF14|||||
 |RF15|||||
 |RF16|||||
-|RF17|||||
+|RF17||||[https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20017%20Baixar%20mapas%20offline.gif](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20017%20Baixar%20mapas%20offline.gif)|
 |RF18|||||
 |RF19|||||
 |RF20|||||
