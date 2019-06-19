@@ -83,8 +83,13 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 #### Tabela de Requisitos  Não Funcionais
 |Código|Descrição|Fonte|Elicitação|Modelagem|
 |:---|:---|:---|:---|:---|
-|RNF1|Compatibilidade entre vários sistemas||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)|
+|RNF1|Compatibilidade entre vários sistemas||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF01|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)<br>[ES5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-suportabilidade)|
 |RNF2|O app deve ter uma interface intuitiva|NIELSEN, Jakob. Usability engineering, page 88. Elsevier, 1994.|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
 |RNF3|Prevenção de erros|NIELSEN, Jakob. Usability engineering, page 145. Elsevier, 1994.|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
-|RNF4|O app deve ser compatível com diferentes sistemas||[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF01|[ES5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-suportabilidade)|
+|RNF4|||||
 |RNF5|||||
+|RNF6|||||
+|RNF7|||||
+|RNF8|||||
+
+
