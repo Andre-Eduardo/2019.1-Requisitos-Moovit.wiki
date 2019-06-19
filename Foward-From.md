@@ -50,7 +50,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF19||||[![IMG19](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2019%20Pesquisar%20alertas.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2019%20Pesquisar%20alertas.gif)|
 |RF20||||[![IMG20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2020%20Pesquisa%20linhas.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2020%20Pesquisa%20linhas.gif)|
 |RF21||||[![IMG21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2021%20Enviar%20Coment%C3%A1rio.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%2021%20Enviar%20Coment%C3%A1rio.gif)|
-|RF22|||||
+|RF22||||[![IMG22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20022%20Trocar%20de%20avatar.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20022%20Trocar%20de%20avatar.gif)|
 |RF23|||||
 |RF24|||||
 |RF25|||||
