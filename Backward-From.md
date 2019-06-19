@@ -7,6 +7,7 @@
 |18/06/2019|1.4|Adição de conteudo|Fabiana Ribas|
 |18/06/2019|1.5|Adição de Conteúdo|Mikhaelle Bueno|
 |19/06/2019|1.6|Adição de Conteúdo|Fabiana Ribas|
+|19/06/2019|2.0|Removendo Elos|André Eduardo|
 ***
 
 ##  Sumário
