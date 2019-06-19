@@ -56,12 +56,12 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF9|O usuário deve ter a opção de agendar uma viagem|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o#int04---usu%C3%A1rio-do-moovit-vers%C3%A3o-web) - ID013|[C09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C09-definir-rota)<br>[L51](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---planejador-de-viagem)<br>[UC11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem)<br>[P018](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar)|
 |RF10|O usuário deve ser capaz de gerenciar(adicionar e deletar) os favoritos|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling)|[UC005](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005-Gerenciar-Viagens-Favoritas),<br>[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),<br>[RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especificação-Suplementar#213-ru03),<br>[ISR04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)|
 |RF11|O usuário deve ser capaz de selecionar uma estação|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspecção#int04---usuário-do-moovit-versão-web)ID-RF06|[UC02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Estação),<br>[C26](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C26-visualizar-estacao)<br>,[ISR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)<br>,[ISR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)|
-|RF12|O usuário deve poder mover o mapa para selecionar uma estação ao redor|||
-|RF13|O usuário deve ser capaz de acompanhar uma viagem|||
-|RF14|O usuário deve ser capaz de baixar o mapa offline|||
+|RF12|O usuário deve poder mover o mapa para selecionar uma estação ao redor|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspecção#int04---usuário-do-moovit-versão-web)ID-RF03|[UC008](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor)|
+|RF13|O usuário deve ser capaz de acompanhar uma viagem|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling)|[UC009](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem)<br>|
+|RF14|O usuário deve ser capaz de baixar o mapa offline||[P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa),<br>[UC017](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Baixar-Mapas-Offline)<br>|
 |RF15|O usuário deve poder configurar a aplicação|||
-|RF16||||
-|RF17||||
+|RF16|O usuário pode definir o endereço pelo mapa|||
+|RF17|O usuário deve conseguir compartilhar uma rota||[P03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)|
 |RF18||||
 |RF19||||
 |RF20||||
