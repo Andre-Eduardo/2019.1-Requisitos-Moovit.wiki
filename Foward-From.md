@@ -25,7 +25,7 @@
 Este artefato busca ligar os requisito levantado ao longo dos módulos anteriores aos seus respectivos métodos de elicitação e modelagem, utilizando rastreabilidade Foward From
 
 ### 2. Metodologia
-
+Os requisitos foram divididos entre os membros da equipe. A partir dessa divisão os membros começaram a preencher a tabela com os requisitos verificando em que caso de uso eles foram descritos. Após este passo as funcionalidades foram identificadas e filmadas no Moovit, A partir do caso de uso as funcionalidades foram rastreadas nas US, Épico, Tema.  
 
 ### Foward From
 
