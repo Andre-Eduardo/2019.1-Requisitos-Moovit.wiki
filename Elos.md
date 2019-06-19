@@ -157,8 +157,10 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
-
+* Caso de Uso [UC05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005-Gerenciar-Viagens-Favoritas) - Gerenciar Viagens Favoritas
+* Cenário [C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav) - Adicionar Locais Favoritos
+* Especificação Suplementar [RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03)
+* Istar [ISR04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
 #### Elo
 --
 
@@ -168,8 +170,10 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
-
+* Caso de Uso [UC02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Esta%C3%A7%C3%A3o) - Pesquisar estação
+* Cenário [C26](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C26-visualizar-estacao) - Visualizar estação
+* Istar [ISR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
+* Istar [ISR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
 #### Elo
 --
 
@@ -179,7 +183,7 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
+* Caso de Uso [UC08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor) - Mover mapa ao redor
 
 #### Elo
 --
@@ -190,12 +194,24 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
+* Caso de Uso [UC09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem) - Acompanhar Viagem
 
 #### Elo
 --
 
 ### E14
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+* Épico [P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa) - Mapa
+* Caso de Uso [UC17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Baixar-Mapas-Offline) - Baixar mapas Offline
+#### Elo
+--
+
+### E15
 
 #### Categoria
 Desenvolvimento
@@ -222,8 +238,9 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
-
+* Épico [P03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem) - Viagem
+* Léxico [L17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhar) - Compartilhar
+* Léxico [L58](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) - Rota
 #### Elo
 --
 
@@ -233,8 +250,11 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
-
+* Cenário [C22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar-operadores) - Visualizar Operadores
+* Léxico [L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores) - alerta dos operadores
+* Léxico [L43](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L43---operador) - operador
+* Léxico [L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao) - Notificação
+* Caso de Uso [UC16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC016-Visualizar-Notifica%C3%A7%C3%B5es) - Visualizar Notificações
 #### Elo
 --
 
@@ -244,8 +264,9 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
-
+* Léxico [L21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L21---gps) - GPS
+* Léxico [L33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L33---tempo-real) - Tempo Real
+* Caso de Uso [UC09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem) - Acompanhar viagem
 #### Elo
 --
 
