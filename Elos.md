@@ -90,4 +90,155 @@ Desenvolvimento
 
 * ***Representação:*** [ISR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) representa [UC0013](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC013-Consultar-grade-horaria)
 
+### E06
 
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E07
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E08
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E09
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E10
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E11
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E12
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E13
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E14
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+### E016
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E17
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E18
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E19
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
+
+### E20
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+--
+
+#### Elo
+--
