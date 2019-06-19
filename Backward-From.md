@@ -76,7 +76,7 @@ A equipe de 7 membros se dividiu em 2 grupos de 4 e 3 pessoas para preencher a t
 |RF21|O Usuário deve ser capaz de convidar amigos para conhecer o moovit.|-|[UC025](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC025--convidar-amigos)<br>[]()<br>|E21|
 |RF22|O Usuário deve conseguir realizar login|-|[P017](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P017---login)<br>[UC24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--acessar-perfil)<br>|[E22]()|
 |RF23|O app deve ter a opção de criar conta|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[P05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta)<br>|[E23]()|
-|RF24|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)||[E24]()|
+|RF24|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|[UC015](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Visualizar-perfil)|[E24]()|
 |RF25|||||
 |RF26|||||
 |RF27|||||
