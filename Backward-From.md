@@ -74,9 +74,9 @@ A equipe de 7 membros se dividiu em 2 grupos de 4 e 3 pessoas para preencher a t
 |RF19|O app deve ter acesso a localização via GPS|[ST01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas) ID-01|[L21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L21---gps)<br>[L33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L33---tempo-real)<br>[UC009](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem)|[E19]()|
 |RF20|O usuário deve ser capaz de enviar feedback para a equipe do MOOVIT|-|[UC021](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)<br>|[E20]()|
 |RF21|O Usuário deve ser capaz de convidar amigos para conhecer o moovit.|-|[UC025](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC025--convidar-amigos)<br>[]()<br>|E21|
-|RF22|||||
-|RF23|||||
-|RF24|||||
+|RF22|O Usuário deve conseguir realizar login||||
+|RF23|O app deve ter a opção de criar conta|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|||
+|RF24|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)|||
 |RF25|||||
 |RF26|||||
 |RF27|||||
