@@ -64,15 +64,15 @@ Os requisitos foram divididos entre os membros da equipe. A partir dessa divisã
 #### Tabela de Requisitos  Não Funcionais
 |Código|Descrição|NFR|Funcionalidade|
 |:---|:---|:---|:---|
-|RNF1|Compatibilidade entre vários sistemas|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)|[IMG01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/mobile_web.png)|
+|RNF1|O app deve funcionar em compatibilidade entre vários sistemas|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)|[IMG01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/mobile_web.png)|
 |RNF2|O app deve ter uma interface intuitiva|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|[IMG02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/home.jpeg) [IMG03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/linhas.jpeg)|
 |RNF3|Prevenção de erros|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)||
 |RNF4|O app deve preservar os dados do usuário de modo que o usuário fique mais confortável ao utilizar|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)|[IMG05](https://i.imgur.com/ReM9qdj.jpg)|
 |RNF5|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo| [NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usuário)|[IMG06](https://i.imgur.com/sSV1m3D.jpg) [IMG07](https://i.imgur.com/I0XhHMp.jpg)|
 |RNF6|O app deve exigir pouco espaço de armazenamento|[NFR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr02---portabilidade)|[IMG08](https://i.imgur.com/zd4wN6g.jpg)|
 |RNF7|O app deve ter um layout agradável e bonito.|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|-|
-|RNF8|Ajuda e suporte ao usuário|[NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usuário)|[IMG10](https://i.imgur.com/tpfSToc.jpg)|
-|RNF9|Estética e designe minimalista|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|-|
+|RNF8|O app deve oferecer ajuda e suporte ao usuário|[NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usuário)|[IMG10](https://i.imgur.com/tpfSToc.jpg)|
+|RNF9|O app deve possuir estética e design minimalista|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|-|
 
 ## Observações
 
