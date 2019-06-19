@@ -6,6 +6,7 @@
 |17/06/2019|1.3|Adição de conteúdo|Matheus Toscano|
 |17/06/2019|1.4|Adição de conteúdo|Mikhaelle Bueno|
 |19/06/2019|1.5|Adição de conteúdo|Matheus Toscano|
+|19/06/2019|1.6|Adição de conteúdo|Fabiana Ribas|
 
 
 ***
