@@ -4,7 +4,8 @@
 |17/06/2019|1.1|Adição de Conteúdo|André Eduardo|
 |17/06/2019|1.2|Adição de Conteúdo|Arthur Rodrigues|
 |18/06/2019|1.3|Adição de Elos|André Eduardo|
-|18/06/2019|1.4|Adição de Conteúdo|Mikhaelle Bueno|
+|18/06/2019|1.4|Adição de conteudo|Fabiana Ribas|
+|18/06/2019|1.5|Adição de Conteúdo|Mikhaelle Bueno|
 ***
 
 ##  Sumário
