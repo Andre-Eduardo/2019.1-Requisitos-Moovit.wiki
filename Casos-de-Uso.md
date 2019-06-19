@@ -12,6 +12,7 @@
 |29/04/2019|1.8|Revisão da página |Fabiana Ribas|
 |11/05/2019|1.9|Adição de conteúdo|Mikhaelle Bueno|
 |17/06/2019|2.0|Adição de conteúdo|Matheus Toscano|
+|18/06/2019|2.0|Correção de links quebrados|Marcos Vinícius Rodrigues|
 ***
 
 ##  Sumário
