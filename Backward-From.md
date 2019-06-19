@@ -23,7 +23,7 @@
 Este artefato busca ligar os requisito levantado ao longo dos módulos anteriores  aos  seus respectivos métodos de elicitação e modelagem, utilizando rastreabilidade Backward From.
 
 ### 2. Metodologia
-A equipe de 7 membros se dividiu em 2 grupos de 4 e 3 pessoas para preencher a tabela com os devido requisitos funcionais e não funcionais, além de fazer a relação dos elos e linkagem dos artefatos, englobando todos os módulos já estudados na disciplina. Entretanto, apesar da divisão de grupos, a tabala está disponibilizada para toda a equipe de forma a agilizar a linkagem, organização dos dados informados nas tabelas e a revisão final do trabalho. Para a criação das telas foi seguido o passo a passo de acordo com a linha de eventos descrita nos casos de uso e histórias de usuário. 
+A equipe de 7 membros se dividiu em 2 grupos, sendo um de 4 pessoas e outro de 3 pessoas para preencher as tabelas, Backward From e Foward From, com os devido requisitos funcionais e não funcionais separadamente, além de fazer a relação dos elos e lincagens dos artefatos, englobando todos os módulos já estudados na disciplina. Entretanto, apesar da divisão de grupos, a tabala está disponibilizada para toda a equipe de forma a agilizar a lincagem, organização dos dados informados nas tabelas e a revisão final do trabalho. Para a criação das telas foi seguido o passo a passo de acordo com a linha de eventos descrita nos casos de uso e histórias de usuário. 
 
 ### Legenda
 #### Modelagem
