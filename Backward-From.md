@@ -72,18 +72,18 @@ A equipe de 7 membros se dividiu em 2 grupos de 4 e 3 pessoas para preencher a t
 |RF17|O usuário deve conseguir compartilhar uma rota|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o#int04---usu%C3%A1rio-do-moovit-vers%C3%A3o-web) RF15|[P03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)<br>[L11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhar)<br>[L58](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota)|[E17]()|
 |RF18|O usuario deve ser capaz de visualizar alertas emitidos por órgãos competentes.|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o#int04---usu%C3%A1rio-do-moovit-vers%C3%A3o-web) RF06|[C22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar-operadores),<br>[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)<br>[L43](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L43---operador)<br>[L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao)<br>[UC016](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC016-Visualizar-Notifica%C3%A7%C3%B5es)|[E18]()|
 |RF19|O app deve ter acesso a localização via GPS|[ST01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas) ID-01|[L21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L21---gps)<br>[L33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L33---tempo-real)<br>[UC009](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem)|[E19]()|
-|RF20||||
-|RF21||||
-|RF22||||
-|RF23||||
-|RF24||||
-|RF25||||
-|RF26||||
-|RF27||||
-|RF28||||
-|RF29||||
-|RF30||||
-|RF31||||
+|RF20|O usuário deve ser capaz de enviar feedback para a equipe do MOOVIT|-|[UC21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)<br>|[E20]()|
+|RF21|||||
+|RF22|||||
+|RF23|||||
+|RF24|||||
+|RF25|||||
+|RF26|||||
+|RF27|||||
+|RF28|||||
+|RF29|||||
+|RF30|||||
+|RF31|||||
 
 
 #### Tabela de Requisitos  Não Funcionais
