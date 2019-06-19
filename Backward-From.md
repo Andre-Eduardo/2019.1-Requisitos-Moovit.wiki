@@ -33,6 +33,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |DCU|Diagramas de Caso de Uso|
 |L|Léxicos|
 |C|Cenários|
+|P|Épico|
 
 #### Elicitação
 |Código|Significado|
