@@ -121,7 +121,7 @@ Desenvolvimento
 * lexico [L05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L05---avaliacao-do-usuario) - Avaliação do usuário
 * lexico [L06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L06---avaliar-motorista) - Avaliar motorista
 * lexico [L07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L07---avaliar-viagem) - Avaliar Viagem
-* Caso de Uso [UC012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha) - Reportar comdições
+* Caso de Uso [UC012](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC012-Reportar-condi%C3%A7%C3%B5es-da-linha) - Reportar condições
 
 #### Elo
 --
