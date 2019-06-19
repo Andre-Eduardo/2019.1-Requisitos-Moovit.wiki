@@ -91,7 +91,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RNF4|O app deve preservar os dados do usuário de modo que o usuário fique mais confortável ao utilizar||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF02|[]()|
 |RNF5|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF03||
 |RNF6|O app deve exigir pouco espaço de armazenamento||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF05||
-|RNF7|O app deve ter um layout agradável e bonito.||[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF06||
+|RNF7|O app deve ter um layout agradável e bonito.|NIELSEN, Jakob. Usability engineering, page 102. Elsevier, 1994.|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF06|[ES6](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-design)|
 |RNF8|||||
 
 
