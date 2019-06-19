@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |29/04/2019|1.0|Criação e adição de conteúdo|Marcos Vinícius Rodrigues|
 
-### UC022 - Pesquisar Linhas - WEB
+### UC020 - Pesquisar Linhas - WEB
 
 |Versão|1.0
 |:-|:-|
