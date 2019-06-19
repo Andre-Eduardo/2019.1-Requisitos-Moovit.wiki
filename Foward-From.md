@@ -55,7 +55,7 @@ Este artefato busca ligar os requisito levantado ao longo dos módulos anteriore
 |RF22|O usuário deve ser capaz de escolher entre uma gama de avatares|||[UC22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC022-Trocar-De-Avatar)|[![IMG22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20022%20Trocar%20de%20avatar.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC%20022%20Trocar%20de%20avatar.gif)|
 |RF23|O Usuário deve ser capaz de pesquisar percursos.|||[UC23](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC023--Pesquisar-Percursos---WEB)||
 |RF24|O Usuário deve ser capaz de verificar seu perfil.|||[UC24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--acessar-perfil)||
-|RF25|O Usuário deve ser capaz de convidar amigos para conhecer o moovit.|||[UC25](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC025--convidar-amigos)||
+|RF25|O Usuário deve ser capaz de convidar amigos para conhecer o moovit.|||[UC25](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC025--convidar-amigos)|[![IMG25](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC25%20Convidar%20Amigos.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/UC25%20Convidar%20Amigos.gif)|
 
 
 #### Tabela de Requisitos  Não Funcionais
