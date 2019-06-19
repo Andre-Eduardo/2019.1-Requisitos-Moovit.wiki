@@ -75,7 +75,7 @@ Os casos de uso são compostos por:
 ### [UC020- Pesquisar Linhas - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC020--Pesquisar-Linhas---WEB)
 ### [UC021- Enviar Comentário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio)
 ### [UC022- Trocar De Avatar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC022-Trocar-De-Avatar)
-### [UC023- Pesquisar Percursos - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC025--Pesquisar-Percursos---WEB)
+### [UC023- Pesquisar Percursos - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC023--Pesquisar-Percursos---WEB)
 ### [UC024- Acessar perfil - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC026--acessar-perfil)
 ### [UC025- Convidar amigos - WEB](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC027--convidar-amigos)
 
