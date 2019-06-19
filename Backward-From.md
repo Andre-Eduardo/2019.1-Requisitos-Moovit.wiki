@@ -8,6 +8,7 @@
 |18/06/2019|1.5|Adição de Conteúdo|Mikhaelle Bueno|
 |19/06/2019|1.6|Adição de Conteúdo|Fabiana Ribas|
 |19/06/2019|2.0|Removendo Elos|André Eduardo|
+|19/06/2019|2.1|Adição de Conteúdo|Mikhaelle Bueno|
 ***
 
 ##  Sumário
@@ -67,8 +68,8 @@ A equipe de 7 membros se dividiu em 2 grupos de 4 e 3 pessoas para preencher a t
 |RF12|O usuário deve poder mover o mapa para selecionar uma estação ao redor|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspecção#int04---usuário-do-moovit-versão-web) RF03|[UC008](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor)|[E12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Elos#e12)|
 |RF13|O usuário deve ser capaz de acompanhar uma viagem|[ST2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling)|[UC009](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem)<br>|[E13](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Elos#e13)|
 |RF14|O usuário deve ser capaz de baixar o mapa offline||[P06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa),<br>[UC017](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Baixar-Mapas-Offline)<br>|
-|RF15|O usuário deve poder configurar a aplicação|-||
-|RF16|O usuário pode definir o endereço pelo mapa|-||
+|RF15|O usuário deve poder configurar a aplicação|-|[UC018](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Configurar-Aplica%C3%A7%C3%A3o)|
+|RF16|O usuário pode definir o endereço pelo mapa|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling)|[UC010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Escolher-No-Mapa)|
 |RF17|O usuário deve conseguir compartilhar uma rota|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o#int04---usu%C3%A1rio-do-moovit-vers%C3%A3o-web) RF15|[P03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)<br>[L11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhar)<br>[L58](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota)|[E17]()|
 |RF18|O usuario deve ser capaz de visualizar alertas emitidos por órgãos competentes.|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o#int04---usu%C3%A1rio-do-moovit-vers%C3%A3o-web) RF06|[C22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar-operadores),<br>[L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores)<br>[L43](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L43---operador)<br>[L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao)<br>[UC016](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC016-Visualizar-Notifica%C3%A7%C3%B5es)|[E18]()|
 |RF19|O app deve ter acesso a localização via GPS|[ST01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-1---definindo-rotas) ID-01|[L21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L21---gps)<br>[L33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L33---tempo-real)<br>[UC009](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem)|[E19]()|
