@@ -111,9 +111,14 @@ Desenvolvimento
 * Cenário [C07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C07-consultar-grade-estacao#consultar-grade-horaria-dos-trasportes-de-uma-esta%C3%A7ao) Consultar grade estação
 * Casos de uso [DCU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Vers%C3%A3o-1.2---Casos-de-Uso#dcu01---usu%C3%A1rio-app---parte-1---telas) - Telas
 * Historia de usuario [US002](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)
+* IStar [ISR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) - Consultar grade horária 
+
 #### Elo
 * ***Alocação:*** [US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001) alocado em [P02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria)
+
 * ***Representação:*** [DCU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Vers%C3%A3o-1.2---Casos-de-Uso#dcu01---usu%C3%A1rio-app---parte-1---telas) Representa [C07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas#uc006---pesquisar-todas-as-linhas) e [US002](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)
+* ***Representação:*** [ISR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) Representa [C07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas#uc006---pesquisar-todas-as-linhas)
+
 
 ### E03
 
@@ -125,6 +130,7 @@ Desenvolvimento
 * Caso de Uso [UC006](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas#uc006---pesquisar-todas-as-linhas) - Pesquisar Todas As Linhas
 * Cenário [C07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C07-consultar-grade-estacao#consultar-grade-horaria-dos-trasportes-de-uma-esta%C3%A7ao) Consultar grade estação
 * Casos de uso[DCU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Vers%C3%A3o-1.2---Casos-de-Uso#dcu01---usu%C3%A1rio-app---parte-1---telas) - Telas
+* IStar [ISR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) - Procurar rotas  
 
 #### Elo
 * ***Alocação:*** [UC006](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas) alocado em [US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)
@@ -140,6 +146,8 @@ Desenvolvimento
 * Caso de Uso [UC006](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas#uc006---pesquisar-todas-as-linhas) - Pesquisar Todas As Linhas
 * Cenário [C07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C07-consultar-grade-estacao#consultar-grade-horaria-dos-trasportes-de-uma-esta%C3%A7ao) Consultar grade estação
 * Casos de uso[DCU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Vers%C3%A3o-1.2---Casos-de-Uso#dcu01---usu%C3%A1rio-app---parte-1---telas)
+* IStar [ISR04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) - Realizar Viagem
+
 
 #### Elo
 * ***Alocação:*** [UC006](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas) alocado em [US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)
@@ -155,6 +163,8 @@ Desenvolvimento
 * Caso de Uso [UC006](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas#uc006---pesquisar-todas-as-linhas) - Pesquisar Todas As Linhas
 * Cenário [C07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C07-consultar-grade-estacao#consultar-grade-horaria-dos-trasportes-de-uma-esta%C3%A7ao) Consultar grade estação
 * Casos de uso[DCU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Vers%C3%A3o-1.2---Casos-de-Uso#dcu01---usu%C3%A1rio-app---parte-1---telas)
+* IStar [ISR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) - Consultar grade horária 
+
 
 #### Elo
 * ***Alocação:*** [UC006](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas) alocado em [US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)
