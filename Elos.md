@@ -144,8 +144,10 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
-
+* Caso de Uso [UC09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem) - Acompanhar viagem 
+* lexico [L51](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L51---planejador-de-viagem) - Planejar viagem
+* Caso de Uso [UC11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC011-Planejar-Viagem) - Planejar viagem
+* Épico [P018](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar)
 #### Elo
 --
 
