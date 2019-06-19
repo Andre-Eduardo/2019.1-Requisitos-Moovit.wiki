@@ -169,7 +169,7 @@ Desenvolvimento
 #### Elo
 
 * ***Representação:*** [ISR04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) representam [UC05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005-Gerenciar-Viagens-Favoritas)
-* ***Agregação:*** [[RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03) Agrega [UC05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005-Gerenciar-Viagens-Favoritas)
+* ***Agregação:*** [RU03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03) Agrega [UC05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC005-Gerenciar-Viagens-Favoritas)
  
 ### E11
 
