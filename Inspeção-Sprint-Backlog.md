@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|André Eduardo|
 |09/06/2019|1.1|Inspeção|Arthur Rodrigues|
-
+|05/06/2019|1.2|adicionando observações|André Eduardo|
 
 ***
 
@@ -32,7 +32,8 @@
 
 |Avaliador|Versão|Rastreabilidade|
 |--|--|--|
-||||
+|Arthur Rodrigues|1.0|[Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)|
+
 
 ### 3. Preparação
 
@@ -42,18 +43,18 @@
 
 Para a tabela de Inspeção, o check list deve ser respondido colocando  um check mark :heavy_check_mark:, nas colunas  correspondentes se cumprir com o que é pedido, ou :x: caso não cumpra.
 
-|Sprint|01|02|03|04|
-|:---|:---|:---|:---|:---|
-|EP01|:x:|:x:|:x:|:x:|
-|EP02|:x:|:x:|:x:|:x:|
-|EP03|:x:|:x:|:x:|:x:|
-|EP04|:x:|:x:|:x:|:x:|
-|EP05|:x:|:x:|:x:|:x:|
-|EP06|:x:|:x:|:x:|:x:|
-|EP07|:x:|:x:|:x:|:x:|
-|EP08|:x:|:x:|:x:|:x:|
-|EP09|:x:|:x:|:x:|:x:|
-|EP010|:x:|:x:|:x:|:x:|
+|Sprint|01|02|03|04|Observação|
+|:---|:---|:---|:---|:---|:---|
+|EP01|:x:|:x:|:x:|:x:|As historias não foram definidas|
+|EP02|:x:|:x:|:x:|:x:|As historias não foram definidas|
+|EP03|:x:|:x:|:x:|:x:|As historias não foram definidas|
+|EP04|:x:|:x:|:x:|:x:|As historias não foram definidas|
+|EP05|:x:|:x:|:x:|:x:|As historias não foram definidas|
+|EP06|:x:|:x:|:x:|:x:|As historias não foram definidas|
+|EP07|:x:|:x:|:x:|:x:|As historias não foram definidas|
+|EP08|:x:|:x:|:x:|:x:|As historias não foram definidas|
+|EP09|:x:|:x:|:x:|:x:|As historias não foram definidas|
+|EP010|:x:|:x:|:x:|:x:|As historias não foram definidas|
 
 ### 4.2.Qualidade exigida
 
