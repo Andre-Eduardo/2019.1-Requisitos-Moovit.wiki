@@ -283,6 +283,57 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
+
+* Caso de Uso [UC021](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC021-Enviar-Coment%C3%A1rio) - Enviar Comentário
+
+#### Elo
+--
+### E21
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+* Caso de Uso [UC025](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC025--convidar-amigos) - Convidar Amigos
+#### Elo
+--
+### E22
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+* ***Epico*** [P17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P017---login) - Login
+
+* Caso de Uso [UC024](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--acessar-perfil) - Acessar Perfil
+#### Elo
+--
+### E23
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+* ***Epico*** [P05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta) - Conta
+
+#### Elo
+--
+### E24
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
+* Caso de Uso [UC015](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Visualizar-perfil) - Visualizar Perfil
+
+#### Elo
+--
+### E25
+
+#### Categoria
+Desenvolvimento
+
+#### Elementos Rastreáveis
 --
 
 #### Elo
