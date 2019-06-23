@@ -6,6 +6,8 @@
 |10/04/2019|1.3|Adição imagem rastreabilidade |Matheus Toscano|
 |10/04/2019|1.4|Adição do INT04 |Marcos Vinícius Rodrigues|
 |10/05/2019|1.5|Adição de conteúdo |Matheus Toscano|
+|23/06/2019|1.6|Modificação da tabela INT01(Versão 2.0)|Fabiana Ribas|
+|23/06/2019|1.7|Adição de conteúdo na tabela INT01(Versão 2.0)|Fabiana Ribas|
 
 
 ##  Sumário
@@ -31,7 +33,10 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 
 
 ### 3. Introspecções
-* ### INT01 - Usuário com destino final definido.
+
+* ### [INT01 - Usuário com destino final definido. Versão - 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/INT01---V1---Usu%C3%A1rio-com-destino-final-definido.)
+
+* ### INT01 - Usuário com destino final definido. Versão - 2.0
 
   **Persona:** Renatinho<br><br>
   **Intenção:** Chegar à casa de sua namorada de ônibus.<br><br>
@@ -51,7 +56,8 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 |10| Deve ser possível apresentar em ordem cada transporte necessário para chegar ao destino|Must|
 |11| Deve ser possível compartilhar o trajeto selecionado em aplicativos de bate papo|Could|
 |12| Deve ser possível alertar o passageiro quando próximo ao destino|Must|
-|13| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should| 
+|13| Deve ser possível alertar o passageiro durante a viagem mesmo com o aplicativo em segundo plano|Should|
+|14| Deve ser possível baixar o mapa offline|Should| 
 
 *`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
 
