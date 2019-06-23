@@ -32,15 +32,15 @@ Para desenvolvimento do Sprint Backlog o grupo teve como base as historias de us
 |Sprint|1|2|3|4|5|6|7|8|9|10|Pontos|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 ||[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)<br>[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)<br>[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)||||||||||24|
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-||[US33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa)<br> [US34](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura)<br> [US35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao)|||
+|||[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)<br>[US06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us006)|||||||||21|
+||||[US05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)<br>[US15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us015)||||||||21|
+|||||[US07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us007)<br>[US08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us008)<br>[US09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us009)<br>[US10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us010)|||||||20|
+||||||[US12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---avaliacao#id---us012)<br>[US13](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---avaliacao#id---us013)<br>[US14](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---avaliacao#id---us014)<br>[US16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---avaliacao#id---us016)||||||20|
+|||||||[US17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---avaliacao#id---us017)<br>[US19](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---avaliacao#id---us019)<br>[US20](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---avaliacao#id---us020)|||||20|
+||||||||[US21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us021)<br>[US22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us022)||||21|
+|||||||||[US23](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us023)<br>[US24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us024)<br>[US29](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us029)<br>[US30](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us030)|||21|
+||||||||||[US11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P011---avaliacao#id---us011)<br>[US31](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us031)<br>[US37](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us037)<br>[US39](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us039)<br>[US17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P017---login#id---us017))||20|
+|||||||||||[US33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa)<br> [US34](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura)<br> [US35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao)<br>[US18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---login#id---us018)|16|
 
 ##  Épicos
 ### EP01 - Linha
