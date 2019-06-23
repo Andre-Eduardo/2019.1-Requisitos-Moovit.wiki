@@ -76,6 +76,9 @@ Os requisitos foram divididos entre os membros da equipe. A partir dessa divisã
 |RNF7|O app deve ter um layout agradável e bonito.|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|-|
 |RNF8|O app deve oferecer ajuda e suporte ao usuário|[NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usuário)|[IMG10](https://i.imgur.com/tpfSToc.jpg)|
 |RNF9|O app deve possuir estética e design minimalista|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|-|
+|RNF10||[NFR]()||
+|RNF10||[NFR]()||
+|RNF10||[NFR]()||
 
 ## Observações
 
