@@ -5,7 +5,7 @@
 |09/05/2019|1.2|Adição de Conteúdo|Arthur Rodrigues|
 |09/05/2019|1.3|Adição de Conteúdo|Matheus Toscano|
 |09/05/2019|1.4|Adição de Conteúdo|Andre Eduardo|
-
+|23/06/2019|2.0|Adição de Conteúdo|Andre Eduardo|
 ***
 ##  Sumário
 
@@ -28,7 +28,7 @@ Este documento tem como objetivo apresentar a sprint backlog da modelagem de req
 
 
 ## 4. Sprint Backlog
-
+#### [Sprint Backlog v1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog-v1.0)
 |Sprint|1|2|3|4|5|6|7|8|9|10|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |EP01||||
