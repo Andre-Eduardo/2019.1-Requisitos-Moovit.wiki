@@ -8,6 +8,8 @@
 |10/05/2019|1.5|Adição de conteúdo |Matheus Toscano|
 |23/06/2019|1.6|Modificação da tabela INT01(Versão 2.0)|Fabiana Ribas|
 |23/06/2019|1.7|Adição de conteúdo na tabela INT01(Versão 2.0)|Fabiana Ribas|
+|23/06/2019|1.8|Modificação da tabela INT04(Versão 2.0)|Fabiana Ribas|
+|23/06/2019|1.9|Adição de conteúdo na tabela INT04(Versão 2.0)|Fabiana Ribas|
 
 
 ##  Sumário
