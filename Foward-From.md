@@ -9,7 +9,8 @@
 |19/06/2019|1.6|Adição de conteúdo|Fabiana Ribas|
 |19/06/2019|1.7|Adição de conteúdo|Marcos Vinícius Rodrigues|
 |19/06/2019|1.8|Inclusão do tema na tabela|Gustavo Duarte Moreira|
-
+|23/06/2019|1.9|Adição de conteúdo|Fabiana Ribas|
+|23/06/2019|2.0|Versão 3.0 da tabela|Fabiana Ribas|
 
 ***
 
@@ -31,7 +32,9 @@ Os requisitos foram divididos entre os membros da equipe. A partir dessa divisã
 
 #### [Tabela de Requisitos Funcionais - Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Foward-From-tabela-v1)
 
-#### Tabela de Requisitos Funcionais - Versão 2.0
+### [Tabela de Requisitos Funcionais - Versão 2.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Foward-From-tabela-v2)
+
+#### Tabela de Requisitos Funcionais - Versão 3.0
 |Código|Descrição|Tema|Épico|US-UC|Funcionalidade|
 |:---|:---|:---|:---|:---|:---|
 |RF1|O usuário deve ser capaz de pesquisar uma linha de transporte|Viagem|[P01 Transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte)|[US001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)|[![IMG01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-por-linha.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-por-linha.gif)|
