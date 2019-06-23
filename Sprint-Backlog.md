@@ -25,22 +25,22 @@ Este documento tem como objetivo apresentar a sprint backlog da modelagem de req
 
 ## 3. Metodologia
 
-
+Para desenvolvimento do Sprint Backlog o grupo teve como base as historias de usuário do backlog do produto. E utilizando o a pontuação do nivel de dificuldade atribuida pelo grupo, para organizar as sprints a fim de manter uma media de pontuaçao. Ao todo foram atribuídos 204 pontos em 34 historias. 
 
 ## 4. Sprint Backlog
 #### [Sprint Backlog v1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog-v1.0)
-|Sprint|1|2|3|4|5|6|7|8|9|10|
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|EP01||||
-|EP02||||
-|EP03||||
-|EP04||||
-|EP05||||
-|EP06||||
-|EP07||||
-|EP08||||
-|EP09||||
-|EP10|[US33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa)<br> [US34](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura)<br> [US35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao)|||
+|Sprint|1|2|3|4|5|6|7|8|9|10|Pontos|
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+||[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)<br>[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)<br>[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)||||||||||24|
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+||[US33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa)<br> [US34](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura)<br> [US35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao)|||
 
 ##  Épicos
 ### EP01 - Linha
