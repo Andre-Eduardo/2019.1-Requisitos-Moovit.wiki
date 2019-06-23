@@ -97,5 +97,8 @@ A equipe de 7 membros se dividiu em 2 grupos, sendo um de 4 pessoas e outro de 3
 |RNF7|O app deve ter um layout agradável e bonito.|[10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)|[ST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema) RNF06|[ES6](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-design)<br>[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
 |RNF8|Ajuda e suporte ao usuário|[CENTRAL-DE-AJUDA - Moovit](https://moovitapp.zendesk.com/hc/pt)|[ES7](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-requisitos-de-sistema-de-ajuda-e-de-documenta%C3%A7%C3%A3o-de-usu%C3%A1rio-on-line)|[NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usu%C3%A1rio)|
 |RNF9|Estética e designe minimalista|[10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)|[ES2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar#213-ru03)|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
+|RNF10|||[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
+|RNF10|||[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
+|RNF10|||[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|
 
 
