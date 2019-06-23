@@ -8,8 +8,6 @@
 |10/05/2019|1.5|Adição de conteúdo |Matheus Toscano|
 
 ***
-### 3. Introspecções
-
 * ### INT01 - Usuário com destino final definido. Versão - 1.0
 
   **Persona:** Renatinho<br><br>
