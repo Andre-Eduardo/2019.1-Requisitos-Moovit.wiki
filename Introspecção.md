@@ -61,7 +61,7 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 
 *`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
 
-* ### INT02 - Usuário sabe a linha que deve pegar.
+* ### INT02 - Usuário sabe a linha que deve pegar. Versão - 1.0
 
   **Persona:** Iguinho<br><br>
   **Intenção:** Ir ao shopping usando a linha 041.2 .<br><br>
@@ -81,7 +81,7 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 
 *`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
 
-* ### INT03 - Usuário quer relatar condição do ônibus.
+* ### INT03 - Usuário quer relatar condição do ônibus. Versão - 1.0
 
   **Persona:** Karine<br><br>
   **Intenção:** Deseja avisar que a linha em que acabou de andar estava muito lotada.<br><br>
@@ -95,7 +95,7 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 |4| Deve ser possível ter um sistema que recompense o usuario que contribua com informações|Should|
 |`5`| `Deve ser possível premiar ao final de um período quem mais contribuiu com a plataforma`|Could|
 
-* ### INT04 - Usuário do moovit versão WEB 
+* ### INT04 - Usuário do moovit versão WEB. Versão - 1.0
  
 Levantamento de requisitos atráves da técnica de introspecção para a versão web do moovit. Esses dados serão refinados a partir do levantamento de dados de outras técnicas como exemplos Entrevistas, questionários, Brainstorms e etc.
 
