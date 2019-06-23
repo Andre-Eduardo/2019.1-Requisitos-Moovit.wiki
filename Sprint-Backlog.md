@@ -13,8 +13,7 @@
 2. [Objetivo](#2-objetivo)
 3. [Metodologia](#3-metodologia)
 4. [Sprint Backlog](#4-product-backlog)
-5. [Conclusão](#5-conlcusão)
-6. [Referências](#6-referencias)
+5. [Grafico: Backlog X Sprint](#Grafico:-backlog-X-Sprint)
 
 ## 1. Introdução
 
@@ -41,7 +40,17 @@ Para desenvolvimento do Sprint Backlog o grupo teve como base as historias de us
 |8|[US23](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us023)<br>[US24](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us024)<br>[US29](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us029)<br>[US30](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---avaliacao#id---us030)|21|
 |9|[US11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P011---avaliacao#id---us011)<br>[US31](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us031)<br>[US37](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us037)<br>[US39](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa#id---us039)<br>[US17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P017---login#id---us017))|20|
 |10|[US33](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa)<br> [US34](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura)<br> [US35](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao)<br>[US18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---login#id---us018)|16|
+---
+### Grafico: Backlog X Sprint
 
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Sprint/Sprint%20Backog.png)
+
+#### Legenda
+
+ Azul - Pontuação Sprint
+
+ Vermelho - Pontuação Backlog
+--
 ##  Épicos
 ### EP01 - Linha
 Criar mecanismos para visualizar todas as linhas de ônibus da cidade, gerenciar linhas.
@@ -62,8 +71,3 @@ Refere-se a funcionalidades relacionas ao desenvolvimento da busca por estaçõe
 ### EP09 - Conta
 
 ### EP010 - Documentação
-
-
-## 5. Conclusão
-
-## 6. Referências
