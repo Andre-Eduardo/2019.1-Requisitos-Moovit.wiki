@@ -10,6 +10,8 @@
 |19/06/2019|2.0|Removendo Elos|André Eduardo|
 |19/06/2019|2.1|Adição de Conteúdo|Mikhaelle Bueno|
 |22/06/2019|2.1|Correção de links|André Eduardo|
+|23/06/2019|2.2|Versão 2.0 da tabela|Fabiana Ribas|
+|23/06/2019|2.2|Adição de Conteúdo|Fabiana Ribas|
 ***
 
 ##  Sumário
@@ -52,7 +54,9 @@ A equipe de 7 membros se dividiu em 2 grupos, sendo um de 4 pessoas e outro de 3
 
 ### Backward From
 
-#### Tabela de Requisitos Funcionais
+#### [Tabela de Requisitos Funcionais - Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Backward-From-tabela-v1)
+
+#### Tabela de Requisitos Funcionais - Versão 2.0
 |Código|Descrição|Elicitação|Modelagem|Elo|
 |:---|:---|:---|:---|:---|
 |RF1|O usuário deve ser capaz de pesquisar uma linha de transporte|[INT02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o#int02---usu%C3%A1rio-sabe-a-linha-que-deve-pegar)|[US001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001);<br>[P01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte);<br>[DCU01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Vers%C3%A3o-1.2---Casos-de-Uso#dcu01---usu%C3%A1rio-app---parte-1---telas);<br>[UC006](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas);<br> [C07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C07-consultar-grade-estacao)|[E01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Elos#e01)|
