@@ -63,4 +63,5 @@ Ao ir para a página de resultados, Bruno ali viu que podia alterar a qualquer m
 |RF07|O app deve ter a opção de compartilhar viagem |Would|Story|
 |RF08|O app deve ter a opção do usuário vincular uma conta de um email ou rede social já existente para conseguir se logar|Would|Story|
 |RNF09|O usuário deve conseguir realizar as ações em até três clicks|Must|Story|
+|RNF10|O usuário deve conseguir entender com clareza as informações disponíveis no aplicativo|Must|Story|
 
