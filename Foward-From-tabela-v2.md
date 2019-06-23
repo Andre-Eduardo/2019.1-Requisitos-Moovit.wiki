@@ -12,24 +12,7 @@
 
 
 ***
-
-##  Sumário
-
-1. [Introdução](#1-introdução)
-2. [Metodologia](#2-metodologia)
-
-
-***
-
-### 1. Introdução
-Este artefato busca ligar os requisito levantado ao longo dos módulos anteriores aos seus respectivos métodos de elicitação e modelagem, utilizando rastreabilidade Foward From
-
-### 2. Metodologia
-Os requisitos foram divididos entre os membros da equipe. A partir dessa divisão os membros começaram a preencher a tabela com os requisitos verificando em que caso de uso eles foram descritos. Após este passo as funcionalidades foram identificadas e filmadas no Moovit, A partir do caso de uso as funcionalidades foram rastreadas nas US, Épico, Tema.  
-
 ### Foward From
-
-#### [Tabela de Requisitos Funcionais - Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Foward-From-tabela-v1)
 
 #### Tabela de Requisitos Funcionais - Versão 2.0
 |Código|Descrição|Tema|Épico|US-UC|Funcionalidade|
