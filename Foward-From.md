@@ -77,8 +77,8 @@ Os requisitos foram divididos entre os membros da equipe. A partir dessa divisã
 |RNF8|O app deve oferecer ajuda e suporte ao usuário|[NFR03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr03---ajuda-e-suporte-ao-usuário)|[IMG10](https://i.imgur.com/tpfSToc.jpg)|
 |RNF9|O app deve possuir estética e design minimalista|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|-|
 |RNF10|O usuário deve ser capaz de reconhecer ícones e cores representativos compatíveis com as linhas e estações|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal#nfr01---usabilidade)|[IMG11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/linhas.jpeg)|
-|RNF11|O usuário deve realizar seu objetivo em uma distancia de poucos clicks|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/nfr_usabilidade2_check_moovit%20(2).png)||
-|RNF12|O usuário deve entender com clareza as informações disponíveis no app|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/nfr_usabilidade2_check_moovit%20(2).png)||
+|RNF11|O usuário deve realizar seu objetivo em uma distancia de poucos clicks|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/nfr_usabilidade2_check_moovit%20(2).png)|[![IMG01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-por-linha.gif)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/Foward-from-img/pesquisar-por-linha.gif)|
+|RNF12|O usuário deve entender com clareza as informações disponíveis no app|[NFR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/nfr_usabilidade2_check_moovit%20(2).png)|-|
 
 ## Observações
 
