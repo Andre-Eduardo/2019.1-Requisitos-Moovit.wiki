@@ -10,6 +10,8 @@
 |23/06/2019|1.7|Adição de conteúdo na tabela INT01(Versão 2.0)|Fabiana Ribas|
 |23/06/2019|1.8|Modificação da tabela INT04(Versão 2.0)|Fabiana Ribas|
 |23/06/2019|1.9|Adição de conteúdo na tabela INT04(Versão 2.0)|Fabiana Ribas|
+|23/06/2019|2.1|Modificação da tabela INT3(Versão 2.0)|Fabiana Ribas|
+|23/06/2019|2.2|Adição de conteúdo na tabela INT03(Versão 2.0)|Fabiana Ribas|
 
 
 ##  Sumário
@@ -83,7 +85,9 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 
 *`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`
 
-* ### INT03 - Usuário quer relatar condição do ônibus. Versão - 1.0
+* ### [INT03 - Usuário quer relatar condição do ônibus. Versão - 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/INT03---V1---Usu%C3%A1rio-quer-relatar-condi%C3%A7%C3%A3o-do-%C3%B4nibus.)
+
+* ### INT03 - Usuário quer relatar condição do ônibus. Versão - 2.0
 
   **Persona:** Karine<br><br>
   **Intenção:** Deseja avisar que a linha em que acabou de andar estava muito lotada.<br><br>
@@ -96,6 +100,7 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 |`3`| `Deve ser possível ter contato direto com um sac da empresa que faz o transporte`|Should| 
 |4| Deve ser possível ter um sistema que recompense o usuario que contribua com informações|Should|
 |`5`| `Deve ser possível premiar ao final de um período quem mais contribuiu com a plataforma`|Could|
+|6| Deve ser possível enviar um email de feedback para a equipe do MOOVIT|Should|
 
 
 * ### [INT04 - Usuário do moovit versão WEB. Versão - 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/INT04---V1---Usu%C3%A1rio-do-moovit-vers%C3%A3o-WEB.)
@@ -131,8 +136,6 @@ Levantamento de requisitos atráves da técnica de introspecção para a versão
 |`RF22`|`	Deve ser possível compartilhar link direto com mais sites e aplicativos`|	`Ao compartilhar algo refentente a aplicação ter acesso de maneira direta a outros aplicativos. Ex: twitter, facebook, whatsapp, telegram...`|`Could`	|`WEB`|`	Introspecção`|
 |`RF23`|	`Deve ser possível reportar informações incorretas.`|	`O usuário deve ser capaz de reportar possíveis erros em trajetos, informações de linhas.`|	`Should`|	`WEB`|	`Introspecção`|
 |`RF24`|	`Link de compartilhamento do próprio aplicativo`|	`A aplicação deve possuir de maneira legível um botão/link que permita o compartilhamento da própria aplicação em outros aplicativos. Ex: twitter, facebook, whatsapp, telegram...`|	`Could`	|`WEB`|`	Introspecção`|
-|RF25| Deve ser possível fazer o login na aplicação|O usuário deve ser capaz de logar no sistema com um email e senha|Should|WEB|Introspecção|
-|RF26| Deve ser possível enviar um email para o moovit|O usuário deve ser capaz de enviar feedback para a equipe do MOOVIT|Should|WEB|Introspecção|
 
 Data:23/06/2019
 
