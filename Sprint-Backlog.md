@@ -47,10 +47,9 @@ Para desenvolvimento do Sprint Backlog o grupo teve como base as historias de us
 
 #### Legenda
 
- Azul - Pontuação Sprint
+Azul - Pontuação Sprint<br>
+Vermelho - Pontuação Backlog<br>
 
- Vermelho - Pontuação Backlog
---
 ##  Épicos
 ### EP01 - Linha
 Criar mecanismos para visualizar todas as linhas de ônibus da cidade, gerenciar linhas.
