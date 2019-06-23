@@ -32,7 +32,7 @@ Os requisitos foram divididos entre os membros da equipe. A partir dessa divisã
 
 #### [Tabela de Requisitos Funcionais - Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Foward-From-tabela-v1)
 
-### [Tabela de Requisitos Funcionais - Versão 2.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Foward-From-tabela-v2)
+#### [Tabela de Requisitos Funcionais - Versão 2.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Foward-From-tabela-v2)
 
 #### Tabela de Requisitos Funcionais - Versão 3.0
 |Código|Descrição|Tema|Épico|US-UC|Funcionalidade|
