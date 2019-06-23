@@ -48,16 +48,16 @@ Ao ir para a página de resultados, Bruno ali viu que podia alterar a qualquer m
 
 |ID|Requisito|Prioridade| Rastro | 
 |:---|:---|:---|:---| 
-|RF01|O app deve ter uma opção de busca por caixa de pesquisa|Must|Story|
+|RF01|O usuário deve ter uma opção de busca por caixa de pesquisa|Must|Story|
 |RNF01|O app deve ser compatível com diferentes sistemas|Must|Story|
 |RNF02| O app deve preservar os dados do usuário de modo que o usuário fique mais confortável ao utilizar|Must|Story|
-|RF2|O app deve ter a opção de marcar no mapa o seu lugar de partida|Must|Story|
+|RF2|O usuário deve ter a opção de marcar no mapa o seu lugar de partida|Must|Story|
 |RF3|O app não deve exigir uma autenticação de usuário para executar as principais funcionalidades |Must|Story|
-|RF4|O app deve ter informações em tempo real dos horários das linhas de ônibus|Must|Story|
+|RF4|O usuário deve ter informações em tempo real dos horários das linhas de ônibus|Must|Story|
 |RNF03|O app deve motivar o usuário a contribuir apresentando-o um modelo de gamificação para assim melhorar o aplicativo|Should|Story|
 |RNF04|O app deve ter uma interface intuitiva   |Should|Story|
 |RF5|O app deve coletar dados de localização do usuário, se o mesmo autorizar, quando ele estiver ou não usando o aplicativo |Should|Story|
-|RF6|O app deve ter a opção de criar conta|Should|Story|
+|RF6|O usuário deve ter a opção de criar conta|Should|Story|
 |RNF005|O app deve exigir pouco espaço de armazenamento|Could|Story|
 |RNF06|O app deve ter um layout agradável e bonito.  |Could|Story|
 |RF07|O app deve ter a opção de compartilhar viagem |Would|Story|
