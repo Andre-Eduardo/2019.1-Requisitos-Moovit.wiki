@@ -3,6 +3,7 @@
 |06/06/2019|1.0|Criação da page|Matheus Toscano|
 |06/06/2019|1.1|Adição de conteúdo|Matheus Toscano|
 |10/06/2019|1.2|Inspeção |Mikhaelle Bueno|
+|23/06/2019|1.3|Inspeção |Adição de conteúdo|
 ***
 ##  Sumário
 
@@ -28,7 +29,7 @@ O material utilizado para inspeção serão as funcionalidades levantadas nos [q
 
 ### 2. Visão Geral
 
-Um dos integrantes do grupo realizará a inspeção por introspecção e outro será responsável pelo review.
+O trabalho foi realizado em trios, sendo que um faz a preparação e acompanhamento, outro a Inspeção e outro a correção. Além disso todo o grupo passará por todos os artefatos fazendo o review.
 
 ### 3. Preparação
 
@@ -41,7 +42,7 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 #### perguntas objetivas:
 
-As perguntas objetivas serão respondidas com um simbolo de _check_ indicando que tal item estã em conformidade com a pergunta.
+As perguntas objetivas serão respondidas com um simbolo de _check_ indicando que tal item esta em conformidade com a pergunta. Caso o critério não seja atendido é explicado o motivo abaixo do artefato.
 
 1. Os questionários seguem padrões pré-estabelecidos?
 2. Os questionários foram feitos usando uma ferramenta especifica para este uso?
@@ -63,22 +64,26 @@ As perguntas subjetivas serão respondidas com um número de 1 a 5 em que 1 corr
 
 |Questionários|[QUEST01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|
 |:---|:---|:---|:---|:---|
-| Os questionários seguem padrões pré-estabelecidos?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
-| Os questionários foram feitos usando uma ferramenta especifica para este uso?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
+| 1-Os questionários seguem padrões pré-estabelecidos?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
+| 2-Os questionários foram feitos usando uma ferramenta especifica para este uso?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
+|Motivo||||||||
+
 
 
 #### 4.1 Tabela de Avaliação Subjetiva
 
 |Questionários|[QUEST01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|[QUEST04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Question%C3%A1rio)|
 |:---|:---|:---|:---|:---|
-| Os questionários estão levantando requisitos em quantidade satisfatórias?|:five:|:three:|:two:|:five:||||
-| Os questionários possuem poucas ou nenhuma questão que não obteve resposta relevante ao projeto?|:five:|:three:|:one:|:five:||||
+|1-Os questionários estão levantando requisitos em quantidade satisfatórias?|:five:|:three:|:two:|:five:||||
+|2-Os questionários possuem poucas ou nenhuma questão que não obteve resposta relevante ao projeto?|:five:|:three:|:one:|:five:||||
+|3-Os questionários possuem poucas ou nenhuma questão que não obteve resposta relevante ao projeto?|:five:|:three:|:one:|:five:||||
+|Motivo|||||
 
 #### 4.2 Critério de qualidade
 
-- Reprovação de 1 a 2 critérios - Qualidade Alta
-- Reprovação dentre 3 a 6 critérios - Qualidade Média
-- Reprovação em mais de 6 critérios - Qualidade Baixa
+- Reprovação de 1 critérios - Qualidade Alta
+- Reprovação dentre 2 a 3 critérios - Qualidade Média
+- Reprovação de 4 critérios - Qualidade Baixa
 
 |Questionários| Qualidade Alta|Qualidade Média|Qualidade Baixa|
 |:---|:---|:---|:---|
