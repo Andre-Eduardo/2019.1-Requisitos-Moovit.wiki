@@ -112,6 +112,13 @@ A seguir foi feita as correções dos erros encontrados.
 
 ### 6. Acompanhamento
 
+|Introspecções|[INT01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|
+|:---|:---|:---|:---|:---|
+| A introspecção esta formatada seguindo um padrão?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
+| A introspecção possui título?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
+| A introspecção possui rastreabilidade?|:x:|:x:|:x:|:x:||||
+| A introspecção possui uma persona?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
+
 ### 7. Referencias
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
