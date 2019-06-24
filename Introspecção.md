@@ -36,7 +36,7 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/tecnicas_de_elicitacao/WhatsApp%20Image%202019-04-10%20at%2014.11.05.jpeg)
 
-
+#### [Primeira versão descartada da Introspecção devido a perda da rastreabilidade](https://docs.google.com/spreadsheets/d/1Pg0TlBB6iM7mNpwFuuAtuRv51jgPWxDPAgg0Or-YzJs/edit?usp=sharing)
 ### 3. Introspecções
 
 * ### [INT01 - Usuário com destino final definido. Versão - 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/INT01---V1---Usu%C3%A1rio-com-destino-final-definido.)
