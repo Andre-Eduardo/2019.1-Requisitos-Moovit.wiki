@@ -6,6 +6,11 @@
 |29/04/2019|1.4|Adição de conteúdo|Matheus Toscano|
 |29/04/2019|1.5|Revisão da página|Fabiana Ribas|
 ***
+
+#### [Especificação Suplementar versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especifica%C3%A7%C3%A3o-Suplementar-vers%C3%A3o-1.0)
+
+#### Especificação Suplementar versão 1.1
+
 ##  Sumário
 
 1. [Introdução](#1-introdução)
