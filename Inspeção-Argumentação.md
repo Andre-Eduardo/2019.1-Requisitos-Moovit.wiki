@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |05/06/2019|1.0|Criação da page|Arthur Rodrigues|
 |08/06/2019|1.1|Padronizando a Inspeção|Arthur Rodrigues|
+|23/06/2019|1.2|Adição de conteúdo e correção|Mikhaelle Bueno|
 
 ***
 ##  Sumário
@@ -23,10 +24,10 @@
 ***
 
 ### 1. Planejamento
-
+O material utilizado para inspeção serão as [Argumentações](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumentação) por um dos integrantes do grupo utilizando o método de introspecção para procurar possíveis defeitos na modelagem. Os modelos terão que passar por uma avaliação que deverá atender a alguns critérios em formato de perguntas, também será julgada a qualidade de cada modelo.
 
 ### 2. Visão Geral
-
+O trabalho foi realizado em trios, sendo que um faz a preparação e acompanhamento, outro a Inspeção e outro a correção. Além disso todo o grupo passará por todos os artefatos fazendo o review.
 
 ### 3. Preparação
 
@@ -49,16 +50,15 @@
 |3|Os conflitos são solucionados?|Alto|
 |4|Existem inferências?|Alto|
 |5|Existem preferências?|Alto|
-|6|O modelo está bem construído?|Alto|
-|7|Existe Rastreabilidade?|Alto|
-|8|Existe Versionamento?|Alto|
+|6|Existe Rastreabilidade?|Alto|
+|7|Existe Versionamento?|Alto|
 
 **Tabela de Inspeção**
 
 |Argumentação|Atende|Atende parcialmente|Não atende|Motivo|
 |:---:|:---|:---|:---|:---|
-|1|1,2,3,4,5,7||6|
-|2|1,2,3,4,5,7||6|
+|1|1,2,3,4,5,6,7|||
+|2|1,2,3,4,5,6,7|||
 
 #### 4.2 Critério de qualidade
 
@@ -74,13 +74,7 @@
 
 ### 5. Correção
 
-A seguir foi feita as correções dos erros encontrados.
-
-|Argumentação|Inspeção|Correção
-|:---|:---|:---|
-|1||
-|2||
-
+Não foram necessárias correções nas argumentações apresentadas
 
 ### 6. Acompanhamento
 
