@@ -8,8 +8,9 @@
 
 ### ***<a name="Visualizar Todas As Estações Do Metrô">Visualizar todas as estações do metrô</a>***
 
-|**Objetivo**|Fazer com que o [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) tenha acesso a todas as estações de [parada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L41---parada) do metrô |
+|**Versão**|[1.4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)|
 |--|:--|
+|**Objetivo**|Fazer com que o [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) tenha acesso a todas as estações de [parada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L41---parada) do metrô |
 |**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer momento<br>Pré-condição = [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) |
 |**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [parada](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L41---parada) [estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---esta%C3%A7%C3%A3o) |
 |**Recursos**|internet [aplicativo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) [localização](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L32---Localiza) |
