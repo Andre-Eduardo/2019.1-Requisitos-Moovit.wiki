@@ -12,6 +12,7 @@
 |23/06/2019|1.9|Adição de conteúdo na tabela INT04(Versão 2.0)|Fabiana Ribas|
 |23/06/2019|2.1|Modificação da tabela INT3(Versão 2.0)|Fabiana Ribas|
 |23/06/2019|2.2|Adição de conteúdo na tabela INT03(Versão 2.0)|Fabiana Ribas|
+|24/06/2019|2.2|Adição de persona e contexto INT04(Versão 2.0)|Matheus Toscano|
 
 
 ##  Sumário
@@ -108,6 +109,11 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 * ### INT04 - Usuário do moovit versão WEB. Versão - 2.0
  
 Levantamento de requisitos atráves da técnica de introspecção para a versão web do moovit. Esses dados serão refinados a partir do levantamento de dados de outras técnicas como exemplos Entrevistas, questionários, Brainstorms e etc.
+
+  **Persona:** Eduardo<br><br>
+  **Intenção:** Testar e validar um protótipo de um aplicativo de mobilidade urbana.<br><br>
+  **Contexto:** Eduardo é CTO de uma pequena mas crescente fábrica de software, e chegou até sua mesa a proposta já formentada e com um protótipo de um mvp. Se trata de um novo aplicativo de mobilidade urbana, com funcionalidades que possam fazer ele bater de frente com apps concorrentes como o moovit, cittaMobi entre outros. Sua primeira vontade era que o fosse uma aplicação web robusta e segura, onde usuarios de todo o país podessem definir viagens e traçar as melhores rotas para seus caminhos, além disso deveria ter funcionalidades que não se encontram nos concorrentes, um diferencial capaz de trazer clientes novos até a empresa.
+
 
 |ID| Descrição | Comentário |	Prioridade|	Plataforma|	Rastreabilidade|
 | --------- | -------- | --------- | ------- | ------- | ------ |
