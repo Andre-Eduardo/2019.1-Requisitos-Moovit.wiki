@@ -39,12 +39,4 @@ Para a tabela de qualidade exigida, o check list deve ser respondido de forma ma
 |EP09|||:x:|
 |EP010|||:x:|
 
-
-### Correção
-A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspeção. A equipe de inspeção é responsável por assegurar que todos os defeitos encontrados estejam corrigidos.
-
-|Responsável pela correção|Versão|Rastreabilidade|
-|--|--|--|
-|Todo o grupo|1.0|[Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)|
-
 **Spring Backlog não implementado**
