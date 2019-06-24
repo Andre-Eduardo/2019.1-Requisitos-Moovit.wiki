@@ -51,13 +51,13 @@ Para a tabela de Inspeção, o check list deve ser respondido colocando  um chec
 |EP01|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
 |EP02|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
 |EP03|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
-|EP04|:heavy_check_mark:|:x:|:x:|:x:||
-|EP05|:x:|:x:|:x:|:x:||
-|EP06|:x:|:x:|:x:|:x:||
-|EP07|:x:|:x:|:x:|:x:||
-|EP08|:x:|:x:|:x:|:x:||
-|EP09|:x:|:x:|:x:|:x:||
-|EP010|:x:|:x:|:x:|:x:||
+|EP04|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|EP05|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|EP06|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|EP07|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|EP08|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|EP09|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|EP010|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
 
 ### 4.2.Qualidade exigida
 
@@ -69,16 +69,16 @@ Para a tabela de qualidade exigida, o check list deve ser respondido de forma ma
 
 |Léxicos| Qualidade Alta|Qualidade Média|Qualidade Baixa|
 |:---|:---|:---|:---:|
-|EP01|||:x:|
-|EP02|||:x:|
-|EP03|||:x:|
-|EP04|||:x:|
-|EP05|||:x:|
-|EP06|||:x:|
-|EP07|||:x:|
-|EP08|||:x:|
-|EP09|||:x:|
-|EP010|||:x:|
+|EP01|:heavy_check_mark:|
+|EP02|:heavy_check_mark:|
+|EP03|:heavy_check_mark:|
+|EP04|:heavy_check_mark:|
+|EP05|:heavy_check_mark:|
+|EP06|:heavy_check_mark:|
+|EP07|:heavy_check_mark:|
+|EP08|:heavy_check_mark:|
+|EP09|:heavy_check_mark:|
+|EP010|:heavy_check_mark:|
 
 
 ### 5. Correção
@@ -88,7 +88,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 |--|--|--|
 |Todo o grupo|1.0|[Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)|
 
-**Spring Backlog não implementado**
+
 
 ### 6. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
