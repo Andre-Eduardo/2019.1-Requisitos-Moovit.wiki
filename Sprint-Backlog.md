@@ -24,7 +24,7 @@ Este documento tem como objetivo apresentar a sprint backlog da modelagem de req
 
 ## 3. Metodologia
 
-Para desenvolvimento do Sprint Backlog o grupo teve como base as historias de usuário do backlog do produto. E utilizando o a pontuação do nivel de dificuldade atribuida pelo grupo, para organizar as sprints a fim de manter uma media de pontuaçao. Ao todo foram atribuídos 204 pontos em 34 historias. 
+Para desenvolvimento do Sprint Backlog o grupo teve como base as historias de usuário do backlog do produto. E utilizando o a pontuação do nível de dificuldade atribuída pelo grupo, para organizar as sprints a fim de manter uma media de pontuação. Ao todo foram atribuídos 191 pontos em 31 historias. 
 
 ## 4. Sprint Backlog
 #### [Sprint Backlog v1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog-v1.0)
