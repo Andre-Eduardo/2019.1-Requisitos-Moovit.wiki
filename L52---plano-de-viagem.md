@@ -5,7 +5,7 @@
 |28/04/2019|[1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.2)|Adicionando link da rastreabilidade|Ingrid Galvão|
 |28/04/2019|[1.3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.3)|Adição ao github|Ingrid Galvão|
 
-### Léxico 51 - plano de viagem
+### Léxico 52 - plano de viagem
 
 |Versão|2.0
 |:-|:-|
