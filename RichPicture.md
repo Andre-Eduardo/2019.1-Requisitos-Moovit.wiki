@@ -5,6 +5,7 @@
 |31/03/2019|1.2|Adição de conteúdo|Matheus Toscano|
 |31/03/2019|1.3|Adição de conteúdo|Arthur Rodrigues|
 |31/03/2019|1.4|revisão de conteúdo|Mikhaelle Bueno|
+|23/06/2019|1.5|Adição e revisão de conteudo|Mikhaelle Bueno|
 ***
 
 # Sumário
@@ -49,12 +50,29 @@ De acordo com Andre Monk e Steve Howard[1], estes são os elementos para uma boa
 5. Escolha um modo de desenhar que se adapte ao seu propósito: Não exite uma maneira correta de desenhar uma RichPicture. Existem vários estilos e analistas e um mesmo analista encontrará diferentes estilos úteis em diferentes situações.
 
 # 4. RichPicture
-## [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.0)
-## [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.1)
-## [Versão 1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2)
+### [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.0)
+### [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.1)
+### [Versão 1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture-Vers%C3%A3o-1.2)
+
+###  RP01.3 - Usuário Mobile Cadastrado e Não cadastrado
+![RP01.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/richpicture/richpicture_v1.2/RichPicture_v1.2.png "Usuário Mobile Cadastrado e Não cadastrado")
+
+###  RP02.3 - Usuário WEB não cadastrado
+![RP01.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/richpicture/richpicture_v1.2/RichPicture_%20web_1.0.jpg "Usuário WEB não cadastrado")
+
+###  RP03.3 - Moovit como Serviço
+![RP01.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/richpicture/richpicture_v1.2/Mobilidade_Moovit_Como_Servi%C3%A7o.png "Moovit como serviço")
+***
+###  RP04.3 - Planejador de viagens
+![RP01.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/richpicture/richpicture_v1.2/Rick_picture_tela.png "Planejador de viagens")
+***
+### RP05.3 - Rotas Sugeridas
+![RP01.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/richpicture/richpicture_v1.2/RichPicture_Rotas.jpg "Rotas Sugeridas")
+***
+
 # 5. Itrace
-## [Esboço 1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Esbo%C3%A7o-Itrace)
-## [Reuniões](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Itrace-Reuni%C3%B5es)
+### [Esboço 1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Esbo%C3%A7o-Itrace)
+### [Reuniões](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Itrace-Reuni%C3%B5es)
 
 # 6. Conclusão
 
