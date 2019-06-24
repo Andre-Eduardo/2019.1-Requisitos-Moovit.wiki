@@ -32,7 +32,7 @@
 
 |Avaliador|Versão|Rastreabilidade|
 |--|--|--|
-|Arthur Rodrigues|1.0|[Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)|
+|Arthur Rodrigues|1.0|[Sprint Backlog v1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog-v1.0)|
 
 
 ### 3. Preparação
@@ -42,6 +42,8 @@
 ||||
 
 Para a tabela de Inspeção, o check list deve ser respondido colocando  um check mark :heavy_check_mark:, nas colunas  correspondentes se cumprir com o que é pedido, ou :x: caso não cumpra.
+
+### [Inspeção Sprint Backlog v1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Sprint-Backlog-v1)
 
 |Sprint|01|02|03|04|Observação|
 |:---|:---|:---|:---|:---|:---|
