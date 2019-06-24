@@ -5,7 +5,7 @@
 |29/04/2019|[1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.2)|Adicionando link da rastreabilidade|Matheus Toscano|
 |29/04/2019|[1.3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.3)|Adição ao github|Matheus Toscano|
 
-### Léxico 42 - parada de onibus
+### Léxico 46 - parada de onibus
 
 |Versão|[1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.1)
 |:-|:-|
