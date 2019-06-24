@@ -28,6 +28,7 @@ Para desenvolvimento do Sprint Backlog o grupo teve como base as historias de us
 
 ## 4. Sprint Backlog
 #### [Sprint Backlog v1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog-v1.0)
+#### Sprint Backlog v2.0
 |Sprint|Backlog|Pontos|
 |:---|:---|:---|
 |1|[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)<br>[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)<br>[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|24|
