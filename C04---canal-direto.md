@@ -8,7 +8,7 @@
 
 ### ***<a name="Canal De Acesso Direto Ao Moovit">Canal de acesso direto ao moovit</a>***
 
-|**Versão**|[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)|
+|**Versão**|[1.4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)|
 |--|:--|
 |**Objetivo**|Informar a opinião, sugestão, bug, crítica e etc direto ao [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) . |
 |**Contexto**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) deseja submeter uma opinião, dúvida, sugestão, bug, crítica, à equipe de suporte [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) . |
@@ -20,7 +20,7 @@
 
 ### ***<a name="Canal De Acesso Direto Ao Moovit">Enviar Feedback direto ao moovit</a>***
 
-|**Versão**|[1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)|
+|**Versão**|[1.5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)|
 |--|:--|
 |**Objetivo**|Informar a opinião, sugestão, bug, crítica e etc direto ao [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) . |
 |**Contexto**|O [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) deseja submeter uma opinião, dúvida, sugestão, bug, crítica, à equipe de suporte [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) . |
