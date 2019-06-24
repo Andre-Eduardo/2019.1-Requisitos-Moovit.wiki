@@ -31,7 +31,7 @@ Foi criado um protótipo de alta fidelidade para validar requisitos que foram el
 
 
 ### 3. Validação
-Segue abaixo a verificação dos módulos:
+Segue abaixo a validação dos módulos:
 
 * [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture-V-2.0)
 * [Validação Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Argumentação)
