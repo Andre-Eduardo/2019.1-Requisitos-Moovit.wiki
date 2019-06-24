@@ -17,7 +17,7 @@
 |***Exceção***|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) sem internet<br> [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) não encontrar [localização](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L32---Localiza) desejada
 |***Episódios***|clicar em "Adicionar" no campo favorito;<br>Digitar o local na barra de pesquisa ou,<br>escolher a localização atual ou,<br>escolher no mapa;<br>clicar em "Salvar"|
 <br>
-<br>
+
 |Versão|[1.5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)
 |:-|:-|
 |***Titulo***|adicionar locais favoritos|
