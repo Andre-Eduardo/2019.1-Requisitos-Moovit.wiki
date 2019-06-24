@@ -3,7 +3,7 @@
 |10/05/2019|[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.0)|Criação e adição de conteúdo|Gustavo Duarte Moreira|
 |11/05/2019|2.0|Adição de impacto e rastreabilidade|Gustavo Duarte Moreira|
 
-### Léxico 62 - Traçar a rota
+### Léxico 60 - Traçar a rota
 
 |Versão|2.0
 |:-|:-|
