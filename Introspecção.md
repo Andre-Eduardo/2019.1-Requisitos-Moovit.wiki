@@ -143,7 +143,7 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 |`RF23`|	`Deve ser possível reportar informações incorretas.`|	`O usuário deve ser capaz de reportar possíveis erros em trajetos, informações de linhas.`|	`Should`|	`WEB`|	`Introspecção`|
 |`RF24`|	`Link de compartilhamento do próprio aplicativo`|	`A aplicação deve possuir de maneira legível um botão/link que permita o compartilhamento da própria aplicação em outros aplicativos. Ex: twitter, facebook, whatsapp, telegram...`|	`Could`	|`WEB`|`	Introspecção`|
 
-Data:23/06/2019
+Data:24/06/2019
 
 
 *`Requisitos grafados são funcionalidades pensadas durante a introspecção que não aparecem no app`.
