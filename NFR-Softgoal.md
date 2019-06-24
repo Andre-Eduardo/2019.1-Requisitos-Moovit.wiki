@@ -21,9 +21,6 @@
 
 4. [NRFs](#4-NRFs)
 
-5. [Conclusão](#5-Conclusão)
-
-6. [Referências](#6-referências)
 
 ### 1. <a name="introdução">Introdução</a>
  O foco da NFR Framework está nos requisitos não funcionais. Eles são considerados cidadãos de primeira ordem com extensões que apoiam suposições para avaliação da satisfação das metas-flexíveis.
@@ -61,8 +58,3 @@ NFR03 - Ajuda e Suporte ao usuário v1.0
 ![NFR03 - ajudarascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/ajuda_v1.png)
 
 ![NFR03 - ajudarascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/ajuda_v2.png)
-
-### 5. <a name="Conclusão">Conclusão</a>
-
-
-### 6. <a name="referências">Referências</a>
