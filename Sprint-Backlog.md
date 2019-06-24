@@ -63,9 +63,9 @@ Gerar no mapa da cidade todas as paradas de ônibus, estações do metrô e esta
 ### EP06 - Usabilidade
 Refere-se ao ao planejamento e desenvolvimento das questões relacionadas a usabilidade da aplicação
 ### EP07 - Perfil
-
+Refere-se ao  as funcionalidades ligadas a criação de um perfil de usuário dentro da aplicação
 ### EP08 - Estação
-Refere-se a funcionalidades relacionas ao desenvolvimento da busca por estações.
+Refere-se as funcionalidades relacionas ao desenvolvimento da busca por estações.
 ### EP09 - Conta
-
+Refere-se as funcionalidades relacionada a criação de uma conta com os dados do usuário.
 ### EP010 - Documentação
