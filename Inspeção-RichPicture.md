@@ -25,10 +25,11 @@
 ***
 
 ### 1. Planejamento
-
+O material utilizado para inspeção serão os [RickPictures](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture) por um dos integrantes do grupo utilizando o método de introspecção para procurar possíveis defeitos na modelagem. Os modelos terão que passar por uma avaliação que deverá atender a alguns critérios em formato de perguntas, também será julgada a qualidade de cada modelo.
 
 ### 2. Visão Geral
 
+O trabalho foi realizado em trios, sendo que um faz a preparação e acompanhamento, outro a Inspeção e outro a correção. Além disso todo o grupo passará por todos os artefatos fazendo o review.
 
 ### 3. Preparação
 
@@ -81,6 +82,10 @@
 
 ### 5. Correção
 
+|Avaliador|Versão do Rich Picture|Rastreabilidade|
+|:---:|:---:|:---:|
+|Mikhaelle|1.3|[RichPicture v1.3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture)|
+
 A seguir foi feita as correções dos erros encontrados.
 
 |Rich Picture|Correção|
@@ -96,6 +101,19 @@ A seguir foi feita as correções dos erros encontrados.
 
 ### 6. Acompanhamento
 
+#### 4.2 Critério de qualidade após correção
+
+- Reprovação de 1 critério - Qualidade Alta
+- Reprovação dentre 2 a 3 critérios - Qualidade Média
+- Reprovação de 4 critérios - Qualidade Baixa
+
+|Rich Picture| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
+|:---|:---|:---|:---|:---|
+|1|x|||6|
+|2|x|||6 |
+|3|x|||6 |
+|4|x|||6 |
+|5|x|||6 |
 
 ### 7. Referencias
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
