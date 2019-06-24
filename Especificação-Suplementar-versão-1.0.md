@@ -132,8 +132,6 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ***Importância***: ​ Essencial.
 
-***Rastreabilidade***:[ST02 - ID RNF09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)
-
 **Facilidade de Uso**: O usuário executa ações principais em no máximo 3 clicks. Além disso o sistema permite que o usuário tenha a opção de definir um endereço pelo mapa, facilitando o uso da aplicação, e proporciona o usuário executar a mesma função de duas formas. Tudo é disposto de maneira clara, e de fácil visualização.
 
 ## 3. Confiabilidade
