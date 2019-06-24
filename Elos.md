@@ -182,8 +182,10 @@ Desenvolvimento
 * Istar [ISR01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
 * Istar [ISR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)
 #### Elo
---
-
+* ***Representação:*** [ISR02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar) representa 
+[C26](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C26-visualizar-estacao)
+* ***Representação:*** [UC02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Esta%C3%A7%C3%A3o) representa 
+[C26](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C26-visualizar-estacao)
 ### E12
 
 #### Categoria
@@ -216,7 +218,7 @@ Desenvolvimento
 * Épico [P04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---mapa) - Mapa
 * Caso de Uso [UC17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC017-Baixar-Mapas-Offline) - Baixar mapas Offline
 #### Elo
---
+
 
 ### E15
 
@@ -245,11 +247,12 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
+* Cenário [C22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar-operadores) - Visualizar Operadores
 * Épico [P01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem) - Viagem
 * Léxico [L17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhar) - Compartilhar
 * Léxico [L58](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) - Rota
 #### Elo
---
+* ***Agregação:*** [C22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar-operadores) agrega [L17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L11---compartilhar) e [L58](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota)
 
 ### E18
 
@@ -325,16 +328,6 @@ Desenvolvimento
 
 #### Elementos Rastreáveis
 * Caso de Uso [UC015](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Visualizar-perfil) - Visualizar Perfil
-
-#### Elo
---
-### E25
-
-#### Categoria
-Desenvolvimento
-
-#### Elementos Rastreáveis
---
 
 #### Elo
 --
