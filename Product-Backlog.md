@@ -35,13 +35,10 @@ Ordenar com clareza tudo que será necessário durante o desenvolvimento para qu
 - #### [P04- Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---mapa)
 - #### [P05- Lista](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---lista)
 - #### [P06- Contribuir](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---contribuir_com_a_comunidade)
-- #### [P017- Login](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P017---login)
-- #### [P018- Agendar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar)
+- #### [P07- Login](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P017---login)
 - #### [P033- Protótipo Baixa Fidelidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa)
 - #### [P034- Documento Arquitetura](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura)
 - #### [P035- Documento Visão](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao)
-- #### [P039- Mapear](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P039---Mapear)
-
 
 
 ## 5. Conclusão
