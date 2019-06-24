@@ -110,6 +110,19 @@ A seguir foi feita as correções dos erros encontrados.
 |[INT03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 |[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
+### Avaliação Subjetiva
+
+|Introspecções|[INT01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|
+|:---|:---|:---|:---|:---|
+| A introspecção possui uma persona bem definida?||||:five:||||
+| A introspecçao possui objetivo claro?||||:five:||||
+| A introspecção possui contexto claro e coerente com a aplicação?||||:five:||||
+| A introspecção está levantando requisitos em quantidades satisfatorias?|||||||||
+| A introspecção está com prioridades coerentes para cada requisito?|||||||||
+| A introspecção possui contexto escrito de forma de fácil leitura e entendimento?||||:five:||||
+| A introspecção deixa um legado de resultados que se propagam a outras modelagens?||||||||
+
+
 ### 6. Acompanhamento
 
 |Introspecções|[INT01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|
