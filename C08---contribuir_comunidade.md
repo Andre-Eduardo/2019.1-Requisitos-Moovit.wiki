@@ -16,30 +16,5 @@
 |**Rastreabilidade**| [StoryTelling 2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#storytelling-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-|Versões Anteriores|[[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.0)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C08---contribuir_comunidade_v[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.0)) |
+|Versões Anteriores|[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.0)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C08---contribuir_comunidade_v[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.0) |
 |--|--|
