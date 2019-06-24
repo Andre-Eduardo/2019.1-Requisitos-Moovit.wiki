@@ -62,6 +62,7 @@
 |2|1,2,3,4,5||6,7|Não atende o critério 6 porque foi usado como uma das primeiras técnicas de elicitação e não atende o 7 porque ele só possui uma versão|
 |3|1,2,3,4,5,7||6,7|Não atende o critério 6 porque foi usado como uma das primeiras técnicas de elicitação e não atende o 7 porque ele só possui uma versão|
 |4|1,2,3,4,5||6,7|Não atende o critério 6 porque foi usado como uma das primeiras técnicas de elicitação e não atende o 7 porque ele só possui uma versão|
+|5|1,2,3,4,5||6,7|Não atende o critério 6 porque foi usado como uma das primeiras técnicas de elicitação e não atende o 7 porque ele só possui uma versão|
 
 #### 4.2 Critério de qualidade
 
@@ -75,18 +76,22 @@
 |2||x||6 e 7|
 |3||x||6 e 7|
 |4||x||6 e 7|
+|5||x||6 e 7|
 
 
 ### 5. Correção
 
 A seguir foi feita as correções dos erros encontrados.
 
-|Rich Picture|Inspeção|Correção|
-|:---|:---|:---|
-|1|||
-|2|||
-|3|||
-|4|||
+|Rich Picture|Correção|
+|:---|:---|
+|1||
+|2||
+|3||
+|4||
+|5||
+|6||
+|7|[RP02.3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture#rp023---usu%C3%A1rio-web-n%C3%A3o-cadastrado), [RP04.3](), [RP05.3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture#rp053---rotas-sugeridas)|
 
 
 ### 6. Acompanhamento
