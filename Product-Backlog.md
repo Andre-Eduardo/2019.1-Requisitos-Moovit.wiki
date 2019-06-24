@@ -3,6 +3,7 @@
 |09/05/2019|1.0|Criação da page|Ingrid Galvão|
 |09/05/2019|1.1|Adição de Conteúdo|Ingrid Galvão|
 |09/05/2019|1.2|Adição de Conteúdo|Matheus Toscano|
+|24/06/2019|1.3|Adição de Conteúdo|Mikhaelle Bueno|
 
 ***
 ##  Sumário
@@ -28,13 +29,13 @@ Ordenar com clareza tudo que será necessário durante o desenvolvimento para qu
 
 ## 4. Product Backlog
 
-- #### [P03- Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)
-- #### [P04- Avaliação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao)
-- #### [P05- Conta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta)
-- #### [P06- Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)
-- #### [P07- Lista](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista)
-- #### [P08- Protótipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P08---prototipo)
-- #### [P011- Contribuir](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P011---contribuir_com_a_comunidade)
+- #### [P01- Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)
+- #### [P02- Avaliação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao)
+- #### [P03- Conta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta)
+- #### [P04- Mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---mapa)
+- #### [P05- Lista](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P07---lista)
+- #### [P06- Protótipo](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P08---prototipo)
+- #### [P07- Contribuir](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P011---contribuir_com_a_comunidade)
 - #### [P017- Login](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P017---login)
 - #### [P018- Agendar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar)
 - #### [P033- Protótipo Baixa Fidelidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa)
