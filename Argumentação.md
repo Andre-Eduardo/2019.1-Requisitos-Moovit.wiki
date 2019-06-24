@@ -3,6 +3,8 @@
 |30/03/2019|1.0|Criação e adição de conteúdo|Fabiana Ribas|
 |30/03/2019|1.1|Introdução, Objetivo, Metodologia, Conclusão e Referência|Mikhaelle Bueno|
 |05/04/2019|1.2|Adicionando nova página de argumentação|Mikhaelle Bueno|
+|23/06/2019|1.3|Revisão e atualização|Mikhaelle Bueno|
+
 
 ***
 
@@ -21,7 +23,7 @@
 6. [Referências](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o#6-refer%C3%AAncia)
 
 # 1. Introdução
-A argumentação está presente e é um ato constante na nossa sociedade. Vários pontos de vistas são apresentados e argumentos são utilizados para defender, contestar ideias ou para tomar decisões. Ter um modelo que ilustra esse tipo de interação é importante para um projeto em grupo pois todos os membros devem ter ciência quais decisões foram tomadas.
+A argumentação está presente e é um ato constante na nossa sociedade. Vários pontos de vistas são apresentados e argumentos são utilizados para defender, contestar ideias ou para tomar decisões. Ter um modelo que ilustra esse tipo de interação é importante para um projeto em grupo pois todos os membros devem estar cientes das decisões tomadas.
  
 # 2. Objetivo
 O objetivo principal da argumentação é mapear e resolver pontos de vistas controversos, assim como mapear os argumentos que levaram a uma certa tomada de decisão, portanto ele serve para rastrear decisões importantes tomadas pelo grupo.
@@ -34,11 +36,17 @@ Na segunda reunião foi construída a argumentação coletivamente sobre pontos 
 # 4. Argumentação
 ## [Argumentação versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1.0)
 ## [Argumentação versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-2.0)
-## [Argumentação versão 1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1.2)
+
+
+###  AR001.2 - RickPictures
+![AR001.](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/argumentação/Argumentação1%20(1).png)
+
+###  AR002.2 - Login Usuário
+
+![AR002.](/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/argumenta%C3%A7%C3%A3o/Argumenta%C3%A7%C3%A3o-Login.png "Login Usuário")
 
 # 5. Conclusão
-Tomamos algumas decisões importante para o prosseguimento do projeto, como a existência de dois tipos de usuário(web e app) e que iriamos trabalhar separadamente esses dois públicos ao longo do semestre.
-
+Tomamos algumas decisões importante para o prosseguimento do projeto com base na argumentação, como por exemplo, não separar os requisitos em usuário com conta, sem conta e usuários web. Sempre que um requisito for elicitado como usuário logado ou usuário web aparecerá a tag "com conta" e "web".
 
 # 6. Referência
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 04. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
