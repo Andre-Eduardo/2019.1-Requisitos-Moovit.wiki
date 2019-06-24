@@ -33,7 +33,7 @@ Foi criado um protótipo de alta fidelidade para validar requisitos que foram el
 ### 3. Validação
 Segue abaixo a verificação dos módulos:
 
-* [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture)
+* [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture-V-2.0)
 * [Validação Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Argumentação)
 * [Validação Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Question%C3%A1rios)
 * [Validação Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-StoryTelling)
