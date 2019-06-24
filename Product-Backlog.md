@@ -28,9 +28,6 @@ Ordenar com clareza tudo que será necessário durante o desenvolvimento para qu
 
 ## 4. Product Backlog
 
-
-- #### [P01- Transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte)
-- #### [P02- Grade Horária](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria)
 - #### [P03- Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem)
 - #### [P04- Avaliação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao)
 - #### [P05- Conta](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta)
