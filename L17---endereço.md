@@ -5,7 +5,7 @@
 |28/04/2019|[1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.2)|Adicionando link da rastreabilidade|Fabiana Ribas|
 |28/04/2019|[1.3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.3)|Adição ao github|Fabiana Ribas|
 
-### Léxico 16 - endereço
+### Léxico 17 - endereço
 |Versão|[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.0)
 |:-|:-|
 |**Sinonimos**|
