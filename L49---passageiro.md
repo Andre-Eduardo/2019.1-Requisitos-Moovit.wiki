@@ -9,7 +9,7 @@
 ### ***<a name="passageiro">Passageiro</a>***
 
 
-|Versão|[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.0)
+|Versão|[1.4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.0)
 |-|:-|
 |**Sinonimos**|
 |**Noção**|[usuario](#usuario) que utiliza algum [meio de transporte](#meio-de-transporte) para deslocar-se. |
