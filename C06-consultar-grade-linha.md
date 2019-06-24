@@ -20,6 +20,7 @@
 |**Exceções**|o [Usuário](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) não possuir o número de identificação da [linha](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L27---linha) . |
 <br><br>
 
+### ***<a name="Consultar Grade Horaria De Uma Linha De Trasporte Especifica">Consultar grade horaria de uma linha de trasporte especifica - CORREÇÃO</a>***
 
 |**Versão**| [1.5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.5)
 |--|:--|
