@@ -3,6 +3,7 @@
 |05/06/2019|1.0|Criação da page|Arthur Rodrigues|
 |08/06/2019|1.1|Padronizando a Inspeção|Arthur Rodrigues|
 |08/06/2019|1.2|Inspeção|André Eduardo|
+|23/06/2019|1.3|Inspeção e Correção|Mikhaelle Bueno|
 
 ***
 ##  Sumário
@@ -57,29 +58,24 @@
 
 |Rich Picture|Atende|Atende parcialmente|Não atende|Motivo|
 |:---|:---|:---|:---|:---|
-|1|2,3,4,5,7||1,6||
-|2|2,3,4,5,7||1,6||
-|3|1,2,3,4,5||6,7||
-|4|1,2,3,4,5||6,7||
-|5|1,2,3,4,5||6,7||
-|6|1,2,3,4,5||6,7||
-|7|1,2,3,4,5||6,7||
+|1|1,2,3,4,5,7||6|Não atende o critério 6 porque foi usado como uma das primeiras técnicas de elicitação|
+|2|1,2,3,4,5||6,7|Não atende o critério 6 porque foi usado como uma das primeiras técnicas de elicitação e não atende o 7 porque ele só possui uma versão|
+|3|1,2,3,4,5,7||6,7|Não atende o critério 6 porque foi usado como uma das primeiras técnicas de elicitação e não atende o 7 porque ele só possui uma versão|
+|4|1,2,3,4,5||6,7|Não atende o critério 6 porque foi usado como uma das primeiras técnicas de elicitação e não atende o 7 porque ele só possui uma versão|
 
 #### 4.2 Critério de qualidade
 
-- Reprovação de 1 a 2 critérios - Qualidade Alta
-- Reprovação dentre 3 a 6 critérios - Qualidade Média
-- Reprovação em mais de 6 critérios - Qualidade Baixa
+- Reprovação de 1 critério - Qualidade Alta
+- Reprovação dentre 2 a 3 critérios - Qualidade Média
+- Reprovação de 4 critérios - Qualidade Baixa
 
 |Rich Picture| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
-|1|x|||1 e 6|
-|2|x|||1 e 6|
-|3|x|||6 e 7|
-|4|x|||6 e 7|
-|5|x|||6 e 7|
-|6|x|||6 e 7|
-|7|x|||6 e 7|
+|1|x|||6|
+|2||x||6 e 7|
+|3||x||6 e 7|
+|4||x||6 e 7|
+
 
 ### 5. Correção
 
@@ -91,9 +87,6 @@ A seguir foi feita as correções dos erros encontrados.
 |2|||
 |3|||
 |4|||
-|5|||
-|6|||
-|7|||
 
 
 ### 6. Acompanhamento
