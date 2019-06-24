@@ -1,7 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
 |07/06/2019|1.0|Criação da page|Marcos Vinícius|
-|07/06/2019|1.1|Adição de conteúdo|Marcos Vinícius|
 
 ***
 
