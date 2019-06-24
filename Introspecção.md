@@ -108,7 +108,7 @@ Utilizando uma forma de diário enquanto ocorria a Introspecção, foi possível
 
 * ### INT04 - Usuário do moovit versão WEB. Versão - 2.0
  
-Levantamento de requisitos atráves da técnica de introspecção para a versão web do moovit. Esses dados serão refinados a partir do levantamento de dados de outras técnicas como exemplos Entrevistas, questionários, Brainstorms e etc.
+   Levantamento de requisitos atráves da técnica de introspecção para a versão web do moovit. Esses dados serão refinados a partir do levantamento de dados de outras técnicas como exemplos Entrevistas, questionários, Brainstorms e etc.
 
   **Persona:** Eduardo<br><br>
   **Intenção:** Testar e validar um protótipo de um aplicativo de mobilidade urbana.<br><br>
