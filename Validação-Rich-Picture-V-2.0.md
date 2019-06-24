@@ -58,7 +58,7 @@ Questão 10 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/10%20grafico.PNG)
 
 ### 4. Conclusão
-Após O feedback Validação, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
+Após O feedback Validação, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho. Além que conseguimos verificar uma preferência dos Hard Users sobre alguns dos Rich Pictures em especial o Planejador de Viagens e o Usuário WEB Não cadastrado.
 
 ### 5. <a name="referências">Referências</a>
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
