@@ -6,7 +6,7 @@
 |28/04/2019|[1.3](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.3)|Adição ao github|Fabiana Ribas|
 |28/04/2019|[1.4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.4)|Adição de Conteúdo|Marcos Vinícius Rodrigues|
 
-### Léxico 15 - direção
+### Léxico 16 - direção
 |Versão|[1.4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/lexicos/versao%201.4)
 |:-|:-|
 |**Sinonimos**| 
