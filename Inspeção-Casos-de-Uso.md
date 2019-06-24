@@ -127,7 +127,7 @@ A seguir foi feita as correções dos erros encontrados.
 ### Avaliação Objetiva
 |Casos de Uso|1|2|3|4|5|6|7|8|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|[UC001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)
+|[UC001](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC001---Pesquisar-Linhas)|[UC007](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC007---Pesquisar-Estações-Ao-Redor),[UC008](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor),[UC009](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC009-Acompanhar-Viagem),[UC010](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Escolher-No-Mapa),[UC015](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC015-Visualizar-perfil),[UC016](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC016-Visualizar-Notificações),[UC019](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC019--Pesquisar-Alertas---WEB),[UC020](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC020--Pesquisar-Linhas---WEB),[UC023](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC023--Pesquisar-Percursos---WEB),[UC024](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC024--acessar-perfil),[UC025](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC025--convidar-amigos)
 |[UC002 ](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC002--Pesquisar-Esta%C3%A7%C3%A3o)
 |[UC003](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC003-Encontrar-Rotas)
 |[UC004](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC004-Gerenciar-Viagens-Recentes)
