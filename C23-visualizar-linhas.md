@@ -8,8 +8,9 @@
 
 ### ***<a name="Visualizar As Ultimas Linhas Do Dia De Uma Rota">Visualizar as ultimas linhas do dia de uma rota</a>***
 
-|**Objetivo**|consultar as ultimas [linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L30---linhas) e horários disponiveis para a [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) solicitada pelo [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) |
+|**Versão**|[1.4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)|
 |--|:--|
+|**Objetivo**|consultar as ultimas [linhas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L30---linhas) e horários disponiveis para a [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) solicitada pelo [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) |
 |**Contexto**|Local = em qualquer lugar<br>Tempo = a qualquer horario;<br>Pré-condição =  ter definido uma [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) [dentro](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L01---a-bordo) do [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) |
 |**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) , [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) |
 |**Recursos**|internet<br>ter uma [rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L58---rota) definida no [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) |
