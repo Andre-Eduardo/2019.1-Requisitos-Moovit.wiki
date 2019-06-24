@@ -3,7 +3,34 @@
 |08/05/2019|1.0|Criação da page|Arthur Rodrigues|
 |08/05/2019|1.1|Adição de conteúdo |Arthur Rodrigues|
 |08/05/2019|1.2|Adição de conteúdo |Fabiana Ribas|
+|24/06/2019|1.3|Adição de conteúdo |Mikhaelle Bueno|
 <br>
+
+### ID - US001
+|Epico|Eu como|Desejo|Para que eu possa|
+|:---|:---|:---|:---|
+|Avisos|Usuário|Pesquisar uma linha de transporte|Visualizar infomaçoes sobre aquela linha|
+
+|Critérios de Aceitação|
+|:---|
+|1-A funcionalidade deve ter uma barra de pesquisa;<br> 2-A funcionalidade deve oferecer um filtro por tipos de trasporte; <br> 3- a funcionalidade deve listar as estaçoes que a linha percorre; <br> 4 - a funcionalidade deve permitir trocar o sentido da linha;"||||
+
+|Pontos|Prioridade|Rastreabilidade|
+|:---|:---|:---|
+|8|Should|[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC006-Pesquisar-Todas-As-Linhas)|
+
+### ID - US002
+|Épico|Eu como|Desejo|Para que eu possa|
+|:---|:---|:---|:---|
+|Horário|Usuário|Visualizar o horario que um transporte passa em determinada parada|Escolher a melhor opçao de trasporte|
+
+|Critérios de Aceitação|
+|:---|
+|1-A funcionalidade deve exibir o tempo em minutos para o trasporte chegar , ou o horario previsto.||||
+
+|Pontos|Prioridade|Rastreabilidade|
+|:---|:---|:---|
+|8|Should|[Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|
 
 ### ID - US003
 |Épico|Eu como|Desejo|Para que eu possa|
