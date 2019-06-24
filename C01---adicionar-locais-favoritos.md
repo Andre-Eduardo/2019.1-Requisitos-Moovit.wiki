@@ -19,6 +19,7 @@
 |***Episódios***|clicar em "Adicionar" no campo favorito;<br>Digitar o local na barra de pesquisa ou,<br>escolher a localização atual ou,<br>escolher no mapa;<br>clicar em "Salvar"|
 <br>
 
+### Cenário 01 - Adicionar Locais Favoritos - CORREÇÃO
 |Versão|[1.5](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)
 |:-|:-|
 |***Titulo***|adicionar locais favoritos|
