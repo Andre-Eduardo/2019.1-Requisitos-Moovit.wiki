@@ -10,6 +10,8 @@
 |11/05/2019|1.6|atualização de conteúdo|Gustavo Moreira|
 |14/05/2019|1.7|atualização de conteúdo|Matheus Toscano|
 |18/05/2019|1.8|atualização de conteúdo|Mikhaelle Bueno|
+|24/06/2019|1.9|Correção de links|Arthur Rodrigues|
+
 
 ##  Sumário
 
@@ -82,8 +84,8 @@ diferentemente.
 - #### [L31 - Linhas ativas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L31---linhas-ativas)
 - #### [L32 - Localizacao atual](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L32---Localiza)
 - #### [L33 - Localizacao em tempo real](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L33---tempo-real)
-- #### [L34 - lotacao](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---lotacao)
-- #### [L35 - mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L18---mapa)
+- #### [L34 - lotacao](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L34---lotacao)
+- #### [L35 - mapa](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L35---mapa)
 - #### [L36 - Meio de transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L36---meio-trans)
 - #### [L37 - Mobilidade urbana](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L37---mobilidade)
 - #### [L38 - Moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit)
