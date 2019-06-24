@@ -5,8 +5,8 @@
 |07/06/2019|2.0|Adição de conteúdo|Marcos Vinícius|
 
 ***
-1.[Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture-V.1.0)
-2.[Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture-V.1.1)
+1. [Versão 1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture-V.1.0)
+2. [Versão 1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture-V.1.1)
 ##  Sumário
 
 1. [Introdução](#1-introdução)
