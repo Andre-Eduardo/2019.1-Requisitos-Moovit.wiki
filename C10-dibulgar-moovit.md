@@ -9,8 +9,9 @@
 
 ### ***<a name="Divulgar O Moovit">Divulgar o moovit</a>***
 
-|**Objetivo**|Divulgar o [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) para amigos ou encontrar o perfil dele nas redes sociais(Twitter, Instagram, Snapchat) |
+|**Versão**|[1.4](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/tree/master/cenarios/versao%20cenarios%201.4)|
 |--|:--|
+|**Objetivo**|Divulgar o [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) para amigos ou encontrar o perfil dele nas redes sociais(Twitter, Instagram, Snapchat) |
 |**Contexto**|Local= em qualquer lugar<br>Tempo= a qualquer tempo<br>Pré-condição= [usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) [mobile](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L03---aplica%C3%A7ao-mobile) |
 |**Ator(es)**|[usuario](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L65-Usu%C3%A1rio) ; [moovit](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38---moovit) . |
 |**Recursos**|Internet;<br>Conta na redes sociais.|
