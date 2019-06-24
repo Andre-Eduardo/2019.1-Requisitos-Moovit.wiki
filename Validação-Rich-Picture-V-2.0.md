@@ -2,6 +2,7 @@
 |:---|:---|:---|:---|
 |07/06/2019|1.0|Criação da page|Marcos Vinícius|
 |07/06/2019|1.1|Adição de conteúdo|Marcos Vinícius|
+|07/06/2019|2.0|Adição de conteúdo|Marcos Vinícius|
 
 ***
 
@@ -35,25 +36,25 @@ Segue abaixo o resultado parcial da validação do módulo:
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2011-15-59.png)
 
 Questão 1 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-15-31.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/01.PNG)
 Questão 2 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-15-51.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/2.PNG)
 Questão 3 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-01.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/3.PNG)
 Questão 4 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-22.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/4.PNG)
 Questão 5 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-30.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/5.PNG)
 Questão 6 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-39.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/6.PNG)
 Questão 7 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-16-48.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/7.PNG)
 Questão 8 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-17-03.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/8.PNG)
 Questão 9 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-17-12.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/9.PNG)
 Questão 10 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2012-17-23.png)
+![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/10%20grafico.PNG)
 
 ### 4. Conclusão
 Após O feedback Validação, a equipe trabalhou para realizar as alterações e correções necessárias para a qualidade final do trabalho.
