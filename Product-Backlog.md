@@ -25,7 +25,7 @@ Ordenar com clareza tudo que será necessário durante o desenvolvimento para qu
 
 ## 3. Metodologia
 
-Dois integrantes do grupo ficaram responsáveis por fazer o Product Backlog. Os temas das histórias de usuário e os documentos que devem ser produzidos no scrum foram utilizados como tópicos no Product Backlog.
+Dois integrantes do grupo ficaram responsáveis por fazer o Product Backlog. Os temas das histórias de usuário e os documentos que devem ser produzidos na metodologia ágil foram utilizados como tópicos no Product Backlog. Também foram adicionados os critérios de aceitação para cade história de usuário.
 
 
 ## 4. Product Backlog
@@ -43,6 +43,7 @@ Dois integrantes do grupo ficaram responsáveis por fazer o Product Backlog. Os 
 
 
 ## 5. Conclusão
+
 
 ## 6. Referências
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 016. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
