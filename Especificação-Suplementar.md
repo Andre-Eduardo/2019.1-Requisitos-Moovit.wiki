@@ -193,11 +193,17 @@ Este documento apresenta os requisitos suplementares distribuídos em:
 
 ## 5. Suportabilidade
 
+***Importância***: ​ Essencial.
+
 ***Rastreabilidade***:[INT01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)
 
 O website é suportado para navegadores em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. Já o aplicativo para as versões mobile, é oferecido suporte para Android (Google Play), Windows Phone e iOS (Apple Store).
 
 ## 6. Design
+
+***Importância***: ​ Essencial.
+
+***Rastreabilidade***:[ST02 - ID RNF09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Storytelling#st-2---intera%C3%A7%C3%A3o-de-novo-usu%C3%A1rio-com-o-sistema)
 
 ### 6.1 Restrição de Design
 
