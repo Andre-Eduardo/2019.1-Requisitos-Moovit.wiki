@@ -4,7 +4,8 @@
 |04/06/2019|1.1|Adição de conteúdo|Fabiana Ribas|
 |05/06/2019|1.2|Adição do planejamento|Fabiana Ribas|
 |06/06/2019|1.3|Adição da preparação|Fabiana Ribas|
-|06/06/2019|1.4|Adição do check list|Fabiana Ribas|
+|06/06/2019|1.4|Adição do check list|Fabiana Ribas|\s
+|24/06/2019|1.5|Avaliação|Arthur Rodrigues|
 
 ***
 ##  Sumário
