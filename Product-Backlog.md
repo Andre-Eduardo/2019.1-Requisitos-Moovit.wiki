@@ -25,6 +25,7 @@ Ordenar com clareza tudo que será necessário durante o desenvolvimento para qu
 
 ## 3. Metodologia
 
+Dois integrantes do grupo ficaram responsáveis por fazer o Product Backlog. Os temas das histórias de usuário e os documentos que devem ser produzidos no scrum foram utilizados como tópicos no Product Backlog.
 
 
 ## 4. Product Backlog
@@ -36,11 +37,12 @@ Ordenar com clareza tudo que será necessário durante o desenvolvimento para qu
 - #### [P05- Lista](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---lista)
 - #### [P06- Contribuir](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P06---contribuir_com_a_comunidade)
 - #### [P07- Login](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P017---login)
-- #### [P033- Protótipo Baixa Fidelidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa)
-- #### [P034- Documento Arquitetura](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura)
-- #### [P035- Documento Visão](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao)
+- #### [P08- Protótipo Baixa Fidelidade](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P033---prototipo_baixa)
+- #### [P09- Documento Arquitetura](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P034---Documento_Arquitetura)
+- #### [P010- Documento Visão](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P035---Documento_Visao)
 
 
 ## 5. Conclusão
 
 ## 6. Referências
+1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 016. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
