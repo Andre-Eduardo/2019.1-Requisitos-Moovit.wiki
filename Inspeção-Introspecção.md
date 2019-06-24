@@ -127,10 +127,13 @@ A seguir foi feita as correções dos erros encontrados.
 
 |Introspecções|[INT01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|[INT04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Introspec%C3%A7%C3%A3o)|
 |:---|:---|:---|:---|:---|
-| A introspecção esta formatada seguindo um padrão?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
-| A introspecção possui título?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
-| A introspecção possui rastreabilidade?|:x:|:x:|:x:|:x:||||
-| A introspecção possui uma persona?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||||
+| A introspecção possui uma persona bem definida?|:five:|:five:|:five:|:five:||||
+| A introspecçao possui objetivo claro?|:five:|:five:|:five:|:five:||||
+| A introspecção possui contexto claro e coerente com a aplicação?|:five:|:five:|:five:|:five:||||
+| A introspecção está levantando requisitos em quantidades satisfatorias?|||||||||
+| A introspecção está com prioridades coerentes para cada requisito?|:five:|:five:|:five:|:five:|||||
+| A introspecção possui contexto escrito de forma de fácil leitura e entendimento?|:five:|:five:|:five:|:five:||||
+| A introspecção deixa um legado de resultados que se propagam a outras modelagens?|:five:|:five:|:five:|:five:||||
 
 ### 7. Referencias
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
