@@ -130,14 +130,14 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |C18|:heavy_check_mark:|||-|
 |C19|:heavy_check_mark:|||-|
 |C20|:heavy_check_mark:|||-|
-|C21|||:heavy_check_mark:|1,2,3,4,5,6,7 e 8|
+|C21|||:heavy_check_mark:|[1,2,3,4,5,6,7 e 8](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Cen%C3%A1rios#31regras-especificas)|
 |C22|:heavy_check_mark:|||-|
 |C23|:heavy_check_mark:|||-|
 |C24|:heavy_check_mark:|||-|
 |C25|:heavy_check_mark:|||-|
 |C26|:heavy_check_mark:|||-|
 |C27|:heavy_check_mark:|||-|
-|C28|:heavy_check_mark:|||1|
+|C28|:heavy_check_mark:|||[1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Cen%C3%A1rios#31regras-especificas)|
 
 ***
 ### 5. Correção
