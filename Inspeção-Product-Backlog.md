@@ -70,11 +70,11 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 |Product Backlog|01|02|03|04|05|06|07|08|Observação|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us001)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|[US05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|Apresenta apenas um critério de aceitação|
-|[US06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us006)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us002)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us003)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us004)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[US05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us005)|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|Apresenta apenas um critério de aceitação|
+|[US06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us006)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us007)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us008)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us009)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
@@ -83,7 +83,7 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 |[US12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us0012)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US13](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us013)|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|Apresenta apenas um critério de aceitação|
 |[US14](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us014)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|[US15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us015)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[US15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us015)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us016)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us017)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar#id---us018)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
@@ -112,11 +112,11 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 |Product Backlog| Qualidade Alta|Qualidade Média|Qualidade Baixa|
 |:---:|:---:|:---|:---|
 |[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us001)|:heavy_check_mark:|
-|[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)|:heavy_check_mark:|
-|[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|:heavy_check_mark:|
-|[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|:heavy_check_mark:|
-|[US05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|:heavy_check_mark:|
-|[US06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us006)|:heavy_check_mark:|
+|[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us002)|:heavy_check_mark:|
+|[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us003)|:heavy_check_mark:|
+|[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us004)|:heavy_check_mark:|
+|[US05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us005)|:heavy_check_mark:|
+|[US06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us006)|:heavy_check_mark:|
 |[US07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us007)|:heavy_check_mark:|
 |[US08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us008)|:heavy_check_mark:|
 |[US09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us009)|:heavy_check_mark:|
@@ -125,7 +125,7 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 |[US12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us0012)|:heavy_check_mark:|
 |[US13](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us013)|:heavy_check_mark:|
 |[US14](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us014)|:heavy_check_mark:|
-|[US15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us015)|:heavy_check_mark:|
+|[US15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us015)|:heavy_check_mark:|
 |[US16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us016)|:heavy_check_mark:|
 |[US17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us017)|:heavy_check_mark:|
 |[US18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar#id---us018)|:heavy_check_mark:|
@@ -152,11 +152,11 @@ A seguir foi feita as sugestões para as correções dos erros encontrados.
 |Product Backlog|Correção|
 |:---:|:---|
 |[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us001)|
-|[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)|
-|[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|
-|[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|
-|[US05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us005)|Acrescentar critérios de aceitação|
-|[US06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us006)|
+|[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us002)|
+|[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us003)|
+|[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us004)|
+|[US05](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us005)|Acrescentar critérios de aceitação|
+|[US06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us006)|
 |[US07](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us007)|
 |[US08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us008)|
 |[US09](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us009)|
@@ -165,7 +165,7 @@ A seguir foi feita as sugestões para as correções dos erros encontrados.
 |[US12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P04---avaliacao#id---us0012)|
 |[US13](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us013)|Acrescentar critérios de aceitação|
 |[US14](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us014)|
-|[US15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us015)|
+|[US15](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us015)|
 |[US16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us016)|
 |[US17](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P05---conta#id---us017)|
 |[US18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P018---agendar#id---us018)|
