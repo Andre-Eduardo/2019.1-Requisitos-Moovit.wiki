@@ -69,7 +69,7 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 |Product Backlog|01|02|03|04|05|06|07|08|Observação|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us001)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
@@ -111,7 +111,7 @@ Através do material disponibilizado na disciplina o grupo inspecionará os caso
 
 |Product Backlog| Qualidade Alta|Qualidade Média|Qualidade Baixa|
 |:---:|:---:|:---|:---|
-|[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)|:heavy_check_mark:|
+|[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us001)|:heavy_check_mark:|
 |[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)|:heavy_check_mark:|
 |[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|:heavy_check_mark:|
 |[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|:heavy_check_mark:|
@@ -151,7 +151,7 @@ A seguir foi feita as sugestões para as correções dos erros encontrados.
 
 |Product Backlog|Correção|
 |:---:|:---|
-|[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---transporte#id---us001)|
+|[US01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem#id---us001)|
 |[US02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---grade-horaria#id---us002)|
 |[US03](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us003)|
 |[US04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P03---viagem#id---us004)|
