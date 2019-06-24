@@ -151,7 +151,7 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 ### 5.1.Correção da Regras Especificas
 |Inspeção|Correção|
 |:---|:---|
-|1|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)|
+|1|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido); [C28](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20---voltar-para-casa-de-metro)|
 |2|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
 |3|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
 |4|[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)||
@@ -165,10 +165,10 @@ A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspe�
 ### 5.2.Correção da Qualidade exigida
 |Inspeção|Correção|
 |:---|:---|
-|1|||
-|2|||
+|1|[C04](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C04---canal-direto),[C06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C06-consultar-grade-linha),[C12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C12---mapear_linha),[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias#cen%C3%A1rio-21---viajar-de-%C3%B4nibus-para-um-destino-escolhido)|
+|2|[C06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C06-consultar-grade-linha),[C11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21---ir-para-o-parque),[C12](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C12---mapear_linha),[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-viajar-de-onibus-para-goias)|
 |3|||
-|4|||
+|4|[C01](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C01---adicionar-locais-fav),[C06](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C06-consultar-grade-linha),[C11](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21---ir-para-o-parque),[C21](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-viajar-de-onibus-para-goias)|
 
 * Na coluna de correção contem os links para as versões corrigidas.
 
