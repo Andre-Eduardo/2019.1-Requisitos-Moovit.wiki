@@ -68,7 +68,7 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C18 - Reportar Incidente na Estação ou Linha ou Transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C18---reportar-incidente-na-esta%C3%A7%C3%A3o-ou-linha-ou-transporte)
 - ### [C19 - reportar lotação do transporte](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C19---reportar-lota%C3%A7%C3%A3o-do-transporte)
 - ### [C20 - Saber Quando Descer](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20-saber-descer)
-- ### [C21 - Viajar de Ônibus para Casa de Parentes em Goiás](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-viajar-de-onibus-para-goias)
+- ### [C21 - Viajar de Ônibus para Casa de Parentes em Goiás](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias)
 - ### [C22 - Visualizar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar)
 - ### [C23 - Visualizar Alerta de Operadores](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar-operadores)
 - ### [C24 -Visualizar as Ultimas Linhas do dia de uma Rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C23-visualizar-linhas)
