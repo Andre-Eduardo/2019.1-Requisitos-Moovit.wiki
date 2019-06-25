@@ -48,6 +48,8 @@ respectivamente, à noção e aos impactos de seu termo sinônimo, mas são nome
 diferentemente.
 
 ### 3. <a name="Lexicos">Léxicos</a>
+#### [Tabela no drive usada para organização dos léxicos e dinâmica de grupo](https://docs.google.com/spreadsheets/d/119OT5thU3horpOtqd3EjfoXWoNFu2ZmT_1NMvojPnAQ/edit?usp=sharing)
+
 |Quantidade de Léxicos| 67|
 |-|-|
 
