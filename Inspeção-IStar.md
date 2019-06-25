@@ -1,6 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|09/06/2019|1.0|Criação da page|Gustavo Duarte Moreira|
+|09/06/2019|[1.0](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit#gid=1175136594)|Criação da page|Gustavo Duarte Moreira|
+|09/06/2019|[1.1]()|Criação da page|Gustavo Duarte Moreira|
+
 
 
 ***
