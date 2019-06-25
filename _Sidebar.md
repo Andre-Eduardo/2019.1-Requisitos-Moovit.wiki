@@ -34,7 +34,7 @@
 ### Módulo IV - Análise
 * :ballot_box_with_check:[Verificação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Verificação)
 
-* :heavy_check_mark:[Validação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação)
+* :heavy_check_mark:[Validação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture-V.1.2)
 
 ### Módulo VI - Engenharia de Requisitos - Pós-Rastreabilidade
 
