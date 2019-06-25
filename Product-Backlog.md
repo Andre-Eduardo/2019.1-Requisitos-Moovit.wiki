@@ -4,6 +4,7 @@
 |09/05/2019|1.1|Adição de Conteúdo|Ingrid Galvão|
 |09/05/2019|1.2|Adição de Conteúdo|Matheus Toscano|
 |24/06/2019|1.3|Adição de Conteúdo|Mikhaelle Bueno|
+|24/06/2019|1.4|Adição de Conteúdo|Fabiana Ribas|
 
 ***
 ##  Sumário
@@ -29,6 +30,14 @@ Dois integrantes do grupo ficaram responsáveis por fazer o Product Backlog. Os 
 
 
 ## 4. Product Backlog
+
+#### [Tabela no drive usada para organização](https://docs.google.com/spreadsheets/d/15Hw3nTRgurVUi64iQYu0P0rRND2btCAs9thX0EWIuEg/edit?usp=sharing)
+
+|Total de Temas|10|
+|--:|--:|
+
+|Total de Épicos|8|
+|--:|--:|
 
 - #### [P01- Viagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P01---viagem)
 - #### [P02- Avaliação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/P02---avaliacao)
