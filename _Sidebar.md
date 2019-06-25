@@ -3,7 +3,7 @@
 ### Metodologia
 * :straight_ruler: [Metodologia](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Metodologia)
 ### Documentação externa
-* :memo: [Documentos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Documentos)
+* :bookmark_tabs:  [Documentos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Documentos)
 ### Módulo I - Pré-Rastreabilidade
 * :art:[RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/RichPicture)
 * :rotating_light:[Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Argumenta%C3%A7%C3%A3o)
