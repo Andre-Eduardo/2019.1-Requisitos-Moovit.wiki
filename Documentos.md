@@ -9,7 +9,7 @@
 ## Lista de Links externos ao git
 
 
-
+- [Gravação Reunião 26/03/2019](https://drive.google.com/file/d/1ph4Q-d-breRdWTzrv7id50MSHjCRA4PAPg/view?usp=sharing)
 - [Léxicos e Cenarios](https://docs.google.com/spreadsheets/d/119OT5thU3horpOtqd3EjfoXWoNFu2ZmT_1NMvojPnAQ/edit?usp=sharing)
 - [Histórias de Usuário](https://docs.google.com/spreadsheets/d/15Hw3nTRgurVUi64iQYu0P0rRND2btCAs9thX0EWIuEg/edit)
 - [Inspeção NFR](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)
