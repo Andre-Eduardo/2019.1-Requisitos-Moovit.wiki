@@ -37,20 +37,7 @@ Foi criado um protótipo de alta fidelidade para validar requisitos que foram el
 Segue abaixo a validação dos módulos:
 
 * [Validação RichPicture](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-Rich-Picture-V-2.0)
-* [Validação Argumentação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Argumentação)
-* [Validação Questionários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Question%C3%A1rios)
-* [Validação Storytelling](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-StoryTelling)
-* [Validação Entrevistas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Entrevistas)
-* [Validação Introspecção](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Introspec%C3%A7%C3%A3o)
-* [Validação Brainsortorming](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Brainstorming)
-* [Validação Cenários](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-Cen%C3%A1rios)
-* [Validação Léxicos](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos)
-* [Validação Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Casos-de-Uso)
-* [Validação Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Especificação-Suplementar)
-* [Validação Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Sprint-Backlog)
-* [Validação Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Validação-Product-Backlog)
-* [Validação NFR](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-NFR-SOFTGOAL)
-* [Validação i*](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Inspe%C3%A7%C3%A3o-IStar)
+
 
 
 ### 4. Conclusão
