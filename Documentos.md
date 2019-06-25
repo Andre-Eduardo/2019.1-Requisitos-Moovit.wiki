@@ -1,4 +1,3 @@
-# Documentos
 ***
 
 |Data|Versão|Descrição|Autor|
