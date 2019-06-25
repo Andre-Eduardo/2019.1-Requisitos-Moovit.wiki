@@ -8,6 +8,7 @@
 |29/05/2019|1.3|Adição de conteúdo |Matheus Toscano|
 |29/05/2019|1.4|Adição de conteúdo |Arthur Rodrigues|
 |29/05/2019|1.5|Adição de conteúdo |Fabiana Ribas|
+|29/05/2019|1.6|Adição de conteúdo |Mikhaelle Bueno|
 
 
 ***
@@ -39,7 +40,9 @@ Trata-se de uma abordagem que abrange modelagem orientada a ator e meta.
 ![ISR01 - portabilidadeRascunho](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/grade_horaria.png)
 
 **ISR02 - Selecionar estações ao redor**
-![ISR02 - selecionarestacoes](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/estacaoi_v.png)
+#### [ISR02-Versão 1.0]()
+#### ISR02 Versão 1.1
+![ISR02 - selecionarestacoes](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/Diagram-estação1.0.svg)
 
 
 **ISR03 - Procurar rotas**
