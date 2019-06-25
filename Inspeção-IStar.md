@@ -103,11 +103,11 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |IStar| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
-|ISR01|:heavy_check_mark:||||
+|ISR01|:heavy_check_mark:|||A notação está padronizada?|
 |ISR02-1|:heavy_check_mark:||||
 |ISR02-2|:heavy_check_mark:||||
 |ISR03|:heavy_check_mark:||||
-|ISR04|:heavy_check_mark:||||
+|ISR04|:heavy_check_mark:|||A notação está padronizada?|
 
 ***
 ### 5. Correção
