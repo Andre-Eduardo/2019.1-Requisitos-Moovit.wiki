@@ -24,8 +24,8 @@
 * :bust_in_silhouette:[Casos de Uso](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Casos-de-Uso)
 * :bookmark_tabs:[Especificação Suplementar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Especificação-Suplementar)
 ### Modelagem Ágil
-* [Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)
-* [Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Product-Backlog)
+* :running_man: [Sprint Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Sprint-Backlog)
+* :notebook_with_decorative_cover: [Product Backlog](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Product-Backlog)
 
 ### Modelagem Intencional
 * :cloud:[NFR Softgoal](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/NFR-Softgoal)
