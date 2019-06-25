@@ -31,7 +31,7 @@ Dois integrantes do grupo ficaram responsáveis por fazer o Product Backlog. Os 
 
 ## 4. Product Backlog
 
-#### [Tabela no drive usada para organização](https://docs.google.com/spreadsheets/d/15Hw3nTRgurVUi64iQYu0P0rRND2btCAs9thX0EWIuEg/edit?usp=sharing)
+#### [Tabela no drive usada para organização e dinâmica de grupo](https://docs.google.com/spreadsheets/d/15Hw3nTRgurVUi64iQYu0P0rRND2btCAs9thX0EWIuEg/edit?usp=sharing)
 
 |Total de Temas|10|
 |--:|--:|
