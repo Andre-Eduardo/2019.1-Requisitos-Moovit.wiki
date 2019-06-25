@@ -73,20 +73,20 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Avaliador|Versão|Rastreabilidade|
 |--|--|--|
-||||
+|Mikhaelle Bueno|1.0|[IStar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar)|
 
 ### Checklist de inspeção dos léxicos:
 
 ### 4.1.Regras especificas
 
-|Regras|Atende|Não atende|Motivo|
-|:---|:---|:---|:---|
-|As tarefas estão descritas de forma correta?|:heavy_check_mark:||||
-|As metas são descritas na voz passiva?|:heavy_check_mark:|||
-|Todos os termos específicos estão presentes nos léxicos?|:heavy_check_mark:|||
-|A notação está padronizada?|:heavy_check_mark:|||
-|Os recursos mais importantes foram abordados ?|:heavy_check_mark:|||
-|O uso das softgoals estão de forma correta ? |:heavy_check_mark:|||
+|Regras|[ISR01]()|[ISR02-1]()|[ISR02-2]()|[ISR03]()|[ISR04]()|
+|:---|:---|:---|:---|:---|:---|
+|As tarefas estão descritas de forma correta?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|As metas são descritas na voz passiva?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Todos os termos específicos estão presentes nos léxicos?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|A notação está padronizada?||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|Os recursos mais importantes foram abordados ?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|O uso das softgoals estão de forma correta ? |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
 |Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
 |:---|:---|:---|:---|
