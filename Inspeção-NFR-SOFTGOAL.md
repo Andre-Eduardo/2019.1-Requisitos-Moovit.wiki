@@ -1,6 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |:---|:---|:---|:---|
-|09/06/2019|[1.0](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)|Criação da page|Marcos Vinícius Rodrigues|
+|09/06/2019|[1.0](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)|Criação da tabela no drive|Marcos Vinícius Rodrigues|
 |09/06/2019|[1.1]()|Criação da page|Marcos Vinícius Rodrigues|
 
 
