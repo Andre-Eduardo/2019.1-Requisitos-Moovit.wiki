@@ -84,7 +84,7 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |As tarefas estão descritas de forma correta?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |As metas são descritas na voz passiva?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Todos os termos específicos estão presentes nos léxicos?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|A notação está padronizada?||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|A notação está padronizada?|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |Os recursos mais importantes foram abordados ?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |O uso das softgoals estão de forma correta ? |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
