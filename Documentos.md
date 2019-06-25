@@ -18,10 +18,3 @@
 - [Protótipo de alta Fidelidade](https://www.figma.com/file/CL25InTmb9JhdCI97P2HI5KL/Untitled?node-id=0%3A1&redirected=1)
 - [Questionário validação RichPicture](https://docs.google.com/spreadsheets/d/10x6dtfUkehskJOHpNxNUw6Gb2i4KcnB43CoZM8_9e4o/edit?usp=sharing)
 
-## Sobre a Escolha do Tema
-O tema foi decidido por votação utilizando o telegram como plataforma.
-
-Outros aplicativos e programas na votação: Rappi, Podcast, Magalu, Soundcloud, Enjoei, Skype, Shazam e TrackId.
-
-## Grupo
-O grupo Moovit é composto por 7 alunos da disciplina de Requisitos de Software do 1º Semestre de 2019. Sendo eles:
