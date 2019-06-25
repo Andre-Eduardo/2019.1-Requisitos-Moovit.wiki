@@ -11,9 +11,10 @@
 ***
 
 ## Lista de Links externos ao git
-
--[Inspeção NFR](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)
--[Inspeção I*](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)
+[Histórias de Usuário](https://docs.google.com/spreadsheets/d/15Hw3nTRgurVUi64iQYu0P0rRND2btCAs9thX0EWIuEg/edit)
+[Inspeção NFR](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)
+[Inspeção I*](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)
+[Protótipo de alta Fidelidade](https://www.figma.com/file/CL25InTmb9JhdCI97P2HI5KL/Untitled?node-id=0%3A1&redirected=1)
 
 ## Sobre a Escolha do Tema
 O tema foi decidido por votação utilizando o telegram como plataforma.
