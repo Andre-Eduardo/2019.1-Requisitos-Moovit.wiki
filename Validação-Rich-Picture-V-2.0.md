@@ -35,7 +35,7 @@ Submetemos um questionário para usuários de alto nível do fórum do moovit (a
 Segue abaixo o resultado parcial da validação do módulo:
 *
 Top Mooviters:
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2011-15-59.png)
+[![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2011-15-59.png)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/Screenshot%20from%202019-06-10%2011-15-59.png))
 
 Mural da comunidade: ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20questionário%20validação/V.02/validação.PNG)
 
