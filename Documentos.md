@@ -12,8 +12,8 @@
 
 ## Lista de Links externos ao git
 
-[Inspeção NFR](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)
-[Inspeção I*](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)
+-[Inspeção NFR](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)
+-[Inspeção I*](https://docs.google.com/spreadsheets/d/1d8Lv8xWXYYVwV3IKehtG_yhok5KZTszEcEh3uX2ntWY/edit?usp=sharing)
 
 ## Sobre a Escolha do Tema
 O tema foi decidido por votação utilizando o telegram como plataforma.
