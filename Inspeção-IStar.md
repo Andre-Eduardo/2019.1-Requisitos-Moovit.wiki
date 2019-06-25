@@ -90,10 +90,10 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Regras|[ISR01]()|[ISR02-1]()|[ISR02-2]()|[ISR03]()|[ISR04]()|
 |:---|:---|:---|:---|:---|:---|
-|Você entendeu, a partir do título, o que o modelo Istar se trata?|:heavy_check_mark:|||
-|Você entendeu as metas/objetivos do IStar?|:heavy_check_mark:|||
-|Você conseguiu identificar os atores nos IStar?|:heavy_check_mark:|||
-|Você entendeu os episódios descritos nos modelos IStar?|:heavy_check_mark:|||
+|Você entendeu, a partir do título, o que o modelo Istar se trata?|:five:|:five:|:five:|:five:|:five:|
+|Você entendeu as metas/objetivos do IStar?|:five:|:five:|:five:|:five:|:five:|
+|Você conseguiu identificar os atores nos IStar?|:five:|:five:|:five:|:five:|:five:|
+|Você entendeu os episódios descritos nos modelos IStar?|:five:|:five:|:five:|:five:|:five:|
 
 ### 4.2.Qualidade exigida
 
@@ -103,41 +103,16 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |IStar| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
-|ISR01||:heavy_check_mark:|||
-|ISR02||:heavy_check_mark:|||
-|ISR03||:heavy_check_mark:|||
-|ISR04||:heavy_check_mark:|||
+|ISR01|:heavy_check_mark:||||
+|ISR02-1|:heavy_check_mark:||||
+|ISR02-2|:heavy_check_mark:||||
+|ISR03|:heavy_check_mark:||||
+|ISR04|:heavy_check_mark:||||
 
 ***
 ### 5. Correção
 
-A equipe teve o trabalho de corrigir os defeitos encontrados pelo time de inspeção. A equipe de inspeção é responsável por assegurar que todos os defeitos encontrados estejam corrigidos.
-
-|Responsável pela correção|Versão|Rastreabilidade|
-|--|--|--|
-||||
-
-### 5.1.Correção da Regras Especificas
-|Inspeção|Correção|
-|:---|:---|
-|1|||
-|2|||
-|3|||
-|4|||
-|5|||
-|6|||
-
-* Na coluna de correção contem os links para as versões corrigidas.
-
-### 5.2.Correção da Qualidade exigida
-|Inspeção|Correção|
-|:---|:---|
-|1|||
-|2|||
-|3|||
-|4|||
-
-* Na coluna de correção contem os links para as versões corrigidas.
+Como os i* apresentavam alta qualidade a equipe decidiu por fazer apenas o acompanhamento do artefato.
 
 ### 6. Referencias
 1. SERRANO, Maurício; SERRANO, Milene. Requisitos - Slides Aula 023. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
