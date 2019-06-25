@@ -81,19 +81,19 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |Regras|Atende|Não atende|Motivo|
 |:---|:---|:---|:---|
-|As tarefas estão descritas de forma correta?|||||
-|As metas são descritas na voz passiva?||||
-|Todos os termos específicos estão presentes nos léxicos?||||
-|A notação está padronizada?||||
-|Os recursos mais importantes foram abordados ?||||
-|O uso das softgoals estão de forma correta ? ||||
+|As tarefas estão descritas de forma correta?|:heavy_check_mark:||||
+|As metas são descritas na voz passiva?|:heavy_check_mark:|||
+|Todos os termos específicos estão presentes nos léxicos?|:heavy_check_mark:|||
+|A notação está padronizada?|:heavy_check_mark:|||
+|Os recursos mais importantes foram abordados ?|:heavy_check_mark:|||
+|O uso das softgoals estão de forma correta ? |:heavy_check_mark:|||
 
 |Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
 |:---|:---|:---|:---|
-|Você entendeu, a partir do título, o que o modelo Istar se trata?||||
-|Você entendeu as metas/objetivos do IStar?||||
-|Você conseguiu identificar os atores nos IStar?||||
-|Você entendeu os episódios descritos nos modelos IStar?||||
+|Você entendeu, a partir do título, o que o modelo Istar se trata?|:heavy_check_mark:|||
+|Você entendeu as metas/objetivos do IStar?|:heavy_check_mark:|||
+|Você conseguiu identificar os atores nos IStar?|:heavy_check_mark:|||
+|Você entendeu os episódios descritos nos modelos IStar?|:heavy_check_mark:|||
 
 ### 4.2.Qualidade exigida
 
@@ -103,10 +103,10 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 
 |IStar| Qualidade Alta|Qualidade Média|Qualidade Baixa|Qual critério não atende?|
 |:---|:---|:---|:---|:---|
-|ISR01|||||
-|ISR02|||||
-|ISR03|||||
-|ISR04|||||
+|ISR01||:heavy_check_mark:|||
+|ISR02||:heavy_check_mark:|||
+|ISR03||:heavy_check_mark:|||
+|ISR04||:heavy_check_mark:|||
 
 ***
 ### 5. Correção
