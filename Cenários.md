@@ -75,7 +75,7 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C25 - visualizar Mapa Offline](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C24-visualizar-mapa)
 - ### [C26 - Visualizar Todas as Estações do Metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C25-visualizar-estacoes)
 - ### [C27 - Visualizar Todas as Linhas de uma Estação](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C26-visualizar-estacao)
-- ### [C28 - voltar para casa de metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20---voltar-para-casa-de-metro)
+- ### [C28 - voltar para casa de metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C28---voltar-para-casa-de-metro)
 
 ## 4. <a name="Padronização">Padronização de Cenários</a>
 - Adicionar versionamento com descrição e autor
