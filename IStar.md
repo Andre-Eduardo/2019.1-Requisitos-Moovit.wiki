@@ -49,8 +49,10 @@ Trata-se de uma abordagem que abrange modelagem orientada a ator e meta.
 
 
 **ISR03 - Procurar rotas**
-![ISR03 - procurarRotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/IstarprocurarRotas.jpg)
+#### [ProcurarRotas Versão 1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/procura-rotas)
 
+#### Procurar rotas Versão 1.2
+![ISR03 - procurarRotas](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/procurarr-rotasv2.svg)
 **ISR04 - Realizar Viagem**
 
 |Versão| 2.0|
