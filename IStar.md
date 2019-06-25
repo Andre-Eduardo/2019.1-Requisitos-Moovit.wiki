@@ -62,6 +62,3 @@ Trata-se de uma abordagem que abrange modelagem orientada a ator e meta.
 
 ![ISR04 - realizarViagem](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/NRF_Istar/I_Star_realizar_viagem.png)
 
-### 5. <a name="Conclusão">Conclusão</a>
-
-### 6. <a name="referências">Referências</a>
