@@ -25,10 +25,6 @@
 
 ### Resultados
 * [RS-QUEST01](/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Resultado-do-Questionário-1) (Resultado do questionário no Google Forms por Fabiana Ribas)
-* [RS-QUEST02](https://www.pdfhost.net/index.php?Action=Download&File=e45d2b4487ebdc916ee2db2319e663ac
-) (Resultado do questionário no Google Forms por Ingrid Galvão)
-* [RS-QUEST03]() (Resultado do questionário no Google Forms por Mikhaelle Bueno)
-* [RS-QUEST04]( https://www.pdfhost.net/index.php?Action=Download&File=80d8bc49b2e18783647d8b36b176d848
-) (Resultado do questionário no Google Forms por Fabiana Ribas, Ingrid Galvão e Mikhaelle Bueno)
+
 - [Questionário validação RichPicture](https://docs.google.com/spreadsheets/d/10x6dtfUkehskJOHpNxNUw6Gb2i4KcnB43CoZM8_9e4o/edit?usp=sharing)
 
