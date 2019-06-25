@@ -88,8 +88,8 @@ Foram realizadas, a partir da verificação e análise feita de acordo com o che
 |Os recursos mais importantes foram abordados ?|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |O uso das softgoals estão de forma correta ? |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
-|Regras|Entendi/Consegui|Entendi parcialmente/Consegui com dificuldade|Não intendi/consegui|
-|:---|:---|:---|:---|
+|Regras|[ISR01]()|[ISR02-1]()|[ISR02-2]()|[ISR03]()|[ISR04]()|
+|:---|:---|:---|:---|:---|:---|
 |Você entendeu, a partir do título, o que o modelo Istar se trata?|:heavy_check_mark:|||
 |Você entendeu as metas/objetivos do IStar?|:heavy_check_mark:|||
 |Você conseguiu identificar os atores nos IStar?|:heavy_check_mark:|||
