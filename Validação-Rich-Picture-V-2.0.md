@@ -56,7 +56,7 @@ Questão 7 .
 Questão 8 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/8.PNG)
 Questão 9 .
-![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/9.PNG)
+[![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/9.PNG)](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/9.PNG)
 Questão 10 .
 ![](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/blob/master/imagens%20question%C3%A1rio%20valida%C3%A7%C3%A3o/V.02/10%20grafico.PNG)
 
