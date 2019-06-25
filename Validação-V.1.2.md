@@ -2,7 +2,7 @@
 |:---|:---|:---|:---|
 |07/06/2019|[1.0](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-V.1.0)|Criação da page|Marcos Vinícius|
 |07/06/2019|[1.1](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o)|Adição de conteúdo|Marcos Vinícius|
-|23/06/2019|[1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-V.1.2)|Adição de conteúdo|Marcos Vinícius|
+|21/06/2019|[1.2](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/Valida%C3%A7%C3%A3o-V.1.2)|Adição de conteúdo|Marcos Vinícius|
 
 ***
 
