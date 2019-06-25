@@ -193,9 +193,9 @@ Desenvolvimento
 
 #### Elementos Rastreáveis
 * Caso de Uso [UC08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor) - Mover mapa ao redor
-
+* IStar [IS02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar#isr02-vers%C3%A3o-10)
 #### Elo
---
+* ***Representação:*** IStar [IS02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/IStar#isr02-vers%C3%A3o-10) representa [UC08](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC008-Mover-Mapa-Ao-Redor)
 
 ### E13
 
@@ -226,7 +226,7 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
+* Caso de Uso [UC18](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC018-Configurar-Aplica%C3%A7%C3%A3o)- Configurar Aplicação
 
 #### Elo
 --
@@ -236,7 +236,7 @@ Desenvolvimento
 Desenvolvimento
 
 #### Elementos Rastreáveis
---
+Caso de Uso [UC10](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC010-Escolher-No-Mapa)- Escolher no Mapa
 
 #### Elo
 --
@@ -266,7 +266,7 @@ Desenvolvimento
 * Léxico [L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao) - Notificação
 * Caso de Uso [UC16](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/UC016-Visualizar-Notifica%C3%A7%C3%B5es) - Visualizar Notificações
 #### Elo
---
+* ***Agregação:*** [C22](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar-operadores) agrega [L02](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L02---alerta-dos-operadores),[L43](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L43---operador) e [L38](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/L38-notifica%C3%A7ao)
 
 ### E19
 
