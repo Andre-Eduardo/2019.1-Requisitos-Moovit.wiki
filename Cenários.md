@@ -70,7 +70,7 @@ O processo de construção de cenários está relacionado à existência dos Lex
 - ### [C20 - Saber Quando Descer](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C20-saber-descer)
 - ### [C21 - Viajar de Ônibus para Casa de Parentes em Goiás](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C21-viajar-de-onibus-para-goias)
 - ### [C22 - Visualizar](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar)
-- ### [C23 - Visualizar Alerta de Operadores](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C22-visualizar-operadores)
+- ### [C23 - Visualizar Alerta de Operadores](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C23-visualizar-operadores)
 - ### [C24 -Visualizar as Ultimas Linhas do dia de uma Rota](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C23-visualizar-linhas)
 - ### [C25 - visualizar Mapa Offline](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C24-visualizar-mapa)
 - ### [C26 - Visualizar Todas as Estações do Metrô](https://github.com/Andre-Eduardo/2019.1-Requisitos-Moovit/wiki/C25-visualizar-estacoes)
