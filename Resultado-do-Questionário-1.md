@@ -4,6 +4,9 @@
 |09/04/2019|1.1|Adição dos resultados |Fabiana Ribas|
 
 ***
+|Total de respostas|42|
+|--:|--:|
+
 ##  Questionário 01 
 
 ###  Questão 1
